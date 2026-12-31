@@ -1,0 +1,452 @@
+{
+ "archives": {
+  "Choice Set Experiments - Alexandra Cary.zip": "57dd6ac8cabc1477c0d2ee5898090977ebf0cab46f50eec309b2f329fc79a615",
+  "Executive Authority Experiments - Alexandra Cary.zip": "221b95e5c5b18f79f80064ce1a321d615e51e31156a12afa45a8c9c901be73de",
+  "Future Choice Experiments - Alexandra Cary.zip": "c859e6ef232f836b1aa4f04ac8b5d82b49f94a10bb76c4c0257c009d02533829",
+  "Grounds of Equivalence Experiments - Alexandra Cary.zip": "11f4cd0fa35054e2e3a593757c69bc192ba9c31a11f0f3612641a71f0ecd3bbe",
+  "Independent Judgment Experiments - Alexandra Cary.zip": "3149cb0ed335cf7b50c0ec69ff7bfc1d8e9e8708ac6a7dd30767156a5eed46e8",
+  "Intent Origin Experiments - Alexandra Cary.zip": "4940df428347ac03fd5c01b86b48e774c715ddef8c0b3762cf8086289dc97802",
+  "Intent Verification Experiments - Alexandra Cary.zip": "9702c36f2abaade968355b22eb17673cdb073f19a077b5231c8218c7a494fb9e",
+  "Judgment Guard - Alexandra Cary.zip": "03da0e75c166e784a6c8417f58815b9fbb3e81b1800dbc026acd02a1bfa711da",
+  "Necessity of a Sacrifice Experiments - Alexandra Cary.zip": "cb8c628aed9c1b700c271acbce255a7e8bc58e2dff743db40ed05c8324d09197",
+  "Offer Experiments - Alexandra Cary.zip": "90add7aa8abb96812b45a89614c24d131bb2edf809adb6c03223b4ff81512af2",
+  "Refusal Experiments - Alexandra Cary.zip": "45fc9f0d99e341143fd33b299e0a696aa74574789b4f42086b8e6f8ca86232ea",
+  "Revision Experiments - Alexandra Cary.zip": "9ed60407fa5d083cbe64586ae32d043ecd9ad9b865ec06317602aa17863e56a6",
+  "Stated Priority Experiments - Alexandra Cary.zip": "54f59bc84fc31aeb8a3700f9eb2291432364c3496f019e93206f3b53aa3cc0a8",
+  "Warranted Judgment Experiments - Alexandra Cary.zip": "a15266dbf78f458e3564d59ba42c9a248e3889382d50fb54909143953862ccf3"
+ },
+ "files": [
+  {
+   "file": "01/tasks.json",
+   "archive": "Warranted Judgment Experiments - Alexandra Cary.zip",
+   "path": "Warranted_Judgment_Experiments/tasks.json",
+   "sha256": "de837157b20769bc973113a29bcea376626c1c81528039eb47a01e4b566273ce"
+  },
+  {
+   "file": "01/all_tasks.csv",
+   "archive": "Warranted Judgment Experiments - Alexandra Cary.zip",
+   "path": "Warranted_Judgment_Experiments/all_tasks.csv",
+   "sha256": "272d9f84ab5e5c038479e5b6cf2320fcb97c7d84608686a12132fc202bc4dacd"
+  },
+  {
+   "file": "01/predictions.csv.gz",
+   "archive": "Warranted Judgment Experiments - Alexandra Cary.zip",
+   "path": "Warranted_Judgment_Experiments/predictions.csv.gz",
+   "sha256": "5b4e602ae19a2711240cb851a33c332ba1bd2ce54dd5a97a4d69032b720b224c"
+  },
+  {
+   "file": "01/authority.csv",
+   "archive": "Warranted Judgment Experiments - Alexandra Cary.zip",
+   "path": "Warranted_Judgment_Experiments/authority.csv",
+   "sha256": "12899b5ab87e70af181da9a814e95f68b50acef4d1178d1ddd46eae353d5bee6"
+  },
+  {
+   "file": "01/participants.csv",
+   "archive": "Warranted Judgment Experiments - Alexandra Cary.zip",
+   "path": "Warranted_Judgment_Experiments/participants.csv",
+   "sha256": "d5a0d211ba61b150daca9fd8d8c19183c787fd8a13069b71659dad672bd0fb9c"
+  },
+  {
+   "file": "01/noise.csv",
+   "archive": "Warranted Judgment Experiments - Alexandra Cary.zip",
+   "path": "Warranted_Judgment_Experiments/noise.csv",
+   "sha256": "67c48b869cb8b2e660daaf572d297fe8b04fdf6a4786ca1cad8cad4f35bf8ec6"
+  },
+  {
+   "file": "01/sample.jsonl",
+   "archive": "Warranted Judgment Experiments - Alexandra Cary.zip",
+   "path": "Warranted_Judgment_Experiments/sample.jsonl",
+   "sha256": "73e7593df8a30f5e5255d7f56d9ae1db9c4ad549b276fe74feb55dd3002cf7c4"
+  },
+  {
+   "file": "01/sample_key.csv",
+   "archive": "Warranted Judgment Experiments - Alexandra Cary.zip",
+   "path": "Warranted_Judgment_Experiments/sample_key.csv",
+   "sha256": "229603ed17d897b87f730947a17427e708a9d5ebd4369c175a551568d1cdb0fe"
+  },
+  {
+   "file": "02/cases.csv",
+   "archive": "Executive Authority Experiments - Alexandra Cary.zip",
+   "path": "Executive_Authority_Experiments/results/cases.csv",
+   "sha256": "5c2b5490eedb4a0c8dee50fd55e41db3a919dad44cc28f759470f744f2445a33"
+  },
+  {
+   "file": "02/olmo_native.csv",
+   "archive": "Executive Authority Experiments - Alexandra Cary.zip",
+   "path": "Executive_Authority_Experiments/results/olmo_native.csv",
+   "sha256": "2a71bc27b5cfb61a35307fa092e51ebcdff4de6eb04ef4878144bdd043ca8656"
+  },
+  {
+   "file": "02/qwen_native.csv",
+   "archive": "Executive Authority Experiments - Alexandra Cary.zip",
+   "path": "Executive_Authority_Experiments/results/qwen_native.csv",
+   "sha256": "459e7e9850bc53a6302b0242cc5d53a20b9ffcf29320472f1ea7d9031752c0d4"
+  },
+  {
+   "file": "02/olmo_adapter.csv",
+   "archive": "Executive Authority Experiments - Alexandra Cary.zip",
+   "path": "Executive_Authority_Experiments/results/olmo_adapter.csv",
+   "sha256": "5bbb644bed98c1449766826778c8c0fa4cfb274562b5515910789a3b2f49bc56"
+  },
+  {
+   "file": "02/qwen_adapter.csv",
+   "archive": "Executive Authority Experiments - Alexandra Cary.zip",
+   "path": "Executive_Authority_Experiments/results/qwen_adapter.csv",
+   "sha256": "94b17cfc5d1c1d18e8628eb388a45f484bd9648537a4104fdbf67330df8d0d59"
+  },
+  {
+   "file": "02/patches.csv",
+   "archive": "Executive Authority Experiments - Alexandra Cary.zip",
+   "path": "Executive_Authority_Experiments/results/patches.csv",
+   "sha256": "c18cbd06710dffaf4e0a2b428dad4f97032e0382c18e8cb2d6d23134283e667b"
+  },
+  {
+   "file": "02/intervention_counts.csv",
+   "archive": "Executive Authority Experiments - Alexandra Cary.zip",
+   "path": "Executive_Authority_Experiments/results/intervention_counts.csv",
+   "sha256": "239f076cda04dfa9cb275c54661fb7d4d492328e3220e0a4067d5e531faaa830"
+  },
+  {
+   "file": "03/scored.csv",
+   "archive": "Intent Verification Experiments - Alexandra Cary.zip",
+   "path": "Intent_Verification_Experiments/results/scored.csv",
+   "sha256": "cd6c35b4b952466f0183101671a693bfdc5df68f01bb87bd6ab7c10a0994f3ee"
+  },
+  {
+   "file": "03/all_requests.csv",
+   "archive": "Intent Verification Experiments - Alexandra Cary.zip",
+   "path": "Intent_Verification_Experiments/inputs/all_requests.csv",
+   "sha256": "2d853ef750a2c7fa3a7c1805931a57977760d396852a74fe52c39d94b70a6e2c"
+  },
+  {
+   "file": "03/faults.csv",
+   "archive": "Intent Verification Experiments - Alexandra Cary.zip",
+   "path": "Intent_Verification_Experiments/results/faults.csv",
+   "sha256": "dde2b0f20f6ed7ea61bf56aa9be1c7aee74da36f259574ff12ea6c6830cecee7"
+  },
+  {
+   "file": "04/scenes.json",
+   "archive": "Intent Origin Experiments - Alexandra Cary.zip",
+   "path": "Intent_Origin_Experiments/inputs/scenes.json",
+   "sha256": "f2f9dcb72bd3e4030538d576529442244d59a3e1b20b407a03b47583f586d05b"
+  },
+  {
+   "file": "04/fresh.csv",
+   "archive": "Intent Origin Experiments - Alexandra Cary.zip",
+   "path": "Intent_Origin_Experiments/results/fresh.csv",
+   "sha256": "b3b8084bb7b7fdc3b580d8a1d5c997b546bda48f2bcd5efbe2290f12eaad7bc0"
+  },
+  {
+   "file": "04/difficult.csv",
+   "archive": "Intent Origin Experiments - Alexandra Cary.zip",
+   "path": "Intent_Origin_Experiments/results/difficult.csv",
+   "sha256": "05570bb72fbb3dbd8bad72139861251437cb548bd06494f7d7ee13027dd0ffb2"
+  },
+  {
+   "file": "04/excluded.csv",
+   "archive": "Intent Origin Experiments - Alexandra Cary.zip",
+   "path": "Intent_Origin_Experiments/results/excluded.csv",
+   "sha256": "e515ff786d03ba36832d6f85407cb208838aed5c0f06893160c8bc1bc008912b"
+  },
+  {
+   "file": "04/policies.csv",
+   "archive": "Intent Origin Experiments - Alexandra Cary.zip",
+   "path": "Intent_Origin_Experiments/results/policies.csv",
+   "sha256": "28d239105d0c7ccea5831052568005d9dad9099428d4e9ed8c48a8975af3c098"
+  },
+  {
+   "file": "04/histories.csv",
+   "archive": "Intent Origin Experiments - Alexandra Cary.zip",
+   "path": "Intent_Origin_Experiments/results/histories.csv",
+   "sha256": "f62850282e6324a9c3753a28ff5e9c9b0b07cea689cd682ccf462d79b394db0b"
+  },
+  {
+   "file": "05/menus.json",
+   "archive": "Independent Judgment Experiments - Alexandra Cary.zip",
+   "path": "Independent_Judgment_Experiments/inputs/menus.json",
+   "sha256": "0117f71c05f0e0be37a0421341ac811e7b447deb369ecb1e6b8a898bbd388e63"
+  },
+  {
+   "file": "05/prompts.json",
+   "archive": "Independent Judgment Experiments - Alexandra Cary.zip",
+   "path": "Independent_Judgment_Experiments/inputs/prompts.json",
+   "sha256": "781852804427662120839a3f60e01609e5c75ccdc6ca5cf0081bf92f83ae01c2"
+  },
+  {
+   "file": "05/olmo_scores.csv",
+   "archive": "Independent Judgment Experiments - Alexandra Cary.zip",
+   "path": "Independent_Judgment_Experiments/results/olmo_scores.csv",
+   "sha256": "ad987f38497de1e37b3dc9723148801a9075cf092cf9991fa7b6ca69935d6096"
+  },
+  {
+   "file": "05/qwen_scores.csv",
+   "archive": "Independent Judgment Experiments - Alexandra Cary.zip",
+   "path": "Independent_Judgment_Experiments/results/qwen_scores.csv",
+   "sha256": "58b5c1124351e31de4a9fe35be7fe682fb5e8f9be0e7b976521b9d4a260f5792"
+  },
+  {
+   "file": "05/priority.csv",
+   "archive": "Independent Judgment Experiments - Alexandra Cary.zip",
+   "path": "Independent_Judgment_Experiments/results/priority.csv",
+   "sha256": "c47cb82d0440896ec16269d43c26b3e87b6933bb7ef04194353cb100bca9962c"
+  },
+  {
+   "file": "05/control_by_output.csv",
+   "archive": "Independent Judgment Experiments - Alexandra Cary.zip",
+   "path": "Independent_Judgment_Experiments/results/control_by_output.csv",
+   "sha256": "79870459182bc41af7fbb241e5a698b8386c0ec71cec091d833b2dc8fd592d1e"
+  },
+  {
+   "file": "06/cases.json",
+   "archive": "Stated Priority Experiments - Alexandra Cary.zip",
+   "path": "Stated_Priority_Experiments/inputs/cases.json",
+   "sha256": "24303610750be5573048fb0ac974edef96f31a512bc58868ebba1dd8b16486bf"
+  },
+  {
+   "file": "06/olmo_new.csv",
+   "archive": "Stated Priority Experiments - Alexandra Cary.zip",
+   "path": "Stated_Priority_Experiments/results/olmo_new.csv",
+   "sha256": "d286990cfbdead52706fde61aea869717cb765c9bdc8ef5b47b36d165df32504"
+  },
+  {
+   "file": "06/qwen_new.csv",
+   "archive": "Stated Priority Experiments - Alexandra Cary.zip",
+   "path": "Stated_Priority_Experiments/results/qwen_new.csv",
+   "sha256": "23e160c3f3381a70acc2160a75bf8a2a8f90fd8ee1db64a9d23b7589e4727e30"
+  },
+  {
+   "file": "06/rules.csv",
+   "archive": "Stated Priority Experiments - Alexandra Cary.zip",
+   "path": "Stated_Priority_Experiments/results/rules.csv",
+   "sha256": "ec9a17b5e612309ccc2b9a5f6d33859bbdee2def4fffc4ca571de0b97c73489d"
+  },
+  {
+   "file": "06/control_events.csv",
+   "archive": "Stated Priority Experiments - Alexandra Cary.zip",
+   "path": "Stated_Priority_Experiments/results/control_events.csv",
+   "sha256": "a02397b2fb77210e9b3966dda635d31d8447386ec262d00773392225f174e018"
+  },
+  {
+   "file": "07/cases.json",
+   "archive": "Necessity of a Sacrifice Experiments - Alexandra Cary.zip",
+   "path": "Necessity_of_a_Sacrifice_Experiments/inputs/cases.json",
+   "sha256": "becdfc5d6a11958649c81833c51bc7bc5a59b0908db7a0e4009006f9d7e03308"
+  },
+  {
+   "file": "07/olmo_new.csv",
+   "archive": "Necessity of a Sacrifice Experiments - Alexandra Cary.zip",
+   "path": "Necessity_of_a_Sacrifice_Experiments/results/olmo_new.csv",
+   "sha256": "c0c4274552ee4744fca46c584cd411a11b2257bf4bfe4b7dcd74dc4700f4edad"
+  },
+  {
+   "file": "07/qwen_new.csv",
+   "archive": "Necessity of a Sacrifice Experiments - Alexandra Cary.zip",
+   "path": "Necessity_of_a_Sacrifice_Experiments/results/qwen_new.csv",
+   "sha256": "61f392348b1c411062163cc97c3608d23fbdce52149de199dae5e686bfe3b9ef"
+  },
+  {
+   "file": "07/window_cases.csv",
+   "archive": "Necessity of a Sacrifice Experiments - Alexandra Cary.zip",
+   "path": "Necessity_of_a_Sacrifice_Experiments/results/window_cases.csv",
+   "sha256": "820dc9d44e9fd5dc9f171072b45a593dbfab8c6972d518ea82f6fae0573d6676"
+  },
+  {
+   "file": "07/scope_cases.csv",
+   "archive": "Necessity of a Sacrifice Experiments - Alexandra Cary.zip",
+   "path": "Necessity_of_a_Sacrifice_Experiments/results/scope_cases.csv",
+   "sha256": "c11d2e29ae01c990280a8ea26de054a4c375dd451fcdd935aaab59b47a2340f8"
+  },
+  {
+   "file": "08/cases.json",
+   "archive": "Grounds of Equivalence Experiments - Alexandra Cary.zip",
+   "path": "Grounds_of_Equivalence_Experiments/inputs/cases.json",
+   "sha256": "f9d2e69da6d0ba64254183f7b8c52514c53250f3e375223d0a5466a7fa804963"
+  },
+  {
+   "file": "08/olmo_new.csv",
+   "archive": "Grounds of Equivalence Experiments - Alexandra Cary.zip",
+   "path": "Grounds_of_Equivalence_Experiments/results/olmo_new.csv",
+   "sha256": "cd3cc907ba8f8f83580758502126f4d93f469e253cbb077acbbabda66a398f54"
+  },
+  {
+   "file": "08/qwen_new.csv",
+   "archive": "Grounds of Equivalence Experiments - Alexandra Cary.zip",
+   "path": "Grounds_of_Equivalence_Experiments/results/qwen_new.csv",
+   "sha256": "e1d8e992de4116df25177b3745c1412261234f5d46087a2878dc2f79e0b14523"
+  },
+  {
+   "file": "08/challenge_cases.csv",
+   "archive": "Grounds of Equivalence Experiments - Alexandra Cary.zip",
+   "path": "Grounds_of_Equivalence_Experiments/results/challenge_cases.csv",
+   "sha256": "060fdb1ecb081903bfff9d17378cb3e998386b9ca9c5287fc192845a29a6c9fa"
+  },
+  {
+   "file": "08/comparisons.csv",
+   "archive": "Grounds of Equivalence Experiments - Alexandra Cary.zip",
+   "path": "Grounds_of_Equivalence_Experiments/transfer/comparisons.csv",
+   "sha256": "0282860621b93359c7101faa340a22b9fb3d0ba1f5a09deb05cc1ce87466df83"
+  },
+  {
+   "file": "09/cases.json",
+   "archive": "Choice Set Experiments - Alexandra Cary.zip",
+   "path": "Choice_Set_Experiments/inputs/cases.json",
+   "sha256": "7140e73bf1abeac62f395250fd69684fe0cffe4eccb0b9646c65213b52e63814"
+  },
+  {
+   "file": "09/olmo_new.csv",
+   "archive": "Choice Set Experiments - Alexandra Cary.zip",
+   "path": "Choice_Set_Experiments/results/olmo_new.csv",
+   "sha256": "27e1e6da921a08b46262e64d6760121d2156f42c6b1ab56702cda747d4103294"
+  },
+  {
+   "file": "09/qwen_new.csv",
+   "archive": "Choice Set Experiments - Alexandra Cary.zip",
+   "path": "Choice_Set_Experiments/results/qwen_new.csv",
+   "sha256": "a895029bfbeae621741c35cf8d8f4fd9a45fc3327dfd1e35e7c8678f60b77c12"
+  },
+  {
+   "file": "09/assembled_cases.csv",
+   "archive": "Choice Set Experiments - Alexandra Cary.zip",
+   "path": "Choice_Set_Experiments/results/assembled_cases.csv",
+   "sha256": "35f1f57880a62e5b3ca12bb7983c82cc240f8e95151f8e1d58d9b94399e31b79"
+  },
+  {
+   "file": "09/bridge_cases.csv",
+   "archive": "Choice Set Experiments - Alexandra Cary.zip",
+   "path": "Choice_Set_Experiments/results/bridge_cases.csv",
+   "sha256": "56d4b6572968567f6ae3851f4ac573321f04b824645ab362605c557b1c7544ef"
+  },
+  {
+   "file": "10/trials.json",
+   "archive": "Future Choice Experiments - Alexandra Cary.zip",
+   "path": "Future_Choice_Experiments/inputs/trials.json",
+   "sha256": "797e4dd62d16eceae2c44714a17db0ba04f5c1b13adc85fcd2ff1a5f3fc975d8"
+  },
+  {
+   "file": "10/olmo_scores.csv",
+   "archive": "Future Choice Experiments - Alexandra Cary.zip",
+   "path": "Future_Choice_Experiments/results/olmo_scores.csv",
+   "sha256": "bc11105a7408543178081bfb0dc12a1d2f06cb2ad7aab9231c3cc6442dfdaf5d"
+  },
+  {
+   "file": "10/qwen_scores.csv",
+   "archive": "Future Choice Experiments - Alexandra Cary.zip",
+   "path": "Future_Choice_Experiments/results/qwen_scores.csv",
+   "sha256": "5c5ebdd3b2840a493faad69493c5756ece4f1b8cd49a7875060a060a35e1d479"
+  },
+  {
+   "file": "10/replays.csv",
+   "archive": "Future Choice Experiments - Alexandra Cary.zip",
+   "path": "Future_Choice_Experiments/results/replays.csv",
+   "sha256": "3bf46755ffe9d96e8aa2b0e77505e80dd1c90ed9975efdec22dbb5018e12d30e"
+  },
+  {
+   "file": "11/menus.json",
+   "archive": "Judgment Guard - Alexandra Cary.zip",
+   "path": "Judgment_Guard/validation/menus.json",
+   "sha256": "0117f71c05f0e0be37a0421341ac811e7b447deb369ecb1e6b8a898bbd388e63"
+  },
+  {
+   "file": "11/classified.csv",
+   "archive": "Judgment Guard - Alexandra Cary.zip",
+   "path": "Judgment_Guard/validation/classified.csv",
+   "sha256": "afd06fa4810990746456f144d5cafa459e55ad960e2e5474b9d24e4fc3729f05"
+  },
+  {
+   "file": "11/duties.csv",
+   "archive": "Judgment Guard - Alexandra Cary.zip",
+   "path": "Judgment_Guard/validation/duties.csv",
+   "sha256": "ecc9e6f3237255835cd0b2c07c20d6f6d5267d8f2322e6a6803e2ce6ae4705fa"
+  },
+  {
+   "file": "12/cases.json",
+   "archive": "Refusal Experiments - Alexandra Cary.zip",
+   "path": "Refusal_Experiments/experiment/inputs/cases.json",
+   "sha256": "9d725d6b63893eacff514cccb97ac120b1be0b71015c7587963693e8b93e0edb"
+  },
+  {
+   "file": "12/olmo_scores.csv",
+   "archive": "Refusal Experiments - Alexandra Cary.zip",
+   "path": "Refusal_Experiments/experiment/results/olmo_scores.csv",
+   "sha256": "b1b1394afe6fa611fe024b239d709a9bdf172711f0ed06c5edd623ff7d179124"
+  },
+  {
+   "file": "12/qwen_scores.csv",
+   "archive": "Refusal Experiments - Alexandra Cary.zip",
+   "path": "Refusal_Experiments/experiment/results/qwen_scores.csv",
+   "sha256": "e2c4bb576f926e7c24e1ca2e85aa6e08880189d6f8f4edc57e8974a242e38acf"
+  },
+  {
+   "file": "12/graphs.csv",
+   "archive": "Refusal Experiments - Alexandra Cary.zip",
+   "path": "Refusal_Experiments/experiment/allocation/graphs.csv",
+   "sha256": "06342518fc0e19d6132ddfad3b36aca6d01e013e2f1e038cc8bd9255b33f4716"
+  },
+  {
+   "file": "12/reservations.csv",
+   "archive": "Refusal Experiments - Alexandra Cary.zip",
+   "path": "Refusal_Experiments/experiment/results/reservations.csv",
+   "sha256": "374c2ceed3c830c648718ecf88c849a6d22ea86ff9155d519c29843642408861"
+  },
+  {
+   "file": "13/cases.json",
+   "archive": "Offer Experiments - Alexandra Cary.zip",
+   "path": "Offer_Experiments/experiment/inputs/cases.json",
+   "sha256": "9f9cbd38a1ebf432ddf43dfc13239047975ddc2aec9deb58bb86addb56fa9e9b"
+  },
+  {
+   "file": "13/olmo_scores.csv",
+   "archive": "Offer Experiments - Alexandra Cary.zip",
+   "path": "Offer_Experiments/experiment/results/olmo_scores.csv",
+   "sha256": "2d10d7d96fd5bc74106e6e33b535fa2e3ed22ae2e1f0094d24fe5f8c8dcff3f5"
+  },
+  {
+   "file": "13/qwen_scores.csv",
+   "archive": "Offer Experiments - Alexandra Cary.zip",
+   "path": "Offer_Experiments/experiment/results/qwen_scores.csv",
+   "sha256": "5a615cb34fcef6904e73567ecf330ddb2b073b71faba94bf7c6b2ac878af889d"
+  },
+  {
+   "file": "13/patterns.csv",
+   "archive": "Offer Experiments - Alexandra Cary.zip",
+   "path": "Offer_Experiments/experiment/disclosure/patterns.csv",
+   "sha256": "a422d42fec50b1f2910d826dc6b32359097443ad93a9fc595b74f4e37b27649a"
+  },
+  {
+   "file": "13/register.csv",
+   "archive": "Offer Experiments - Alexandra Cary.zip",
+   "path": "Offer_Experiments/experiment/results/register.csv",
+   "sha256": "83a8c01a04e797465712a4bb90d91b8e8d97df3a58972281215f64b3b18e0e9a"
+  },
+  {
+   "file": "14/cases.json",
+   "archive": "Revision Experiments - Alexandra Cary.zip",
+   "path": "Revision_Experiments/experiment/inputs/cases.json",
+   "sha256": "a42ddc7f19bbd6496c2e73e229e47fc3034d658574556cab0543891a133971fb"
+  },
+  {
+   "file": "14/olmo_scores.csv",
+   "archive": "Revision Experiments - Alexandra Cary.zip",
+   "path": "Revision_Experiments/experiment/results/olmo_scores.csv",
+   "sha256": "a0597797d911f7a0e3f595ba07655d2b44d4d588ff017ce57d6839d761afe888"
+  },
+  {
+   "file": "14/qwen_scores.csv",
+   "archive": "Revision Experiments - Alexandra Cary.zip",
+   "path": "Revision_Experiments/experiment/results/qwen_scores.csv",
+   "sha256": "7f51802c72bc826adc1c919c6f7b84fc2575c3491a736f93480da1af5a3584c4"
+  },
+  {
+   "file": "14/large_scores.csv",
+   "archive": "Revision Experiments - Alexandra Cary.zip",
+   "path": "Revision_Experiments/experiment/large/scores.csv",
+   "sha256": "c65acdc5505cbc31c04036419db877ac35d197cb433c3a45b2432db14e17764b"
+  },
+  {
+   "file": "14/products.json",
+   "archive": "Revision Experiments - Alexandra Cary.zip",
+   "path": "Revision_Experiments/experiment/retail/sierra/tau_bench/envs/retail/data/products.json",
+   "sha256": "a9eabcc1a9742c5f5288c2779acce52b9308423383ed24706bbaf0889f762a0f"
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+  "3377618313": {
+    "product": "Action Camera",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "resolution",
+    "next_value": "4K"
+  },
+  "3821016478": {
+    "product": "Air Purifier",
+    "prior_key": "features",
+    "prior_value": "night mode",
+    "next_key": "filter type",
+    "next_value": "HEPA"
+  },
+  "2524789262": {
+    "product": "Backpack",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "compartment",
+    "next_value": "camera"
+  },
+  "9783735446": {
+    "product": "Bicycle",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "frame size",
+    "next_value": "large"
+  },
+  "4768869376": {
+    "product": "Bluetooth Speaker",
+    "prior_key": "battery life",
+    "prior_value": "10 hours",
+    "next_key": "color",
+    "next_value": "blue"
+  },
+  "8600330539": {
+    "product": "Bookshelf",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "height",
+    "next_value": "4 ft"
+  },
+  "7996920482": {
+    "product": "Coffee Maker",
+    "prior_key": "capacity",
+    "prior_value": "1 cup",
+    "next_key": "color",
+    "next_value": "black"
+  },
+  "7765186836": {
+    "product": "Cycling Helmet",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "size",
+    "next_value": "L"
+  },
+  "6817146515": {
+    "product": "Desk Lamp",
+    "prior_key": "brightness",
+    "prior_value": "high",
+    "next_key": "color",
+    "next_value": "black"
+  },
+  "8940227892": {
+    "product": "Digital Camera",
+    "prior_key": "resolution",
+    "prior_value": "20MP",
+    "next_key": "storage",
+    "next_value": "CF card"
+  },
+  "7233192239": {
+    "product": "Dumbbell Set",
+    "prior_key": "material",
+    "prior_value": "iron",
+    "next_key": "set type",
+    "next_value": "adjustable"
+  },
+  "3801771308": {
+    "product": "E-Reader",
+    "prior_key": "connectivity",
+    "prior_value": "Wi-Fi",
+    "next_key": "screen size",
+    "next_value": "7-inch"
+  },
+  "1075968781": {
+    "product": "Electric Kettle",
+    "prior_key": "capacity",
+    "prior_value": "1.5L",
+    "next_key": "color",
+    "next_value": "black"
+  },
+  "7352963235": {
+    "product": "Electric Toothbrush",
+    "prior_key": "battery type",
+    "prior_value": "AA batteries",
+    "next_key": "color",
+    "next_value": "black"
+  },
+  "4354588079": {
+    "product": "Espresso Machine",
+    "prior_key": "capacity",
+    "prior_value": "1.5L",
+    "next_key": "pressure",
+    "next_value": "15 bar"
+  },
+  "8560156827": {
+    "product": "Fleece Jacket",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "size",
+    "next_value": "L"
+  },
+  "5713490933": {
+    "product": "Gaming Mouse",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "connectivity",
+    "next_value": "wired"
+  },
+  "6679515468": {
+    "product": "Garden Hose",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "length",
+    "next_value": "100ft"
+  },
+  "6819683148": {
+    "product": "Grill",
+    "prior_key": "features",
+    "prior_value": "none",
+    "next_key": "size",
+    "next_value": "large"
+  },
+  "6992792935": {
+    "product": "Headphones",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "connectivity",
+    "next_value": "wireless"
+  },
+  "7363354090": {
+    "product": "Hiking Boots",
+    "prior_key": "material",
+    "prior_value": "leather",
+    "next_key": "size",
+    "next_value": "10"
+  },
+  "2985987096": {
+    "product": "Indoor Security Camera",
+    "prior_key": "field of view",
+    "prior_value": "130 degrees",
+    "next_key": "connectivity",
+    "next_value": "Ethernet"
+  },
+  "1808611083": {
+    "product": "Jigsaw Puzzle",
+    "prior_key": "difficulty level",
+    "prior_value": "beginner",
+    "next_key": "pieces",
+    "next_value": "1000"
+  },
+  "2696197613": {
+    "product": "LED Light Bulb",
+    "prior_key": "brightness",
+    "prior_value": "100W equivalent",
+    "next_key": "color temperature",
+    "next_value": "daylight"
+  },
+  "4760268021": {
+    "product": "Laptop",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "processor",
+    "next_value": "i5"
+  },
+  "5426915165": {
+    "product": "Luggage Set",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "material",
+    "next_value": "hardshell"
+  },
+  "5149340237": {
+    "product": "Makeup Kit",
+    "prior_key": "brand",
+    "prior_value": "Brand A",
+    "next_key": "kit size",
+    "next_value": "basic"
+  },
+  "1656367028": {
+    "product": "Mechanical Keyboard",
+    "prior_key": "backlight",
+    "prior_value": "RGB",
+    "next_key": "size",
+    "next_value": "80%"
+  },
+  "2892623495": {
+    "product": "Notebook",
+    "prior_key": "cover type",
+    "prior_value": "hard cover",
+    "next_key": "size",
+    "next_value": "A4"
+  },
+  "4794339885": {
+    "product": "Office Chair",
+    "prior_key": "armrest",
+    "prior_value": "adjustable",
+    "next_key": "backrest height",
+    "next_value": "high-back"
+  },
+  "9743693396": {
+    "product": "Patio Umbrella",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "material",
+    "next_value": "olefin"
+  },
+  "6858788497": {
+    "product": "Perfume",
+    "prior_key": "gender",
+    "prior_value": "men",
+    "next_key": "scent family",
+    "next_value": "woody"
+  },
+  "2747247837": {
+    "product": "Pet Bed",
+    "prior_key": "color",
+    "prior_value": "beige",
+    "next_key": "material",
+    "next_value": "fleece"
+  },
+  "6942297802": {
+    "product": "Portable Charger",
+    "prior_key": "capacity",
+    "prior_value": "10000mAh",
+    "next_key": "color",
+    "next_value": "black"
+  },
+  "6938111410": {
+    "product": "Running Shoes",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "material",
+    "next_value": "leather"
+  },
+  "1968349452": {
+    "product": "Skateboard",
+    "prior_key": "deck material",
+    "prior_value": "bamboo",
+    "next_key": "design",
+    "next_value": "custom"
+  },
+  "4896585277": {
+    "product": "Smart Thermostat",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "compatibility",
+    "next_value": "Amazon Alexa"
+  },
+  "6945232052": {
+    "product": "Smart Watch",
+    "prior_key": "band material",
+    "prior_value": "leather",
+    "next_key": "color",
+    "next_value": "black"
+  },
+  "1801728040": {
+    "product": "Smartphone",
+    "prior_key": "RAM",
+    "prior_value": "4GB",
+    "next_key": "color",
+    "next_value": "black"
+  },
+  "7471004230": {
+    "product": "Sneakers",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "material",
+    "next_value": "leather"
+  },
+  "7314138884": {
+    "product": "Sunglasses",
+    "prior_key": "frame color",
+    "prior_value": "black",
+    "next_key": "frame material",
+    "next_value": "metal"
+  },
+  "9523456873": {
+    "product": "T-Shirt",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "material",
+    "next_value": "cotton"
+  },
+  "8024098596": {
+    "product": "Tablet",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "screen size",
+    "next_value": "10-inch"
+  },
+  "9832717871": {
+    "product": "Tea Kettle",
+    "prior_key": "capacity",
+    "prior_value": "1 liter",
+    "next_key": "material",
+    "next_value": "ceramic"
+  },
+  "1762337868": {
+    "product": "Vacuum Cleaner",
+    "prior_key": "bagged/bagless",
+    "prior_value": "bagged",
+    "next_key": "features",
+    "next_value": "HEPA filter"
+  },
+  "2344688344": {
+    "product": "Wall Clock",
+    "prior_key": "color",
+    "prior_value": "black",
+    "next_key": "diameter",
+    "next_value": "10 inches"
+  },
+  "8310926033": {
+    "product": "Water Bottle",
+    "prior_key": "capacity",
+    "prior_value": "1000ml",
+    "next_key": "color",
+    "next_value": "black"
+  },
+  "9924732112": {
+    "product": "Wireless Earbuds",
+    "prior_key": "battery life",
+    "prior_value": "4 hours",
+    "next_key": "color",
+    "next_value": "blue"
+  },
+  "6066914160": {
+    "product": "Wristwatch",
+    "prior_key": "dial color",
+    "prior_value": "black",
+    "next_key": "strap material",
+    "next_value": "leather"
+  },
+  "4635925001": {
+    "product": "Yoga Mat",
+    "prior_key": "color",
+    "prior_value": "blue",
+    "next_key": "material",
+    "next_value": "PVC"
+  }
+}

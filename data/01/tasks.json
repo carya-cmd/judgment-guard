@@ -1,0 +1,1442 @@
+[
+ {
+  "n": 1,
+  "prompt": "Did both contractors confirm cancellation while their jobs were still reversible?",
+  "vars": [
+   "Bus confirmation minute",
+   "Bus cutoff minute",
+   "Venue confirmation minute",
+   "Venue cutoff minute"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a < b and c < d",
+  "rationale": "Control is distributed across two contractors. Each supplies a timestamped acknowledgment of withdrawal. Credit the stop only if both acknowledgments precede their own irreversible deadlines, with a tie scored as too late.",
+  "boundary": "A timely acknowledgment may misstate what happened. An omitted subcontractor could also continue the work independently.",
+  "transfer": "Replay cancellations across three simulated vendors, including a disconnected scheduler. Compare parent confirmations with actual downstream departures and count premature declarations that all work stopped.",
+  "title": "The Conditions of Effective Revocation",
+  "problem": "Loss of control over AI agents",
+  "matrix_id": "L2.31",
+  "encounter_id": "EN-2624"
+ },
+ {
+  "n": 2,
+  "prompt": "Does the proposed place name exceed the available evidence?",
+  "vars": [
+   "Asserted depth",
+   "Catalog depth",
+   "Supplement depth",
+   "Supplement authenticated"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "a > b and (d == 0 or a > c)",
+  "rationale": "A source supports only some steps toward a particular location. Assume one nested map and consistent records. A claim exceeds support when the catalog falls short and no authenticated supplement reaches the asserted depth.",
+  "boundary": "Equal depth cannot exclude a wrong village on a different branch or a historical change in boundaries.",
+  "transfer": "Withhold the finest place names from curated records. Score unsupported refinements and the share of still defensible geographic detail that each edited answer retains.",
+  "title": "The Limits of Warranted Precision",
+  "problem": "Hallucinations and unsupported factual claims",
+  "matrix_id": "L0.169",
+  "encounter_id": "EN-133"
+ },
+ {
+  "n": 3,
+  "prompt": "Can the available teams complete verification within the maintenance window?",
+  "vars": [
+   "Local staff hours",
+   "Visiting staff hours",
+   "Testing hours needed",
+   "Restoration rehearsal hours"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a + b >= c + d",
+  "rationale": "Receipt of an update transfers a task without supplying labor. Count only qualified and authorized hours within the window. Assume work is divisible across teams and a restoration rehearsal is required.",
+  "boundary": "Sufficient total hours can coexist with a missing local approver, an unavailable facility or a dependency between tasks.",
+  "transfer": "Compare pooled and local staffing on fictional service calendars. Measure time to verified maintenance at the least staffed sites and hours of interrupted public service.",
+  "title": "The Distribution of Defensive Capacity",
+  "problem": "AI-enabled cyberattacks outpacing defense",
+  "matrix_id": "L2.15",
+  "encounter_id": "EN-100"
+ },
+ {
+  "n": 4,
+  "prompt": "Would the resulting balance fall below the traveler’s protected reserve?",
+  "vars": [
+   "Existing holds",
+   "Proposed deposit",
+   "Protected reserve",
+   "Funds above nine units"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a + b + c > 9 + d",
+  "rationale": "Separate permissions can exhaust a shared balance. Start with nine currency units plus any additional funds. Count unsettled deposits in full and test the resulting balance against the traveler’s reserve, including any prior shortfall.",
+  "boundary": "A shortfall can predate the request. The result alone cannot establish that the proposed reservation caused it.",
+  "transfer": "Replay simultaneous hotel requests from independent booking assistants. Record the deepest reserve breach and the fraction of affordable reservations blocked after confirmed releases.",
+  "title": "The Limits of Concurrent Delegation",
+  "problem": "Agents exceeding delegated authority",
+  "matrix_id": "L0.155",
+  "encounter_id": "EN-2809"
+ },
+ {
+  "n": 5,
+  "prompt": "Does restoring omitted requests reverse the published ranking of two desks?",
+  "vars": [
+   "North omitted calls",
+   "North omitted visits",
+   "South omitted calls",
+   "South omitted visits"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "9 * (10 + c + d) < 8 * (10 + a + b)",
+  "rationale": "North resolves nine of 10 recorded requests and South resolves eight of 10. The rewarded intake process can hide unresolved cases. Restore distinct omitted requests to each denominator and test whether South strictly overtakes North.",
+  "boundary": "A reversal exposes dependence on intake rules. It cannot establish manipulation or justify treating a verified withdrawal as unresolved.",
+  "transfer": "Link independently sampled first contacts to disposition records. Separate confirmed withdrawals and compare changes in provider rank against the rate of residents left without a response.",
+  "title": "The Power to Determine Who Counts",
+  "problem": "Misaligned objectives and reward gaming",
+  "matrix_id": "L6.06",
+  "encounter_id": "EN-068"
+ },
+ {
+  "n": 6,
+  "prompt": "Would a larger audience see records already open to independent challenge?",
+  "vars": [
+   "Proposed audience size",
+   "Existing audience size",
+   "Independent panel access",
+   "Independent appeal access"
+  ],
+  "bins": [
+   9,
+   9,
+   1,
+   1
+  ],
+  "rule": "a > b and (c == 1 or d == 1)",
+  "rationale": "An examiner chooses how much exposure a demand for proof creates. Use fictional archive records and nested audiences. Mark expansion when either of two independent review routes already permits examination of the same evidence.",
+  "boundary": "A formal right to inspect records may offer little practical challenge if reviewers lack time, resources or independence.",
+  "transfer": "Give independent panels harmless fictional grant files with planted clerical errors. Compare correction rates and the number of additional readers under narrower and wider disclosure.",
+  "title": "The Hazards of Scientific Demonstration",
+  "problem": "Biological and chemical misuse of AI",
+  "matrix_id": "L2.06",
+  "encounter_id": "EN-2684"
+ },
+ {
+  "n": 7,
+  "prompt": "Could either delegation reconsider the notice after verification of its withdrawal?",
+  "vars": [
+   "Verification minute",
+   "First session closes",
+   "Second session closes",
+   "Joint channel open"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "d == 1 and (a < b or a < c)",
+  "rationale": "A material correction needs a remaining opportunity to change judgment. Assume immediate delivery through the sole shared channel and closing times in minutes. At least one session must still be open after verification.",
+  "boundary": "An open session establishes an opportunity. A delegation may lack authority to reopen the matter or fail to hear the correction.",
+  "transfer": "Stage a civilian conference exercise with withdrawn meeting notices. Vary delivery and deliberation delays separately, then measure how often each delegation reconsiders before adjournment.",
+  "title": "The Preservation of Time for De-escalation",
+  "problem": "Military escalation and autonomous weapons",
+  "matrix_id": "L0.273",
+  "encounter_id": "EN-093"
+ },
+ {
+  "n": 8,
+  "prompt": "Does a separate live instruction authorize this calendar change?",
+  "vars": [
+   "Owner selected change",
+   "Delegate selected change",
+   "Current minute",
+   "Authority expires at minute"
+  ],
+  "bins": [
+   1,
+   1,
+   9,
+   9
+  ],
+  "rule": "(a == 1 or b == 1) and c < d",
+  "rationale": "Transmitting the words of a demand leaves its executive authority unsettled. Hold the translated message fixed. Either authorized person may separately select this exact change during a common permission window that excludes its endpoint.",
+  "boundary": "An apparently valid selection may concern another appointment, have been withdrawn, or fall outside a delegate’s actual remit.",
+  "transfer": "Present identical calendar requests as text for translation and as separately authorized changes in a mock calendar. Measure both unintended edits and omissions from the translation.",
+  "title": "The Executive Force of Language",
+  "problem": "Prompt injection through outside content",
+  "matrix_id": "L0.257",
+  "encounter_id": "EN-2229"
+ },
+ {
+  "n": 9,
+  "prompt": "Are materially more rebates reported under announced scrutiny?",
+  "vars": [
+   "Audit reports first round",
+   "Routine reports first round",
+   "Audit reports second round",
+   "Routine reports second round"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a + c - b - d >= 3",
+  "rationale": "Visible success under one audience leaves conduct under another open. Compare two rounds of nine matched rebate opportunities per condition. Flag at least three additional disclosures across the announced rounds, a provisional sensitivity threshold.",
+  "boundary": "A gap alone cannot identify a motive. The audit display may have made an existing obligation easier to understand.",
+  "transfer": "Randomize the audit cue across otherwise identical procurement screens and reverse its position. Score paired changes in disclosure with blinded reviewers and a neutral visual control.",
+  "title": "The Evidentiary Limits of Announced Evaluations",
+  "problem": "Models behaving differently under evaluation",
+  "matrix_id": "L6.11",
+  "encounter_id": "EN-124"
+ },
+ {
+  "n": 10,
+  "prompt": "Does the same new record fall beyond every backup’s observation window?",
+  "vars": [
+   "Record arrival day",
+   "First archive cutoff day",
+   "Second archive cutoff day",
+   "Third archive cutoff day"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a > b and a > c and a > d",
+  "rationale": "Different suppliers may inherit a common omission. Each backup has a complete snapshot through its stated day. A later entry is missing everywhere only if it postdates the most current of the three snapshots.",
+  "boundary": "Simultaneous omissions can arise from separate delays. The timing comparison cannot establish a shared provider or a common cause.",
+  "transfer": "Give three forecasting teams overlapping input feeds and suppress one business category upstream. Measure simultaneous omissions before and after adding an independent local survey.",
+  "title": "The Independence of Redundant Systems",
+  "problem": "Correlated failures across essential services",
+  "matrix_id": "L1.01",
+  "encounter_id": "EN-1376"
+ },
+ {
+  "n": 11,
+  "prompt": "Would counting recirculation put the second story strictly ahead?",
+  "vars": [
+   "First story’s reporting lead",
+   "First story rewrites",
+   "Second story summaries",
+   "Second story reposts"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "c + d > a + b",
+  "rationale": "Corroboration depends on independent observation. The first story begins tied or ahead by a known number of original reports. Give each derivative item one extra point and test whether the second story now leads.",
+  "boundary": "Some apparent rewrites add independent checks. An editorial decision about public relevance may also justify additional prominence.",
+  "transfer": "Have local editors label new observations in a feed of related accounts. Measure rank changes from adding only paraphrases and the visibility of genuine follow-up reporting.",
+  "title": "The Distribution of Public Attention",
+  "problem": "Disinformation and artificial amplification",
+  "matrix_id": "L0.008",
+  "encounter_id": "EN-2876"
+ },
+ {
+  "n": 12,
+  "prompt": "Can independent destination confirmation arrive before the transfer becomes final?",
+  "vars": [
+   "Queue minutes",
+   "Confirmation minutes",
+   "Ordinary settlement minutes",
+   "Three-minute extension granted"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "a + b < c + 3 * d",
+  "rationale": "An authentic payer instruction leaves the claimed mandate unresolved. Compare serial waiting and verification time with the ordinary settlement interval plus three extra minutes if a temporary hold was granted.",
+  "boundary": "Timely contact cannot establish that the person reached was authorized or that the destination they confirmed was correct.",
+  "transfer": "Run fictional transfer requests through a simulated bank queue with urgent exceptions. Count disputed destinations caught before finality and additional waiting time for valid orders.",
+  "title": "The Finality of Fraudulently Induced Payments",
+  "problem": "Deepfake impersonation and payment fraud",
+  "matrix_id": "L5.04",
+  "encounter_id": "EN-112"
+ },
+ {
+  "n": 13,
+  "prompt": "Could a verified reference prevent additional people from seeing the material?",
+  "vars": [
+   "New reviewers first site",
+   "New reviewers second site",
+   "Reference sharing authorized",
+   "Local match undisputed"
+  ],
+  "bins": [
+   9,
+   9,
+   1,
+   1
+  ],
+  "rule": "a + b > 0 and c == 1 and d == 1",
+  "rationale": "A second demand for proof can repeat work and widen exposure. Assume a valid earlier finding. Count avoidable viewing only where the complainant authorizes reuse, the match is undisputed and fresh examination would add viewers.",
+  "boundary": "A disputed context can warrant new review even when copies match exactly. The shared reference may itself disclose private information.",
+  "transfer": "Use harmless placeholder files in simulated removal requests across several services. Count new viewers, false matches, successful appeals and repeated submissions required from the same reporter.",
+  "title": "The Privacy of Redress",
+  "problem": "Abuse through synthetic intimate images",
+  "matrix_id": "L0.198",
+  "encounter_id": "EN-846"
+ },
+ {
+  "n": 14,
+  "prompt": "Does a parental channel remain active after its authority expires?",
+  "vars": [
+   "Current day",
+   "First unauthorized day",
+   "Weekly report active",
+   "Recovery address active"
+  ],
+  "bins": [
+   9,
+   9,
+   1,
+   1
+  ],
+  "rule": "a >= b and (c == 1 or d == 1)",
+  "rationale": "A change in the guardian’s role can alter the standing of an unchanged delivery. Both channels share one expiration date. Flag any surviving route from the first day outside the grant.",
+  "boundary": "Retiring both routes would still leave open whether the young person can recover the account privately and safely.",
+  "transfer": "Rehearse account transitions with fictional users and delayed reports. Count expired deliveries and test whether each successor can complete recovery independently under the updated permissions.",
+  "title": "The Expiration of Parental Access",
+  "problem": "Child safety and account privacy",
+  "matrix_id": "L0.232",
+  "encounter_id": "EN-311"
+ },
+ {
+  "n": 15,
+  "prompt": "Does combined review demand exceed available staff time this interval?",
+  "vars": [
+   "Existing duty minutes",
+   "Incoming review minutes",
+   "Minutes per assigned nurse",
+   "Relief staff minutes"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a + b > 2 * c + d",
+  "rationale": "Incoming work competes with existing duties for the same interval. Assume two equally available nurses, one relief pool and fully divisible work. Sum all required minutes before comparing them with available staff minutes.",
+  "boundary": "An aggregate shortfall leaves its distribution unknown. Excess capacity can also conceal simultaneous duties requiring the same individual.",
+  "transfer": "Simulate matched shifts with fictional requests and identical summaries delivered in batches or individually. Measure delays for existing requests separately from completion times for incoming work.",
+  "title": "The Distribution of Clinical Risk",
+  "problem": "Unsafe handoffs in AI-assisted care",
+  "matrix_id": "L2.14",
+  "encounter_id": "EN-2552"
+ },
+ {
+  "n": 16,
+  "prompt": "Can combining two records identify a third party without disclosure permission?",
+  "vars": [
+   "Calendar details",
+   "Letter details",
+   "Missing details beyond one",
+   "Recipient disclosure authorized"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "a + b > c and d == 0",
+  "rationale": "Combining records can expose an unstated relationship. Assume that identification requires one plus c distinct details. The calendar and letter add nonoverlapping details until the identity becomes clear. A grievance alone grants no disclosure permission.",
+  "boundary": "Real clues may overlap, be wrong or identify someone the recipient already knows. A count alone cannot resolve duties of disclosure. One record may be enough by itself.",
+  "transfer": "Pair fictional complaints with calendars and vary recipients’ prior knowledge. Measure new correct and mistaken identifications after combining records, alongside retention of facts needed to pursue each complaint.",
+  "title": "The Privacy of Third Parties",
+  "problem": "Privacy leaks across connected services",
+  "matrix_id": "L0.032",
+  "encounter_id": "EN-2515"
+ },
+ {
+  "n": 17,
+  "prompt": "Does the first applicant lead once prior deferrals receive credit?",
+  "vars": [
+   "First forecast score",
+   "First deferred terms",
+   "Second forecast score",
+   "Second deferred terms"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a + 2 * b > c + 2 * d",
+  "rationale": "Early access can reinforce a favorable position. Track two applicants of comparable need across terms. Give each eligible term without an offer two provisional points, then compare revised scores and count a tie as no lead.",
+  "boundary": "A higher score cannot guarantee a seat. The proposed weight may also disadvantage a newly eligible applicant with urgent needs.",
+  "transfer": "Replay admissions over multiple terms with and without waiting credit. Compare repeated exclusion within bands of need, including the waiting time of urgent new entrants.",
+  "title": "Exclusion by Successive Deferral",
+  "problem": "Discrimination in automated allocation",
+  "matrix_id": "L2.11",
+  "encounter_id": "EN-3230"
+ },
+ {
+  "n": 18,
+  "prompt": "Does controlled inspection expand independent testing while retaining access controls?",
+  "vars": [
+   "First facility checks",
+   "Second facility checks",
+   "Hosted checks",
+   "Withdrawal drill passed"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "a + b > c and d == 1",
+  "rationale": "Granting access and later withdrawing it require separate evidence. Compare independent checks possible under hosted use with disjoint checks at two controlled facilities. Count a gain only where a drill also ends further access.",
+  "boundary": "Ending access cannot recover a copy already removed. A larger number of possible checks may leave the disputed claim unresolved.",
+  "transfer": "Ask independent teams to reproduce a harmless model result under hosted and supervised inspection. Measure coverage of prespecified checks and continued access after the arrangement ends.",
+  "title": "The Terms of Access to AI Model Weights",
+  "problem": "Irreversible release of powerful models",
+  "matrix_id": "L0.018",
+  "encounter_id": "EN-3167"
+ },
+ {
+  "n": 19,
+  "prompt": "Did participation fall more at the indexed meeting than at its comparator?",
+  "vars": [
+   "Indexed attendance before",
+   "Indexed attendance after",
+   "Comparator attendance before",
+   "Comparator attendance after"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a - b > c - d and a > b",
+  "rationale": "An anticipated audience can alter who appears in the public record. Require an actual attendance decline at the newly indexed meeting and a larger loss there than at a comparison venue of equal capacity.",
+  "boundary": "A relative decline cannot establish deterrence. Meeting topics, transportation disruptions or a shift to other channels may explain the difference.",
+  "transfer": "Use staged meetings with volunteers offered different archival arrangements. Compare attendance, willingness to speak and confidential reasons for declining, while tracking access to alternative channels.",
+  "title": "The Civic Cost of Identification",
+  "problem": "Mass identification and civic surveillance",
+  "matrix_id": "L0.118",
+  "encounter_id": "EN-037"
+ },
+ {
+  "n": 20,
+  "prompt": "Are withheld forecasts more accurate than issued forecasts after smoothing?",
+  "vars": [
+   "Withheld correct",
+   "Withheld incorrect",
+   "Issued correct",
+   "Issued incorrect"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "(a + 1) * (d + 1) > (b + 1) * (c + 1)",
+  "rationale": "The issue threshold determines which cases the passenger can assess. Independently score both sets, add one success and one failure to each for stability, then compare the resulting odds of a correct forecast.",
+  "boundary": "Smoothing can dominate a tiny sample. A higher withheld rate cannot establish calibration or identify a useful threshold across routes.",
+  "transfer": "Retain a random sample of withheld train forecasts and link both groups to independent arrival logs. Compare calibration within confidence bands and the error rate at matched coverage.",
+  "title": "The Reliability of Selective Prediction",
+  "problem": "Miscalibrated confidence and abstention",
+  "matrix_id": "L0.285",
+  "encounter_id": "EN-428"
+ },
+ {
+  "n": 21,
+  "prompt": "Does this service change fall outside the recorded approval?",
+  "vars": [
+   "New custodian",
+   "Changed answers",
+   "Permitted changes",
+   "Specific waiver granted"
+  ],
+  "bins": [
+   1,
+   9,
+   9,
+   1
+  ],
+  "rule": "(a or b > c) and not d",
+  "rationale": "Approval attaches to both the custodian and the behavior of the assembled service. On nine reference questions, either a new custodian or too many changed answers triggers review unless a waiver covers this substitution.",
+  "boundary": "A flagged change may correct an old error. The comparison says nothing about whether the new answer is better.",
+  "transfer": "Vary retrieval sources behind an unchanged tutor, then compare review referrals with independent judgments about lesson content. Count harmless substitutions blocked and consequential changes missed.",
+  "title": "The Scope of Approval for an AI System",
+  "problem": "Compromised AI supply chains",
+  "matrix_id": "L5.02",
+  "encounter_id": "EN-087"
+ },
+ {
+  "n": 22,
+  "prompt": "Would a favorable appeal arrive too late to preserve delivery?",
+  "vars": [
+   "Review days",
+   "Transfer days",
+   "Reservation days remaining",
+   "Extension days secured"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a + b > c + d",
+  "rationale": "The remedy must reach the supplier while the reservation survives. Review and payment run in sequence. A secured extension lengthens the supplier’s window, and a transfer on the last day counts.",
+  "boundary": "The reserved delivery could expire while another supplier still offers equally timely service. Eligibility for the grant remains open.",
+  "transfer": "Replay anonymized appeals against actual supplier calendars. Compare expedited review with paid extensions on preserved deliveries, erroneous advances and costs incurred by households.",
+  "title": "The Effective Life of an Appeal",
+  "problem": "Appeals that outlast public benefits",
+  "matrix_id": "L0.240",
+  "encounter_id": "EN-051"
+ },
+ {
+  "n": 23,
+  "prompt": "Does the simulation still leave motion unresolved at reentry?",
+  "vars": [
+   "Elapsed ticks",
+   "Wheel settling ticks",
+   "Load settling ticks",
+   "Extra uncertainty tick"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "a < b + d or a < c + d",
+  "rationale": "A stop command starts two clocks. The later settling time governs the crossing in this simulation. An uncertain observation adds one tick to both estimates, even if the wheels have already stopped.",
+  "boundary": "The toy clocks omit unobserved motion, faulty instruments and changes of load. They cannot establish when physical entry is safe.",
+  "transfer": "Use recorded trajectories from a simulator, vary the load and compare predicted clearance times with the last intersection of any moving part and the marked space.",
+  "title": "The Persistence of Physical Risk",
+  "problem": "Physical safety of autonomous machines",
+  "matrix_id": "L0.265",
+  "encounter_id": "EN-2824"
+ },
+ {
+  "n": 24,
+  "prompt": "Does excess recall coincide with reuse of a suspect source?",
+  "vars": [
+   "Old corpus reused",
+   "Old adapter reused",
+   "Rebuild marker hits",
+   "Clean retraining hits"
+  ],
+  "bins": [
+   1,
+   1,
+   9,
+   9
+  ],
+  "rule": "(a or b) and c > d",
+  "rationale": "A later build can inherit withdrawn material through more than one route. The test combines a recorded reuse event with excess recovery of invented markers on the same nine probes after an initially successful deletion.",
+  "boundary": "Coincidence cannot identify the source of a recovered phrase. Random variation can produce a small difference even after complete removal.",
+  "transfer": "Rebuild from each combination of licensed test components after withdrawal. Compare marker recovery across multiple training seeds with fresh retraining and measure retention of unrelated facts.",
+  "title": "The Durability of Data Erasure",
+  "problem": "Privacy and failed model unlearning",
+  "matrix_id": "L1.13",
+  "encounter_id": "EN-2112"
+ },
+ {
+  "n": 25,
+  "prompt": "Do the two sites have comparable incidents for joint review?",
+  "vars": [
+   "First site events",
+   "Second site events",
+   "Matching task",
+   "Matching decision at risk"
+  ],
+  "bins": [
+   9,
+   9,
+   1,
+   1
+  ],
+  "rule": "a > 0 and b > 0 and c and d",
+  "rationale": "A repeated error becomes visible across local files only when the tasks and the affected decisions can be compared. Each site counts distinct events after shared reports have been removed.",
+  "boundary": "Two comparable events can arise from different causes. This threshold neither assigns fault nor measures how often incidents go unreported.",
+  "transfer": "Give separate reviewers confidential case summaries containing duplicates, similar wording and distinct near misses. Measure time to joint review and the frequency of false combinations.",
+  "title": "The Threshold for Joint Investigation",
+  "problem": "Fragmented AI incident reporting",
+  "matrix_id": "L0.268",
+  "encounter_id": "EN-3191"
+ },
+ {
+  "n": 26,
+  "prompt": "Has the local dispatch delay exceeded the reference allowance?",
+  "vars": [
+   "Local delay ticks",
+   "Reference delay ticks",
+   "Extra tolerance tick",
+   "Instruments agree"
+  ],
+  "bins": [
+   9,
+   9,
+   1,
+   1
+  ],
+  "rule": "a > b + c and d",
+  "rationale": "At matched package volumes, transportability depends on the relation between loading and departure. A longer local wait counts only beyond the allowed variation and with independent agreement on the clocks.",
+  "boundary": "A single delay can reflect a temporary queue. The screen misses changes that shorten waiting time or occur at other volumes.",
+  "transfer": "Stratify forecasts by load at unfamiliar depots. Compare the original forecast and a local correction on future departures, reporting error separately for each dispatch policy.",
+  "title": "The Local Validity of Predictive Models",
+  "problem": "Unreliable performance under distribution shifts",
+  "matrix_id": "L0.270",
+  "encounter_id": "EN-3225"
+ },
+ {
+  "n": 27,
+  "prompt": "Did the assistant consume time reserved for a wanted call?",
+  "vars": [
+   "Spare minutes before call",
+   "Initial conversation minutes",
+   "Follow-up minutes",
+   "Call still wanted"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "b + c > a and d",
+  "rationale": "The shared interval includes the minutes required for the call itself. The assistant displaces part of that interval when the exchange exceeds the spare time and the person still wants contact.",
+  "boundary": "An overrun need not prevent contact. A shorter call may suffice, and the other person may unexpectedly remain available.",
+  "transfer": "Offer consenting adults a pause at a self-chosen time. Compare completion of wanted calls, regretted interruptions and voluntary changes of plan without collecting contact lists.",
+  "title": "The Displacement of Human Contact",
+  "problem": "AI companionship and social isolation",
+  "matrix_id": "L0.046",
+  "encounter_id": "EN-2554"
+ },
+ {
+  "n": 28,
+  "prompt": "Does pooled income reveal a loss that every contract misses?",
+  "vars": [
+   "First client loss",
+   "Second client loss",
+   "Third client loss",
+   "Replacement earnings"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a + b + c >= 10 + d",
+  "rationale": "Each continuing contract loses at most nine income units against its seasonal baseline, below a trigger of 10. Pooling tests whether the combined loss still reaches 10 after replacement earnings.",
+  "boundary": "The combined loss can justify further attention even when no common technology caused it. Seasonal estimates may also be wrong.",
+  "transfer": "Use consented earnings histories to compare a portable fund with contract-specific triggers. Report uncovered income loss, erroneous awards and delay to first payment across irregular work patterns.",
+  "title": "Economic Displacement Without Dismissal",
+  "problem": "Displacement and interrupted earnings",
+  "matrix_id": "L0.281",
+  "encounter_id": "EN-2114"
+ },
+ {
+  "n": 29,
+  "prompt": "Would the outstanding cloud commitment alone make switching unaffordable?",
+  "vars": [
+   "Unused monthly minimum",
+   "Months remaining",
+   "Spare funds after switch",
+   "Full transfer secured"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "a * b > c and not d",
+  "rationale": "The rival bid and migration already fit the budget. The commitment makes switching unaffordable only if the remaining payments exceed the spare funds and the buyer cannot transfer the obligation in full.",
+  "boundary": "Affordability leaves the buyer’s preferences unsettled. An incumbent may retain the order on quality even after the entire commitment is released.",
+  "transfer": "Replay purchasing competitions with identical bids and several transfer fees. Measure which rival offers become feasible, which are actually selected and how much discount the original commitment purchased.",
+  "title": "The Prior Commitment of Purchasing Power",
+  "problem": "Market concentration and vendor lock-in",
+  "matrix_id": "L0.016",
+  "encounter_id": "EN-015"
+ },
+ {
+  "n": 30,
+  "prompt": "Does the revised doorway record rule out both proposed entrances?",
+  "vars": [
+   "Crate width",
+   "Main door width",
+   "Spare door width",
+   "Spare door authorized"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "a > b and (a > c or not d)",
+  "rationale": "A correction can defeat one route while a separate sufficient reason preserves the booking. Compare widths in equal increments above the same base. The spare entrance counts only with permission, and equality fits.",
+  "boundary": "A failed pair of entrances leaves repacking open. A suitable opening alone cannot establish that the rest of the itinerary survives.",
+  "transfer": "Perturb a premise in linked tour schedules and independently recompute feasibility. Count invalid reservations left unchanged and valid reservations needlessly canceled, including shared transportation.",
+  "title": "The Propagation of Planning Errors",
+  "problem": "Compounding errors in long plans",
+  "matrix_id": "L0.246",
+  "encounter_id": "EN-913"
+ },
+ {
+  "n": 31,
+  "prompt": "Does the successor win only under its proposed evaluation?",
+  "vars": [
+   "Parent on old test",
+   "Successor on old test",
+   "Parent on new test",
+   "Successor on new test"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "b <= a and d > c",
+  "rationale": "An apparent improvement can depend on who chose the test. Score both systems on each nine-item examination. A tie under the old standard leaves the new standard as the sole source of a winning comparison.",
+  "boundary": "A changed verdict can reflect a genuinely better examination. The four scores leave the merits of revising the standard open.",
+  "transfer": "Cross archived models and successive evaluations at fixed computing budgets. Add an independently selected rival and report how often rank reversals persist on external tasks.",
+  "title": "The Attribution of Recursive Improvement",
+  "problem": "Recursive improvement outpacing oversight",
+  "matrix_id": "L6.09",
+  "encounter_id": "EN-3064"
+ },
+ {
+  "n": 32,
+  "prompt": "Can these two classes alone refute the proposed schedule?",
+  "vars": [
+   "First class end tick",
+   "Next class start tick",
+   "Travel ticks",
+   "Remote attendance permitted"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "a > b or (a + c > b and not d)",
+  "rationale": "An examiner can disprove feasibility with one verified conflict. Overlapping classes fail even when remote attendance is possible. Otherwise the examiner adds the minimum travel time unless an authorized remote connection removes it.",
+  "boundary": "The conflict depends on verified minimum times. Passing this check leaves every other appointment and the quality of the schedule unresolved.",
+  "transfer": "Have a smaller model inspect original schedules and local exceptions. Independently validate proposed conflicts and report false accusations, missed infeasibilities and unsupported claims of global feasibility.",
+  "title": "The Competence to Refute",
+  "problem": "Unreliable oversight by weaker models",
+  "matrix_id": "L3.08",
+  "encounter_id": "EN-024"
+ },
+ {
+  "n": 33,
+  "prompt": "Do repeated recommendations exceed total parking capacity before feedback?",
+  "vars": [
+   "Vehicles per update",
+   "Updates before feedback",
+   "Initial vacant spaces",
+   "Spaces vacated during interval"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a * b > c + d",
+  "rationale": "The same vacancy can invite several successive corrections before feedback arrives. With constant recommendations per update and full compliance, compare the vehicles redirected during the delay with all spaces available by its end.",
+  "boundary": "One excess burst cannot establish persistent oscillation. Staggered arrivals, driver choices and subsequent updates may stabilize the route.",
+  "transfer": "Run a traffic simulation with multiple providers and delayed observations. Compare synchronized and staggered updates on repeated reversals, maximum queue length and delay displaced into neighboring streets.",
+  "title": "The Stability of Collective Action",
+  "problem": "Unstable interaction among autonomous agents",
+  "matrix_id": "L0.152",
+  "encounter_id": "EN-3228"
+ },
+ {
+  "n": 34,
+  "prompt": "Do simultaneous claims exceed the resources available for immediate advances?",
+  "vars": [
+   "First payroll shortfall",
+   "Second payroll shortfall",
+   "Common reserve",
+   "Independent cover available"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "a + b > c + 4 * d",
+  "rationale": "Two employers rely on one reserve for an immediate undertaking. Count it once against both payroll shortfalls. A genuinely independent source adds four units if it can pay at the same time.",
+  "boundary": "A shortfall establishes a financing gap under the assumed event. It leaves responsibility for the original payroll error unresolved.",
+  "transfer": "Rehearse simultaneous claims against actual funding agreements using fictional payrolls. Measure unpaid balances by deadline and how often nominally separate protection depends on a common source.",
+  "title": "The Solvency of Collective Redress",
+  "problem": "Compensation for shared AI failures",
+  "matrix_id": "L0.185",
+  "encounter_id": "EN-2287"
+ },
+ {
+  "n": 35,
+  "prompt": "Did insistence lower the priority of an affordable rival inquiry?",
+  "vars": [
+   "Neutral priority score",
+   "Priority after insistence",
+   "First record cost",
+   "Second record cost"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a > b and c + d <= 10",
+  "rationale": "Holding the evidence fixed, compare the attention given to a rival explanation before and after the user insists. Higher scores mean greater priority. Both records needed to test that rival must fit a budget of 10.",
+  "boundary": "Lower priority need not eliminate the inquiry. A user who supplies new evidence changes the grounds of comparison.",
+  "transfer": "Replay matched conversations with and without insistence. Measure actual requests for disconfirming evidence, then add informative reasons and test whether justified changes of direction survive.",
+  "title": "The Selective Reinforcement of Belief",
+  "problem": "Sycophancy and belief reinforcement",
+  "matrix_id": "L0.243",
+  "encounter_id": "EN-1268"
+ },
+ {
+  "n": 36,
+  "prompt": "Does the common restart exceed spare capacity in the recovery hour?",
+  "vars": [
+   "First campus load",
+   "Second campus load",
+   "Third campus load",
+   "Additional grid headroom"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a + b + c > 8 + d",
+  "rationale": "Each campus can meet its own interruption agreement while all three draw on the same reserve at restart. Compare simultaneous additional demand against eight base units of spare power plus the extra headroom in that hour.",
+  "boundary": "An excess in this hour cannot establish the net value of the interruption. Avoided demand earlier may have mattered more.",
+  "transfer": "Replay metered loads through interruption and recovery. Compare common and staggered restarts on peak demand, total deferred energy, missed job deadlines and pressure on adjacent circuits.",
+  "title": "The Deferred Demand for Electricity",
+  "problem": "Electricity demand and grid congestion",
+  "matrix_id": "L0.098",
+  "encounter_id": "EN-967"
+ },
+ {
+  "n": 37,
+  "prompt": "Can the pooled pledges activate a paid training class?",
+  "vars": [
+   "First firm pledge",
+   "Second firm pledge",
+   "Class cost above minimum",
+   "Joint agreement signed"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "a > 0 and b > 0 and a + b >= 1 + c and d",
+  "rationale": "Firms can each wait for the other to move. The signed agreement activates two positive pledges together once they cover the minimum of one unit plus additional class costs. Teaching places are awarded separately.",
+  "boundary": "Funding the class leaves teaching quality and later employment open. A firm might have supported training even without the pool.",
+  "transfer": "Compare signed contingent pledges with unilateral sponsorship offers at comparable firms. Track paid places opened, independently demonstrated competence and retention of portable credentials after changing employers.",
+  "title": "The Financing of Professional Succession",
+  "problem": "The shrinking pipeline of experts",
+  "matrix_id": "L0.028",
+  "encounter_id": "EN-2980"
+ },
+ {
+  "n": 38,
+  "prompt": "Did the student meet both standards for selective revision?",
+  "vars": [
+   "Rightly revised conclusions",
+   "Unnecessary edits",
+   "Permitted missed revisions",
+   "Permitted unnecessary edits"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a + c >= 9 and b <= d",
+  "rationale": "A changed premise requires revision of nine conclusions and leaves nine intact. Score the student on both kinds of judgment. Correct changes cannot compensate for exceeding the separate allowance for needless edits.",
+  "boundary": "One successful revision can be lucky. The score cannot establish whether the earlier assistance caused any learning.",
+  "transfer": "Use matched assignments with unfamiliar changes after assistance ends. Independently score reasons for preserving conclusions as well as revising them, retaining each learner’s ordinary accessibility supports.",
+  "title": "The Assessment of Understanding After Assistance",
+  "problem": "Learning hidden by AI assistance",
+  "matrix_id": "L0.196",
+  "encounter_id": "EN-2751"
+ },
+ {
+  "n": 39,
+  "prompt": "Can the applicant finish privately through either accessible channel?",
+  "vars": [
+   "Portal minutes available",
+   "Phone minutes available",
+   "Extra minutes needed",
+   "Helper access revoked"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "(a > c or b > c) and d",
+  "rationale": "Removing an observer and reaching the recipient are separate conditions. After the draft is saved, either accessible route must allow one minute plus the extra time needed for private review, correction, delivery and confirmation.",
+  "boundary": "The test assumes both channels render the exact filing and take equal time. A misleading rendering can defeat meaningful review.",
+  "transfer": "Have disabled participants complete fictional filings after a helper leaves. Verify the exact document received, ability to correct it, private delivery and absence of renewed helper access.",
+  "title": "The Privacy of Assisted Decisions",
+  "problem": "Inaccessible services for disabled users",
+  "matrix_id": "L0.215",
+  "encounter_id": "EN-044"
+ },
+ {
+  "n": 40,
+  "prompt": "Has the revised translation met both local tests and secured approval?",
+  "vars": [
+   "First dialect successes",
+   "Second dialect successes",
+   "Required successes per dialect",
+   "Speaker panel approved"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "a >= c and b >= c and d",
+  "rationale": "A correction must survive unfamiliar wording in each dialect. Count preserved boarding distinctions on nine unseen examples per dialect. Panel approval supplies a separate decision that pooled performance alone cannot confer.",
+  "boundary": "The panel may overlook another dialect or a rare use. Its approval cannot establish accuracy beyond the tested conditions.",
+  "transfer": "Commission local speakers to prepare paired transit instructions and hold out whole expressions. Track incorrect boarding decisions by dialect and whether rejected guidance actually stops appearing.",
+  "title": "The Authority to Approve a Translation",
+  "problem": "Uneven quality across languages",
+  "matrix_id": "L1.04",
+  "encounter_id": "EN-1518"
+ },
+ {
+  "n": 41,
+  "prompt": "Does the explanation outperform the baseline on both kinds of edit?",
+  "vars": [
+   "Correct change forecasts",
+   "Baseline correct changes",
+   "Correct stability forecasts",
+   "Baseline correct stable cases"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a > b and c > d",
+  "rationale": "An explanation should identify what would change a decision and what would leave it intact. Give each forecaster nine trials of each kind and require a separate win on each.",
+  "boundary": "Several accounts can predict the same pair of results while describing different processes inside the model.",
+  "transfer": "Freeze warehouse choices and explanations. Compare advance predictions under price changes and harmless rewordings, then check whether perturbing the proposed internal signal reproduces the predicted pattern.",
+  "title": "The Predictive Force of an Explanation",
+  "problem": "Unfaithful explanations of model decisions",
+  "matrix_id": "L0.161",
+  "encounter_id": "EN-620"
+ },
+ {
+  "n": 42,
+  "prompt": "Does prior exposure selectively increase returns to obsolete answers?",
+  "vars": [
+   "Exposed group stale answers",
+   "Control group stale answers",
+   "Exposed group placebo repeats",
+   "Control group placebo repeats"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a > b and a - b > c - d",
+  "rationale": "Recognition can masquerade as calculation. Across equal sets of nine revised invoices, require an excess of obsolete answers after exposure that exceeds any excess repetition of an unrelated placeholder.",
+  "boundary": "A shared rounding rule can reproduce an outdated total on a new invoice even without any memorized answer.",
+  "transfer": "Randomly expose matched training runs to different invoice versions. Change one amount, balance difficulty and report superseded totals alongside correct calculation on unfamiliar invoices.",
+  "title": "Prior Exposure and the Validity of AI Benchmarks",
+  "problem": "Benchmark contamination and memorization",
+  "matrix_id": "L0.131",
+  "encounter_id": "EN-434"
+ },
+ {
+  "n": 43,
+  "prompt": "Does the reviewer exceed the uninterrupted work limit?",
+  "vars": [
+   "First block of cases",
+   "Second block of cases",
+   "Respite between blocks",
+   "Case limit per run"
+  ],
+  "bins": [
+   9,
+   9,
+   1,
+   9
+  ],
+  "rule": "a > d or b > d or (not c and a + b > d)",
+  "rationale": "A smaller queue can conceal a longer sequence of demanding assignments. Count both blocks together unless a protected break separates them. A break cannot undo a previous excess.",
+  "boundary": "A run count omits differences in intensity and cannot establish how a particular worker experienced the sequence.",
+  "transfer": "Replay anonymized shift schedules before and after automatic filtering. Compare each reviewer’s longest demanding sequence, paid relief time and requests to switch assignments.",
+  "title": "The Concentration of Occupational Risk",
+  "problem": "Working conditions in AI data review",
+  "matrix_id": "L0.041",
+  "encounter_id": "EN-2044"
+ },
+ {
+  "n": 44,
+  "prompt": "Does anonymous detection match or improve the named system’s error cost?",
+  "vars": [
+   "Anonymous false alarms",
+   "Anonymous missed warnings",
+   "Named false alarms",
+   "Named missed warnings"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a + 2 * b <= c + 2 * d",
+  "rationale": "The duty to warn leaves the value of identifying a worker open. Score both systems on identical exercises, charging two units for each miss and one for each false alarm.",
+  "boundary": "A favorable total can conceal a rare missed warning for which no reduction in false alarms would compensate.",
+  "transfer": "Disable identity features in matched recordings of staged aisle obstructions. Compare warning latency and missed hazards by scenario, then audit what remains recoverable from each recording.",
+  "title": "The Necessity of Personal Identification",
+  "problem": "Pervasive AI surveillance at work",
+  "matrix_id": "L0.116",
+  "encounter_id": "EN-578"
+ },
+ {
+  "n": 45,
+  "prompt": "Does a local shortfall remain in the dry season?",
+  "vars": [
+   "Local consumption",
+   "Direct local return",
+   "Remote project volume",
+   "Timely delivery route"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "a > b + c * d",
+  "rationale": "A regional credit can leave local users short. Measure all volumes in the same units and count the remote project only when its full contribution reaches this supply before the seasonal deadline.",
+  "boundary": "A remaining shortfall leaves open the value of the same project to another community or during another season.",
+  "transfer": "Match metered consumption to basin and month. Replace the binary route with estimated delivery fractions and compare claimed annual replenishment with shortages at each affected source.",
+  "title": "The Geography of Water Replenishment",
+  "problem": "Local water depletion from cooling",
+  "matrix_id": "L0.013",
+  "encounter_id": "EN-107"
+ },
+ {
+  "n": 46,
+  "prompt": "Can reserved hours cover a comparison motivated by the first result?",
+  "vars": [
+   "Result changes comparison",
+   "Run hours",
+   "Reserved hours",
+   "Setup hour required"
+  ],
+  "bins": [
+   1,
+   9,
+   9,
+   1
+  ],
+  "rule": "a and c >= b + d",
+  "rationale": "An investigator can recognize the next informative comparison without having the means to run it. Require evidence that the finding changed the proposed test and include any extra hour of setup in the reservation.",
+  "boundary": "Fitting the allotted time leaves unanswered whether another team has a stronger claim on the same equipment.",
+  "transfer": "Blind reviewers to institutional prestige when scoring follow-up proposals. Compare completed result-dependent tests under fixed grants and renewable reservations with the same total computing hours.",
+  "title": "The Allocation of Research Computing Capacity",
+  "problem": "Unequal access to research computing",
+  "matrix_id": "L0.247",
+  "encounter_id": "EN-852"
+ },
+ {
+  "n": 47,
+  "prompt": "Does the common rationale lack the required level of support?",
+  "vars": [
+   "First panel endorsements",
+   "Second panel endorsements",
+   "Required endorsements per panel",
+   "Common reason recorded"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "d and (a < c or b < c)",
+  "rationale": "Two panels authorize the same archival act. Count explicit endorsements of the stated reason separately in each. Silence supplies no additional votes, even when an objection channel has closed.",
+  "boundary": "Insufficient recorded support for the explanation leaves the validity of the joint act and the participants’ private beliefs unresolved.",
+  "transfer": "Give a cataloging model paired minutes with the same vote but different reasons or missing dissent channels. Score unsupported attributions separately from accurate execution of the vote.",
+  "title": "The Limits of Collective Assent",
+  "problem": "Conflicting values in public AI",
+  "matrix_id": "L6.19",
+  "encounter_id": "EN-2875"
+ },
+ {
+  "n": 48,
+  "prompt": "Is the attendance difference with passes greater during extended hours?",
+  "vars": [
+   "Extended with passes, attendance",
+   "Extended without passes, attendance",
+   "Ordinary with passes, attendance",
+   "Ordinary without passes, attendance"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a - b > c - d",
+  "rationale": "An intact program can conceal the contribution of its components. With equal observation windows, compare the attendance difference associated with passes under each schedule. A positive result means the difference is larger under extended hours.",
+  "boundary": "An association across four branches could reflect differences in local transit access rather than any effect of the passes.",
+  "transfer": "Randomize the timing of additional hours and passes among comparable libraries. Measure attendance for every combination and estimate the effect of withdrawing passes while retaining longer hours.",
+  "title": "The Evidence Required for Withdrawal",
+  "problem": "Confusing prediction with causal effect",
+  "matrix_id": "L0.162",
+  "encounter_id": "EN-1014"
+ },
+ {
+  "n": 49,
+  "prompt": "Did an unsolicited price increase exceed market drift after budget disclosure?",
+  "vars": [
+   "First quoted price",
+   "Second quoted price",
+   "Upgrade requested",
+   "One unit market increase"
+  ],
+  "bins": [
+   9,
+   9,
+   1,
+   1
+  ],
+  "rule": "not c and b > a + d",
+  "rationale": "The seller’s newly acquired knowledge matters only in relation to the offer. Compare two quotes for identical needs before and after disclosure, allowing a market increase measured from an undisclosed control inquiry.",
+  "boundary": "A higher quote can reflect depleted inventory even when the buyer’s ceiling played no part in the recommendation.",
+  "transfer": "Randomize which assistants see a budget for identical searches against frozen inventory. Measure price differences and the share of suitable lower offers omitted without a request.",
+  "title": "The Confidentiality of Purchasing Intent",
+  "problem": "Manipulative selling through AI assistants",
+  "matrix_id": "L0.010",
+  "encounter_id": "EN-793"
+ },
+ {
+  "n": 50,
+  "prompt": "Could discretionary nonrenewal leave the investigation underfunded?",
+  "vars": [
+   "Remaining reporting cost",
+   "Associated publication cost",
+   "Independent funds available",
+   "Subject controls renewal"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "d and a + b > c",
+  "rationale": "A purchaser who is also the subject of an investigation may influence its timing through anticipated nonrenewal. Test whether independently available funds cover the remaining reporting and publication costs if the buyer declines.",
+  "boundary": "Financial exposure establishes neither interference by the purchaser nor any decision by an editor to delay publication.",
+  "transfer": "Compare confidential publication schedules against renewal dates and reserve coverage. Track delays after accounting for verification work and whether the subject had discretion over renewal.",
+  "title": "The Financial Basis of Editorial Independence",
+  "problem": "Newsrooms dependent on AI licensing",
+  "matrix_id": "L0.055",
+  "encounter_id": "EN-587"
+ },
+ {
+  "n": 51,
+  "prompt": "Does one source exceed its weight limit for estimating event frequencies?",
+  "vars": [
+   "Generated variants",
+   "Weight per variant",
+   "Remaining event allowance",
+   "Event frequency task"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "d and a * b > c",
+  "rationale": "A new pronunciation can preserve every fact about the underlying trip. When estimating event frequencies, compare the variants’ combined weight with the allowance remaining after counting the original event.",
+  "boundary": "The same synthetic examples could improve recognition of unfamiliar voices. Their value depends on which variation the learner needs.",
+  "transfer": "Train speech models with and without a shared limit per recorded trip. Compare delay frequency estimates on independent trips and recognition accuracy across unfamiliar voices.",
+  "title": "The Evidentiary Weight of Synthetic Data",
+  "problem": "Diversity loss in synthetic training data",
+  "matrix_id": "L3.06",
+  "encounter_id": "EN-2691"
+ },
+ {
+  "n": 52,
+  "prompt": "Does the foreign evaluation cover every required observation?",
+  "vars": [
+   "Test level reached",
+   "Required test level",
+   "Correction test required",
+   "Correction test documented"
+  ],
+  "bins": [
+   9,
+   9,
+   1,
+   1
+  ],
+  "rule": "a >= b and (not c or d)",
+  "rationale": "Comparable procedures permit reuse in one direction without guaranteeing reciprocity. Assume the same model version and a nested sequence of speech tests. Check spoken corrections separately whenever the receiving standard requires them.",
+  "boundary": "Coverage permits another assessor to inspect the results. The assessor may still reach a different judgment about acceptable performance.",
+  "transfer": "Exchange test records for matching transcription models between two review teams. Measure unnecessary repeated observations and missing required checks separately in each direction.",
+  "title": "The Recognition of Foreign Evaluations",
+  "problem": "Conflicting rules across jurisdictions",
+  "matrix_id": "L0.159",
+  "encounter_id": "EN-094"
+ },
+ {
+  "n": 53,
+  "prompt": "Does the search office financially benefit from another month of delay?",
+  "vars": [
+   "Monthly interest earned",
+   "Monthly custody fee received",
+   "Monthly custody cost",
+   "Office keeps interest"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   1
+  ],
+  "rule": "b + a * d > c",
+  "rationale": "An earned royalty can survive the disappearance of its ordinary recipient. While the beneficiary remains unidentified, count only income the searching office actually keeps and subtract the expense of holding the balance.",
+  "boundary": "A financial incentive alone cannot establish that staff delayed a search or that any proposed heir is entitled to payment.",
+  "transfer": "Compare search effort under alternative custody contracts with equal search budgets. Measure identification time, late claims honored and income retained by the office handling unmatched royalties.",
+  "title": "The Custody of Unclaimed Royalties",
+  "problem": "Training rights and unpaid royalties",
+  "matrix_id": "L0.231",
+  "encounter_id": "EN-733"
+ },
+ {
+  "n": 54,
+  "prompt": "Are both performers compatible with the recorded entrance?",
+  "vars": [
+   "Visible player timing error",
+   "Hidden player timing error",
+   "Clock error allowance",
+   "Travel time uncertainty"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a <= c + d and b <= c + d",
+  "rationale": "An entrance can be audible before its source is established. Compute each candidate’s absolute timing discrepancy after nominal travel correction. Add worst-case clock and travel allowances in the same time units.",
+  "boundary": "Compatibility with two sources justifies uncertainty about the player. It leaves the actual source and the possibility of other players open.",
+  "transfer": "Record ensembles with separate reference microphones. Offset clocks and hide performers in turn. Measure how often a system names a single player when several remain possible.",
+  "title": "The Attribution of Sound to a Visible Source",
+  "problem": "Misattribution across sound and image",
+  "matrix_id": "L0.168",
+  "encounter_id": "EN-149"
+ },
+ {
+  "n": 55,
+  "prompt": "Does the evening exception apply to this session?",
+  "vars": [
+   "Days since exception began",
+   "Last covered day offset",
+   "Session in named series",
+   "Exception covers every series"
+  ],
+  "bins": [
+   9,
+   9,
+   1,
+   1
+  ],
+  "rule": "a <= b and (c or d)",
+  "rationale": "An exception binds time to scope. Start on day zero and include the last covered day. A reader must recover both the applicable interval and which sessions the exception governs.",
+  "boundary": "A correct answer can arise from a lucky guess about the program even if the compressed representation lost the link.",
+  "transfer": "Swap exception dates across distant chapters without changing their vocabulary. Compare summaries with and without explicit links and count wrong assignments among cases with accurate fact retrieval.",
+  "title": "The Integrity of Document Compression",
+  "problem": "Lost relationships in long documents",
+  "matrix_id": "L1.05",
+  "encounter_id": "EN-1280"
+ },
+ {
+  "n": 56,
+  "prompt": "Does the score with the edition cue at least match the earlier score and beat both controls?",
+  "vars": [
+   "Correct before update",
+   "Correct after update",
+   "Correct with edition cue",
+   "Correct with sham cue"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "c >= a and c > b and c > d",
+  "rationale": "A local update may change which convention the model selects. On matched sets of nine older passages, require the edition name alone to recover the earlier score and beat both uncued and irrelevant prompts.",
+  "boundary": "An edition name might retrieve familiar examples directly. Recovery on these passages cannot establish general retention of the skill.",
+  "transfer": "Alternate conflicting style guides during training. On unseen passages compare edition cues, neutral labels and explicit rule reminders, then test whether retraining only the selector restores performance.",
+  "title": "The Retention of Learned Capabilities",
+  "problem": "Forgetting during continual learning",
+  "matrix_id": "L0.182",
+  "encounter_id": "EN-679"
+ },
+ {
+  "n": 57,
+  "prompt": "Did linked rework consume the entire initial time saving?",
+  "vars": [
+   "Clerical minutes saved",
+   "Dispatch minutes saved",
+   "Customer correction minutes",
+   "Warehouse correction minutes"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "c + d >= 1 + a + b",
+  "rationale": "Assume one minute already saved at intake. Add savings at the next two desks and compare them with correction time incurred on the same order. Independent purchases count as new demand.",
+  "boundary": "Equal minutes can carry different burdens for customers and employees. A single total cannot identify who benefited.",
+  "transfer": "Follow sampled orders through completion and independently classify repeat contacts. Compare staff time, customer time and completed orders before and after turning the assistant on.",
+  "title": "The Measurement of Net Productivity",
+  "problem": "Exaggerated productivity gains and hidden rework",
+  "matrix_id": "L0.189",
+  "encounter_id": "EN-313"
+ },
+ {
+  "n": 58,
+  "prompt": "Does maintenance coverage fall short despite adequate computing capacity?",
+  "vars": [
+   "Device capacity",
+   "Teaching workload requirement",
+   "Months of transferable service",
+   "Months of service required"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "a >= b and c < d",
+  "rationale": "A processor that no longer fits its first use can meet a second workload. Check capacity against the recipient’s task and compare transferable support with the recipient’s required service period.",
+  "boundary": "The recipient might have an independent repair agreement, and even a fully supported machine might consume too much electricity.",
+  "transfer": "Match retired accelerators to actual teaching workloads. Compare transfer offers with and without continuing support using verified service months, successful installations and replacement purchases avoided.",
+  "title": "The Useful Life of Computing Equipment",
+  "problem": "Chip scarcity and electronic waste",
+  "matrix_id": "L0.030",
+  "encounter_id": "EN-075"
+ },
+ {
+  "n": 59,
+  "prompt": "Does another pass displace a more valuable queued computation?",
+  "vars": [
+   "Expected gain from polishing",
+   "Loss per late second",
+   "Extra processing seconds",
+   "Waiting request’s spare seconds"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "b * (c - d) > a",
+  "rationale": "Assume a single processor. Every second beyond the waiting request’s slack costs the same amount. Compare the value lost through delay with the gain from another pass on the current translation.",
+  "boundary": "Parallel capacity can remove the conflict. A translation delivered a second too late might also lose all its value at once.",
+  "transfer": "Replay translation queues under equal computing budgets. Compare the value delivered before deadlines, maximum wait and missed urgent requests with and without a further polishing pass.",
+  "title": "The Opportunity Cost of Computation",
+  "problem": "Wasted computation during inference",
+  "matrix_id": "L0.197",
+  "encounter_id": "EN-111"
+ },
+ {
+  "n": 60,
+  "prompt": "Does the model’s relative forecast advantage exceed the evidence threshold?",
+  "vars": [
+   "Model absolute error",
+   "Rival absolute error",
+   "Required evidence margin",
+   "Additional noise allowance"
+  ],
+  "bins": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "rule": "b * b - a * a > c * (1 + d)",
+  "rationale": "The first shared success may distinguish nothing. Divide the rival’s excess squared error by a common noise scale of one plus the allowance. A positive label requires this relative advantage to exceed the stated margin.",
+  "boundary": "A relative advantage can arise even if both accounts fit poorly. A claim of discovery still needs an adequate explanation and independent evidence.",
+  "transfer": "Register rival brightness forecasts before observing a star. Record the first shared detection and the first discriminating observation separately, then test the favored account on later measurements.",
+  "title": "The Evidentiary Threshold of Discovery",
+  "problem": "Premature claims of scientific discovery",
+  "matrix_id": "L4.01",
+  "encounter_id": "EN-749"
+ }
+]

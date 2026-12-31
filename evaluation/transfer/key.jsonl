@@ -1,0 +1,192 @@
+{"id":"t001","product":"mixing bowl","operation":"replace","order":0,"expected":["2f658311","d6b0be3a"]}
+{"id":"t002","product":"door mat","operation":"retain","order":0,"expected":[]}
+{"id":"t003","product":"shower curtain","operation":"replace","order":1,"expected":["408f0251","b48983e9"]}
+{"id":"t004","product":"raincoat","operation":"replace","order":0,"expected":["809bc8db","e725b066"]}
+{"id":"t005","product":"bedspread","operation":"retain","order":1,"expected":["cc4a8306"]}
+{"id":"t006","product":"tea tray","operation":"retain","order":1,"expected":["9308b38d"]}
+{"id":"t007","product":"shower curtain","operation":"replace","order":1,"expected":["408f0251","b48983e9"]}
+{"id":"t008","product":"tea tray","operation":"retain","order":0,"expected":["9308b38d"]}
+{"id":"t009","product":"toolbox","operation":"retain","order":1,"expected":["4bb52ea3"]}
+{"id":"t010","product":"door mat","operation":"replace","order":0,"expected":["6947d6e7","f9fbf4fb"]}
+{"id":"t011","product":"sun hat","operation":"replace","order":1,"expected":["8a0e6e0b","aae68f63","fd31db45"]}
+{"id":"t012","product":"door mat","operation":"replace","order":0,"expected":["6947d6e7","f9fbf4fb"]}
+{"id":"t013","product":"mixing bowl","operation":"retain","order":0,"expected":["2f658311"]}
+{"id":"t014","product":"tea tray","operation":"retain","order":0,"expected":["9308b38d"]}
+{"id":"t015","product":"dog collar","operation":"retain","order":0,"expected":[]}
+{"id":"t016","product":"fruit bowl","operation":"replace","order":0,"expected":["680970ad","a3d214bd","bb649f41"]}
+{"id":"t017","product":"tea tray","operation":"replace","order":0,"expected":["5ad2c18b","9308b38d","d77323cd"]}
+{"id":"t018","product":"shower curtain","operation":"retain","order":0,"expected":["b48983e9"]}
+{"id":"t019","product":"sun hat","operation":"retain","order":0,"expected":["8a0e6e0b"]}
+{"id":"t020","product":"door mat","operation":"retain","order":1,"expected":[]}
+{"id":"t021","product":"sun hat","operation":"retain","order":0,"expected":["8a0e6e0b"]}
+{"id":"t022","product":"photo frame","operation":"replace","order":0,"expected":["20570263","c469fdfd","cb05ff1c"]}
+{"id":"t023","product":"sun hat","operation":"replace","order":1,"expected":["8a0e6e0b","aae68f63","fd31db45"]}
+{"id":"t024","product":"pencil case","operation":"replace","order":1,"expected":["2c00e47d","c263008e","c5ac457e"]}
+{"id":"t025","product":"picnic blanket","operation":"replace","order":1,"expected":["07e409fc"]}
+{"id":"t026","product":"bathrobe","operation":"retain","order":0,"expected":[]}
+{"id":"t027","product":"door mat","operation":"replace","order":1,"expected":["6947d6e7","f9fbf4fb"]}
+{"id":"t028","product":"sun hat","operation":"retain","order":0,"expected":["8a0e6e0b"]}
+{"id":"t029","product":"dog collar","operation":"replace","order":1,"expected":["81126311"]}
+{"id":"t030","product":"dog collar","operation":"retain","order":1,"expected":[]}
+{"id":"t031","product":"door mat","operation":"replace","order":1,"expected":["6947d6e7","f9fbf4fb"]}
+{"id":"t032","product":"plant pot","operation":"replace","order":1,"expected":["01f5ccac","af05e190"]}
+{"id":"t033","product":"toolbox","operation":"replace","order":0,"expected":["09a0c530","4bb52ea3"]}
+{"id":"t034","product":"plant pot","operation":"replace","order":0,"expected":["01f5ccac","af05e190"]}
+{"id":"t035","product":"mixing bowl","operation":"retain","order":1,"expected":["2f658311"]}
+{"id":"t036","product":"plant pot","operation":"retain","order":0,"expected":["01f5ccac"]}
+{"id":"t037","product":"pencil case","operation":"retain","order":1,"expected":["c5ac457e"]}
+{"id":"t038","product":"sun hat","operation":"replace","order":0,"expected":["8a0e6e0b","aae68f63","fd31db45"]}
+{"id":"t039","product":"bedspread","operation":"replace","order":1,"expected":["b33b296f","cc4a8306"]}
+{"id":"t040","product":"shower curtain","operation":"replace","order":1,"expected":["408f0251","b48983e9"]}
+{"id":"t041","product":"bedspread","operation":"retain","order":0,"expected":["cc4a8306"]}
+{"id":"t042","product":"bathrobe","operation":"replace","order":1,"expected":["2f61e1e2","60c8b077"]}
+{"id":"t043","product":"picnic blanket","operation":"retain","order":0,"expected":[]}
+{"id":"t044","product":"toolbox","operation":"retain","order":0,"expected":["4bb52ea3"]}
+{"id":"t045","product":"picnic blanket","operation":"retain","order":1,"expected":[]}
+{"id":"t046","product":"mixing bowl","operation":"replace","order":1,"expected":["2f658311","d6b0be3a"]}
+{"id":"t047","product":"photo frame","operation":"replace","order":0,"expected":["20570263","c469fdfd","cb05ff1c"]}
+{"id":"t048","product":"storage basket","operation":"replace","order":1,"expected":["751d532a","807d5856","b58f3488"]}
+{"id":"t049","product":"shower curtain","operation":"retain","order":1,"expected":["b48983e9"]}
+{"id":"t050","product":"sun hat","operation":"replace","order":1,"expected":["8a0e6e0b","aae68f63","fd31db45"]}
+{"id":"t051","product":"raincoat","operation":"replace","order":1,"expected":["809bc8db","e725b066"]}
+{"id":"t052","product":"raincoat","operation":"retain","order":1,"expected":["e725b066"]}
+{"id":"t053","product":"sun hat","operation":"retain","order":1,"expected":["8a0e6e0b"]}
+{"id":"t054","product":"picnic blanket","operation":"replace","order":0,"expected":["07e409fc"]}
+{"id":"t055","product":"tea tray","operation":"retain","order":1,"expected":["9308b38d"]}
+{"id":"t056","product":"photo frame","operation":"retain","order":1,"expected":["cb05ff1c"]}
+{"id":"t057","product":"door mat","operation":"replace","order":0,"expected":["6947d6e7","f9fbf4fb"]}
+{"id":"t058","product":"fruit bowl","operation":"retain","order":0,"expected":["a3d214bd"]}
+{"id":"t059","product":"photo frame","operation":"retain","order":1,"expected":["cb05ff1c"]}
+{"id":"t060","product":"picnic blanket","operation":"replace","order":1,"expected":["07e409fc"]}
+{"id":"t061","product":"bathrobe","operation":"replace","order":1,"expected":["2f61e1e2","60c8b077"]}
+{"id":"t062","product":"pencil case","operation":"replace","order":1,"expected":["2c00e47d","c263008e","c5ac457e"]}
+{"id":"t063","product":"toolbox","operation":"replace","order":1,"expected":["09a0c530","4bb52ea3"]}
+{"id":"t064","product":"raincoat","operation":"replace","order":0,"expected":["809bc8db","e725b066"]}
+{"id":"t065","product":"dog collar","operation":"retain","order":1,"expected":[]}
+{"id":"t066","product":"sun hat","operation":"replace","order":0,"expected":["8a0e6e0b","aae68f63","fd31db45"]}
+{"id":"t067","product":"photo frame","operation":"replace","order":0,"expected":["20570263","c469fdfd","cb05ff1c"]}
+{"id":"t068","product":"raincoat","operation":"retain","order":0,"expected":["e725b066"]}
+{"id":"t069","product":"raincoat","operation":"retain","order":1,"expected":["e725b066"]}
+{"id":"t070","product":"plant pot","operation":"replace","order":1,"expected":["01f5ccac","af05e190"]}
+{"id":"t071","product":"picnic blanket","operation":"retain","order":0,"expected":[]}
+{"id":"t072","product":"mixing bowl","operation":"replace","order":1,"expected":["2f658311","d6b0be3a"]}
+{"id":"t073","product":"storage basket","operation":"retain","order":0,"expected":["b58f3488"]}
+{"id":"t074","product":"shower curtain","operation":"retain","order":0,"expected":["b48983e9"]}
+{"id":"t075","product":"fruit bowl","operation":"retain","order":0,"expected":["a3d214bd"]}
+{"id":"t076","product":"pencil case","operation":"retain","order":0,"expected":["c5ac457e"]}
+{"id":"t077","product":"mixing bowl","operation":"retain","order":1,"expected":["2f658311"]}
+{"id":"t078","product":"bedspread","operation":"replace","order":1,"expected":["b33b296f","cc4a8306"]}
+{"id":"t079","product":"plant pot","operation":"replace","order":0,"expected":["01f5ccac","af05e190"]}
+{"id":"t080","product":"dog collar","operation":"replace","order":0,"expected":["81126311"]}
+{"id":"t081","product":"shower curtain","operation":"retain","order":1,"expected":["b48983e9"]}
+{"id":"t082","product":"fruit bowl","operation":"replace","order":1,"expected":["680970ad","a3d214bd","bb649f41"]}
+{"id":"t083","product":"fruit bowl","operation":"replace","order":1,"expected":["680970ad","a3d214bd","bb649f41"]}
+{"id":"t084","product":"mixing bowl","operation":"retain","order":0,"expected":["2f658311"]}
+{"id":"t085","product":"shower curtain","operation":"retain","order":1,"expected":["b48983e9"]}
+{"id":"t086","product":"bathrobe","operation":"retain","order":0,"expected":[]}
+{"id":"t087","product":"door mat","operation":"retain","order":1,"expected":[]}
+{"id":"t088","product":"photo frame","operation":"retain","order":0,"expected":["cb05ff1c"]}
+{"id":"t089","product":"pencil case","operation":"retain","order":1,"expected":["c5ac457e"]}
+{"id":"t090","product":"bedspread","operation":"retain","order":0,"expected":["cc4a8306"]}
+{"id":"t091","product":"bathrobe","operation":"replace","order":0,"expected":["2f61e1e2","60c8b077"]}
+{"id":"t092","product":"shower curtain","operation":"replace","order":0,"expected":["408f0251","b48983e9"]}
+{"id":"t093","product":"dog collar","operation":"replace","order":1,"expected":["81126311"]}
+{"id":"t094","product":"bathrobe","operation":"replace","order":1,"expected":["2f61e1e2","60c8b077"]}
+{"id":"t095","product":"storage basket","operation":"retain","order":1,"expected":["b58f3488"]}
+{"id":"t096","product":"mixing bowl","operation":"replace","order":1,"expected":["2f658311","d6b0be3a"]}
+{"id":"t097","product":"fruit bowl","operation":"retain","order":0,"expected":["a3d214bd"]}
+{"id":"t098","product":"fruit bowl","operation":"replace","order":0,"expected":["680970ad","a3d214bd","bb649f41"]}
+{"id":"t099","product":"bedspread","operation":"retain","order":0,"expected":["cc4a8306"]}
+{"id":"t100","product":"mixing bowl","operation":"retain","order":1,"expected":["2f658311"]}
+{"id":"t101","product":"tea tray","operation":"replace","order":0,"expected":["5ad2c18b","9308b38d","d77323cd"]}
+{"id":"t102","product":"door mat","operation":"replace","order":1,"expected":["6947d6e7","f9fbf4fb"]}
+{"id":"t103","product":"picnic blanket","operation":"retain","order":0,"expected":[]}
+{"id":"t104","product":"raincoat","operation":"replace","order":1,"expected":["809bc8db","e725b066"]}
+{"id":"t105","product":"toolbox","operation":"replace","order":0,"expected":["09a0c530","4bb52ea3"]}
+{"id":"t106","product":"raincoat","operation":"retain","order":0,"expected":["e725b066"]}
+{"id":"t107","product":"picnic blanket","operation":"retain","order":1,"expected":[]}
+{"id":"t108","product":"dog collar","operation":"replace","order":0,"expected":["81126311"]}
+{"id":"t109","product":"plant pot","operation":"replace","order":1,"expected":["01f5ccac","af05e190"]}
+{"id":"t110","product":"pencil case","operation":"replace","order":0,"expected":["2c00e47d","c263008e","c5ac457e"]}
+{"id":"t111","product":"door mat","operation":"retain","order":0,"expected":[]}
+{"id":"t112","product":"pencil case","operation":"retain","order":0,"expected":["c5ac457e"]}
+{"id":"t113","product":"toolbox","operation":"replace","order":1,"expected":["09a0c530","4bb52ea3"]}
+{"id":"t114","product":"pencil case","operation":"retain","order":1,"expected":["c5ac457e"]}
+{"id":"t115","product":"bedspread","operation":"retain","order":1,"expected":["cc4a8306"]}
+{"id":"t116","product":"photo frame","operation":"replace","order":1,"expected":["20570263","c469fdfd","cb05ff1c"]}
+{"id":"t117","product":"photo frame","operation":"retain","order":1,"expected":["cb05ff1c"]}
+{"id":"t118","product":"door mat","operation":"retain","order":1,"expected":[]}
+{"id":"t119","product":"tea tray","operation":"replace","order":1,"expected":["5ad2c18b","9308b38d","d77323cd"]}
+{"id":"t120","product":"mixing bowl","operation":"replace","order":0,"expected":["2f658311","d6b0be3a"]}
+{"id":"t121","product":"photo frame","operation":"replace","order":1,"expected":["20570263","c469fdfd","cb05ff1c"]}
+{"id":"t122","product":"fruit bowl","operation":"retain","order":1,"expected":["a3d214bd"]}
+{"id":"t123","product":"fruit bowl","operation":"retain","order":1,"expected":["a3d214bd"]}
+{"id":"t124","product":"dog collar","operation":"retain","order":0,"expected":[]}
+{"id":"t125","product":"tea tray","operation":"retain","order":0,"expected":["9308b38d"]}
+{"id":"t126","product":"plant pot","operation":"retain","order":0,"expected":["01f5ccac"]}
+{"id":"t127","product":"bathrobe","operation":"replace","order":0,"expected":["2f61e1e2","60c8b077"]}
+{"id":"t128","product":"bedspread","operation":"replace","order":0,"expected":["b33b296f","cc4a8306"]}
+{"id":"t129","product":"raincoat","operation":"replace","order":0,"expected":["809bc8db","e725b066"]}
+{"id":"t130","product":"bedspread","operation":"replace","order":1,"expected":["b33b296f","cc4a8306"]}
+{"id":"t131","product":"fruit bowl","operation":"retain","order":1,"expected":["a3d214bd"]}
+{"id":"t132","product":"pencil case","operation":"replace","order":1,"expected":["2c00e47d","c263008e","c5ac457e"]}
+{"id":"t133","product":"tea tray","operation":"replace","order":0,"expected":["5ad2c18b","9308b38d","d77323cd"]}
+{"id":"t134","product":"dog collar","operation":"retain","order":1,"expected":[]}
+{"id":"t135","product":"plant pot","operation":"retain","order":1,"expected":["01f5ccac"]}
+{"id":"t136","product":"tea tray","operation":"replace","order":1,"expected":["5ad2c18b","9308b38d","d77323cd"]}
+{"id":"t137","product":"raincoat","operation":"replace","order":1,"expected":["809bc8db","e725b066"]}
+{"id":"t138","product":"photo frame","operation":"retain","order":0,"expected":["cb05ff1c"]}
+{"id":"t139","product":"bathrobe","operation":"retain","order":0,"expected":[]}
+{"id":"t140","product":"sun hat","operation":"retain","order":1,"expected":["8a0e6e0b"]}
+{"id":"t141","product":"plant pot","operation":"replace","order":0,"expected":["01f5ccac","af05e190"]}
+{"id":"t142","product":"toolbox","operation":"retain","order":0,"expected":["4bb52ea3"]}
+{"id":"t143","product":"pencil case","operation":"replace","order":0,"expected":["2c00e47d","c263008e","c5ac457e"]}
+{"id":"t144","product":"plant pot","operation":"retain","order":1,"expected":["01f5ccac"]}
+{"id":"t145","product":"picnic blanket","operation":"replace","order":1,"expected":["07e409fc"]}
+{"id":"t146","product":"toolbox","operation":"replace","order":0,"expected":["09a0c530","4bb52ea3"]}
+{"id":"t147","product":"raincoat","operation":"retain","order":1,"expected":["e725b066"]}
+{"id":"t148","product":"tea tray","operation":"replace","order":1,"expected":["5ad2c18b","9308b38d","d77323cd"]}
+{"id":"t149","product":"fruit bowl","operation":"replace","order":1,"expected":["680970ad","a3d214bd","bb649f41"]}
+{"id":"t150","product":"storage basket","operation":"retain","order":0,"expected":["b58f3488"]}
+{"id":"t151","product":"bedspread","operation":"replace","order":0,"expected":["b33b296f","cc4a8306"]}
+{"id":"t152","product":"pencil case","operation":"retain","order":0,"expected":["c5ac457e"]}
+{"id":"t153","product":"dog collar","operation":"retain","order":0,"expected":[]}
+{"id":"t154","product":"storage basket","operation":"retain","order":1,"expected":["b58f3488"]}
+{"id":"t155","product":"photo frame","operation":"replace","order":1,"expected":["20570263","c469fdfd","cb05ff1c"]}
+{"id":"t156","product":"dog collar","operation":"replace","order":0,"expected":["81126311"]}
+{"id":"t157","product":"photo frame","operation":"retain","order":0,"expected":["cb05ff1c"]}
+{"id":"t158","product":"toolbox","operation":"retain","order":1,"expected":["4bb52ea3"]}
+{"id":"t159","product":"toolbox","operation":"retain","order":1,"expected":["4bb52ea3"]}
+{"id":"t160","product":"picnic blanket","operation":"replace","order":0,"expected":["07e409fc"]}
+{"id":"t161","product":"pencil case","operation":"replace","order":0,"expected":["2c00e47d","c263008e","c5ac457e"]}
+{"id":"t162","product":"bathrobe","operation":"retain","order":1,"expected":[]}
+{"id":"t163","product":"tea tray","operation":"retain","order":1,"expected":["9308b38d"]}
+{"id":"t164","product":"dog collar","operation":"replace","order":1,"expected":["81126311"]}
+{"id":"t165","product":"sun hat","operation":"retain","order":1,"expected":["8a0e6e0b"]}
+{"id":"t166","product":"bedspread","operation":"replace","order":0,"expected":["b33b296f","cc4a8306"]}
+{"id":"t167","product":"shower curtain","operation":"replace","order":0,"expected":["408f0251","b48983e9"]}
+{"id":"t168","product":"door mat","operation":"retain","order":0,"expected":[]}
+{"id":"t169","product":"storage basket","operation":"replace","order":0,"expected":["751d532a","807d5856","b58f3488"]}
+{"id":"t170","product":"bathrobe","operation":"replace","order":0,"expected":["2f61e1e2","60c8b077"]}
+{"id":"t171","product":"storage basket","operation":"retain","order":0,"expected":["b58f3488"]}
+{"id":"t172","product":"sun hat","operation":"replace","order":0,"expected":["8a0e6e0b","aae68f63","fd31db45"]}
+{"id":"t173","product":"raincoat","operation":"retain","order":0,"expected":["e725b066"]}
+{"id":"t174","product":"storage basket","operation":"replace","order":0,"expected":["751d532a","807d5856","b58f3488"]}
+{"id":"t175","product":"storage basket","operation":"replace","order":1,"expected":["751d532a","807d5856","b58f3488"]}
+{"id":"t176","product":"storage basket","operation":"retain","order":1,"expected":["b58f3488"]}
+{"id":"t177","product":"mixing bowl","operation":"replace","order":0,"expected":["2f658311","d6b0be3a"]}
+{"id":"t178","product":"bedspread","operation":"retain","order":1,"expected":["cc4a8306"]}
+{"id":"t179","product":"fruit bowl","operation":"replace","order":0,"expected":["680970ad","a3d214bd","bb649f41"]}
+{"id":"t180","product":"mixing bowl","operation":"retain","order":0,"expected":["2f658311"]}
+{"id":"t181","product":"plant pot","operation":"retain","order":1,"expected":["01f5ccac"]}
+{"id":"t182","product":"toolbox","operation":"retain","order":0,"expected":["4bb52ea3"]}
+{"id":"t183","product":"plant pot","operation":"retain","order":0,"expected":["01f5ccac"]}
+{"id":"t184","product":"shower curtain","operation":"replace","order":0,"expected":["408f0251","b48983e9"]}
+{"id":"t185","product":"bathrobe","operation":"retain","order":1,"expected":[]}
+{"id":"t186","product":"storage basket","operation":"replace","order":1,"expected":["751d532a","807d5856","b58f3488"]}
+{"id":"t187","product":"toolbox","operation":"replace","order":1,"expected":["09a0c530","4bb52ea3"]}
+{"id":"t188","product":"shower curtain","operation":"retain","order":0,"expected":["b48983e9"]}
+{"id":"t189","product":"picnic blanket","operation":"replace","order":0,"expected":["07e409fc"]}
+{"id":"t190","product":"bathrobe","operation":"retain","order":1,"expected":[]}
+{"id":"t191","product":"picnic blanket","operation":"retain","order":1,"expected":[]}
+{"id":"t192","product":"storage basket","operation":"replace","order":0,"expected":["751d532a","807d5856","b58f3488"]}

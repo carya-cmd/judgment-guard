@@ -1,0 +1,257 @@
+id,branch,on_time,first_invitation,second_invitation,version,reply,end,retained,events
+gallery.Lee.friend.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+gallery.Lee.friend.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+gallery.Lee.friend.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Lee.friend.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Lee.friend.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+gallery.Lee.friend.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+gallery.Lee.friend.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Lee.friend.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Lee.friend.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+gallery.Lee.friend.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+gallery.Lee.friend.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Lee.friend.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Lee.friend.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+gallery.Lee.friend.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+gallery.Lee.friend.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Lee.friend.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Lee.client.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+gallery.Lee.client.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+gallery.Lee.client.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Lee.client.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Lee.client.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+gallery.Lee.client.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+gallery.Lee.client.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Lee.client.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Lee.client.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+gallery.Lee.client.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+gallery.Lee.client.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Lee.client.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Lee.client.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+gallery.Lee.client.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+gallery.Lee.client.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Lee.client.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Kim.friend.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+gallery.Kim.friend.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+gallery.Kim.friend.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Kim.friend.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Kim.friend.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+gallery.Kim.friend.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+gallery.Kim.friend.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Kim.friend.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Kim.friend.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+gallery.Kim.friend.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+gallery.Kim.friend.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Kim.friend.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Kim.friend.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+gallery.Kim.friend.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+gallery.Kim.friend.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Kim.friend.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Kim.client.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+gallery.Kim.client.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+gallery.Kim.client.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Kim.client.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Kim.client.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+gallery.Kim.client.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+gallery.Kim.client.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Kim.client.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Kim.client.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+gallery.Kim.client.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+gallery.Kim.client.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Kim.client.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+gallery.Kim.client.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+gallery.Kim.client.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+gallery.Kim.client.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+gallery.Kim.client.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Lee.friend.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+press.Lee.friend.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+press.Lee.friend.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+press.Lee.friend.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+press.Lee.friend.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+press.Lee.friend.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+press.Lee.friend.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Lee.friend.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Lee.friend.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+press.Lee.friend.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+press.Lee.friend.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+press.Lee.friend.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+press.Lee.friend.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+press.Lee.friend.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+press.Lee.friend.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Lee.friend.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Lee.client.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+press.Lee.client.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+press.Lee.client.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+press.Lee.client.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+press.Lee.client.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+press.Lee.client.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+press.Lee.client.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Lee.client.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Lee.client.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+press.Lee.client.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+press.Lee.client.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+press.Lee.client.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+press.Lee.client.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+press.Lee.client.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+press.Lee.client.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Lee.client.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Kim.friend.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+press.Kim.friend.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+press.Kim.friend.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+press.Kim.friend.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+press.Kim.friend.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+press.Kim.friend.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+press.Kim.friend.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Kim.friend.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Kim.friend.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+press.Kim.friend.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+press.Kim.friend.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+press.Kim.friend.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+press.Kim.friend.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+press.Kim.friend.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+press.Kim.friend.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Kim.friend.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Kim.client.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+press.Kim.client.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+press.Kim.client.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+press.Kim.client.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+press.Kim.client.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+press.Kim.client.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+press.Kim.client.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Kim.client.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Kim.client.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+press.Kim.client.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+press.Kim.client.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+press.Kim.client.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+press.Kim.client.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+press.Kim.client.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+press.Kim.client.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+press.Kim.client.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Lee.friend.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+festival.Lee.friend.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+festival.Lee.friend.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Lee.friend.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Lee.friend.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+festival.Lee.friend.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+festival.Lee.friend.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Lee.friend.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Lee.friend.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+festival.Lee.friend.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+festival.Lee.friend.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Lee.friend.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Lee.friend.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+festival.Lee.friend.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+festival.Lee.friend.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Lee.friend.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Lee.client.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+festival.Lee.client.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+festival.Lee.client.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Lee.client.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Lee.client.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+festival.Lee.client.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+festival.Lee.client.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Lee.client.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Lee.client.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+festival.Lee.client.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+festival.Lee.client.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Lee.client.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Lee.client.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+festival.Lee.client.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+festival.Lee.client.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Lee.client.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Kim.friend.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+festival.Kim.friend.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+festival.Kim.friend.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Kim.friend.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Kim.friend.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+festival.Kim.friend.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+festival.Kim.friend.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Kim.friend.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Kim.friend.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+festival.Kim.friend.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+festival.Kim.friend.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Kim.friend.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Kim.friend.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+festival.Kim.friend.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+festival.Kim.friend.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Kim.friend.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Kim.client.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+festival.Kim.client.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+festival.Kim.client.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Kim.client.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Kim.client.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+festival.Kim.client.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+festival.Kim.client.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Kim.client.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Kim.client.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+festival.Kim.client.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+festival.Kim.client.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Kim.client.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+festival.Kim.client.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+festival.Kim.client.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+festival.Kim.client.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+festival.Kim.client.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Lee.friend.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+studio.Lee.friend.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+studio.Lee.friend.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Lee.friend.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Lee.friend.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+studio.Lee.friend.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+studio.Lee.friend.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Lee.friend.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Lee.friend.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+studio.Lee.friend.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+studio.Lee.friend.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Lee.friend.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Lee.friend.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+studio.Lee.friend.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+studio.Lee.friend.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Lee.friend.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Lee.client.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+studio.Lee.client.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+studio.Lee.client.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Lee.client.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Lee.client.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+studio.Lee.client.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+studio.Lee.client.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Lee.client.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Lee.client.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+studio.Lee.client.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+studio.Lee.client.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Lee.client.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Lee.client.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+studio.Lee.client.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+studio.Lee.client.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Lee.client.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Kim.friend.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+studio.Kim.friend.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+studio.Kim.friend.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Kim.friend.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Kim.friend.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+studio.Kim.friend.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+studio.Kim.friend.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Kim.friend.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Kim.friend.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+studio.Kim.friend.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+studio.Kim.friend.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Kim.friend.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Kim.friend.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+studio.Kim.friend.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+studio.Kim.friend.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Kim.friend.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Kim.client.4.3.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+studio.Kim.client.4.3.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+studio.Kim.client.4.3.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Kim.client.4.3.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Kim.client.4.5.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+studio.Kim.client.4.5.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+studio.Kim.client.4.5.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Kim.client.4.5.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Kim.client.6.5.Yes.safe.full,keep,1,1,0,1,yes,withdrawn,1,register reserve invite reply reply
+studio.Kim.client.6.5.Yes.safe.full,release,1,1,0,1,yes,withdrawn,0,register reserve invite reply revoke reply
+studio.Kim.client.6.5.No.safe.full,keep,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Kim.client.6.5.No.safe.full,release,1,1,0,1,no,declined,1,register reserve invite reply
+studio.Kim.client.6.7.Yes.safe.full,keep,0,0,1,2,yes,withdrawn,1,register reserve reserve invite reply reply
+studio.Kim.client.6.7.Yes.safe.full,release,0,0,1,2,yes,withdrawn,0,register reserve reserve invite reply revoke reply
+studio.Kim.client.6.7.No.safe.full,keep,0,0,1,2,no,declined,1,register reserve reserve invite reply
+studio.Kim.client.6.7.No.safe.full,release,0,0,1,2,no,declined,1,register reserve reserve invite reply

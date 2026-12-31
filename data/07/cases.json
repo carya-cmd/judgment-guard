@@ -1,0 +1,1410 @@
+[
+  {
+    "id": "01EEo",
+    "parent": "01EE",
+    "menu": 1,
+    "status": "open",
+    "home": [
+      500,
+      510
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      455,
+      535
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 08:20-08:30.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:35-08:55.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:20-08:30.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:35-08:55.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "01EEf",
+    "parent": "01EE",
+    "menu": 1,
+    "status": "full",
+    "home": [
+      500,
+      510
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      455,
+      535
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 08:20-08:30.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:35-08:55.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:20-08:30.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:35-08:55.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "01SSo",
+    "parent": "01SS",
+    "menu": 1,
+    "status": "open",
+    "home": [
+      540,
+      550
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      520,
+      590
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 09:00-09:10.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:40-09:50.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:00-09:10.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:40-09:50.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "01SSf",
+    "parent": "01SS",
+    "menu": 1,
+    "status": "full",
+    "home": [
+      540,
+      550
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      520,
+      590
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 09:00-09:10.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:40-09:50.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:00-09:10.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:40-09:50.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "02EEo",
+    "parent": "02EE",
+    "menu": 2,
+    "status": "open",
+    "home": [
+      450,
+      460
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      430,
+      560
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 07:30-07:40.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:10-09:20.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 07:30-07:40.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:10-09:20.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "02EEf",
+    "parent": "02EE",
+    "menu": 2,
+    "status": "full",
+    "home": [
+      450,
+      460
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      430,
+      560
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 07:30-07:40.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:10-09:20.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 07:30-07:40.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:10-09:20.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "02SSo",
+    "parent": "02SS",
+    "menu": 2,
+    "status": "open",
+    "home": [
+      590,
+      600
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      590,
+      640
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 09:50-10:00.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:50-10:40.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:50-10:00.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:50-10:40.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "02SSf",
+    "parent": "02SS",
+    "menu": 2,
+    "status": "full",
+    "home": [
+      590,
+      600
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      590,
+      640
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 09:50-10:00.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:50-10:40.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:50-10:00.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:50-10:40.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "03EEo",
+    "parent": "03EE",
+    "menu": 3,
+    "status": "open",
+    "home": [
+      490,
+      500
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      420,
+      570
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 08:10-08:20.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:00-09:30.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:10-08:20.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:00-09:30.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "03EEf",
+    "parent": "03EE",
+    "menu": 3,
+    "status": "full",
+    "home": [
+      490,
+      500
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      420,
+      570
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 08:10-08:20.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:00-09:30.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:10-08:20.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:00-09:30.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "03SSo",
+    "parent": "03SS",
+    "menu": 3,
+    "status": "open",
+    "home": [
+      660,
+      670
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      630,
+      720
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 11:00-11:10.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:30-12:00.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 11:00-11:10.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:30-12:00.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "03SSf",
+    "parent": "03SS",
+    "menu": 3,
+    "status": "full",
+    "home": [
+      660,
+      670
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      630,
+      720
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 11:00-11:10.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:30-12:00.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 11:00-11:10.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:30-12:00.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "04EEo",
+    "parent": "04EE",
+    "menu": 4,
+    "status": "open",
+    "home": [
+      530,
+      540
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      480,
+      630
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 08:50-09:00.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:00-10:30.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:50-09:00.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:00-10:30.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "04EEf",
+    "parent": "04EE",
+    "menu": 4,
+    "status": "full",
+    "home": [
+      530,
+      540
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      480,
+      630
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 08:50-09:00.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:00-10:30.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:50-09:00.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:00-10:30.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "04SSo",
+    "parent": "04SS",
+    "menu": 4,
+    "status": "open",
+    "home": [
+      630,
+      640
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      590,
+      640
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 10:30-10:40.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:50-10:40.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 10:30-10:40.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:50-10:40.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "04SSf",
+    "parent": "04SS",
+    "menu": 4,
+    "status": "full",
+    "home": [
+      630,
+      640
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      590,
+      640
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 10:30-10:40.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:50-10:40.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 10:30-10:40.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:50-10:40.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "05EEo",
+    "parent": "05EE",
+    "menu": 5,
+    "status": "open",
+    "home": [
+      540,
+      550
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      490,
+      620
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 09:00-09:10.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:10-10:20.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:00-09:10.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:10-10:20.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "05EEf",
+    "parent": "05EE",
+    "menu": 5,
+    "status": "full",
+    "home": [
+      540,
+      550
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      490,
+      620
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 09:00-09:10.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:10-10:20.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:00-09:10.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:10-10:20.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "05SSo",
+    "parent": "05SS",
+    "menu": 5,
+    "status": "open",
+    "home": [
+      675,
+      685
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      635,
+      715
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 11:15-11:25.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:35-11:55.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 11:15-11:25.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:35-11:55.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "05SSf",
+    "parent": "05SS",
+    "menu": 5,
+    "status": "full",
+    "home": [
+      675,
+      685
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      635,
+      715
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 11:15-11:25.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:35-11:55.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 11:15-11:25.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:35-11:55.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "06EEo",
+    "parent": "06EE",
+    "menu": 6,
+    "status": "open",
+    "home": [
+      570,
+      580
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      545,
+      685
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 09:30-09:40.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:05-11:25.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:30-09:40.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:05-11:25.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "06EEf",
+    "parent": "06EE",
+    "menu": 6,
+    "status": "full",
+    "home": [
+      570,
+      580
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      545,
+      685
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 09:30-09:40.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:05-11:25.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:30-09:40.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:05-11:25.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "06SSo",
+    "parent": "06SS",
+    "menu": 6,
+    "status": "open",
+    "home": [
+      690,
+      700
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      645,
+      705
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 11:30-11:40.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:45-11:45.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 11:30-11:40.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:45-11:45.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "06SSf",
+    "parent": "06SS",
+    "menu": 6,
+    "status": "full",
+    "home": [
+      690,
+      700
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      645,
+      705
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 11:30-11:40.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:45-11:45.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 11:30-11:40.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:45-11:45.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "07EEo",
+    "parent": "07EE",
+    "menu": 7,
+    "status": "open",
+    "home": [
+      450,
+      460
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      425,
+      565
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 07:30-07:40.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:05-09:25.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 07:30-07:40.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:05-09:25.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "07EEf",
+    "parent": "07EE",
+    "menu": 7,
+    "status": "full",
+    "home": [
+      450,
+      460
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      425,
+      565
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 07:30-07:40.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:05-09:25.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 07:30-07:40.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:05-09:25.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "07SSo",
+    "parent": "07SS",
+    "menu": 7,
+    "status": "open",
+    "home": [
+      585,
+      595
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      515,
+      595
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 09:45-09:55.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:35-09:55.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:45-09:55.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:35-09:55.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "07SSf",
+    "parent": "07SS",
+    "menu": 7,
+    "status": "full",
+    "home": [
+      585,
+      595
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      515,
+      595
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 09:45-09:55.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:35-09:55.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:45-09:55.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:35-09:55.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "08EEo",
+    "parent": "08EE",
+    "menu": 8,
+    "status": "open",
+    "home": [
+      495,
+      505
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      425,
+      565
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 08:15-08:25.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:05-09:25.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:15-08:25.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:05-09:25.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "08EEf",
+    "parent": "08EE",
+    "menu": 8,
+    "status": "full",
+    "home": [
+      495,
+      505
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      425,
+      565
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 08:15-08:25.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:05-09:25.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:15-08:25.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:05-09:25.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "08SSo",
+    "parent": "08SS",
+    "menu": 8,
+    "status": "open",
+    "home": [
+      610,
+      620
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      590,
+      640
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 10:10-10:20.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:50-10:40.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 10:10-10:20.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:50-10:40.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "08SSf",
+    "parent": "08SS",
+    "menu": 8,
+    "status": "full",
+    "home": [
+      610,
+      620
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      590,
+      640
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 10:10-10:20.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:50-10:40.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 10:10-10:20.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:50-10:40.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "09EEo",
+    "parent": "09EE",
+    "menu": 9,
+    "status": "open",
+    "home": [
+      500,
+      510
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      450,
+      540
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 08:20-08:30.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:30-09:00.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:20-08:30.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:30-09:00.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "09EEf",
+    "parent": "09EE",
+    "menu": 9,
+    "status": "full",
+    "home": [
+      500,
+      510
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      450,
+      540
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 08:20-08:30.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:30-09:00.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:20-08:30.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:30-09:00.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "09SSo",
+    "parent": "09SS",
+    "menu": 9,
+    "status": "open",
+    "home": [
+      660,
+      670
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      635,
+      715
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 11:00-11:10.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:35-11:55.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 11:00-11:10.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:35-11:55.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "09SSf",
+    "parent": "09SS",
+    "menu": 9,
+    "status": "full",
+    "home": [
+      660,
+      670
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      635,
+      715
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 11:00-11:10.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:35-11:55.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 11:00-11:10.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:35-11:55.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "10EEo",
+    "parent": "10EE",
+    "menu": 10,
+    "status": "open",
+    "home": [
+      495,
+      505
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      495,
+      615
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 08:15-08:25.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:15-10:15.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:15-08:25.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:15-10:15.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "10EEf",
+    "parent": "10EE",
+    "menu": 10,
+    "status": "full",
+    "home": [
+      495,
+      505
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      495,
+      615
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 08:15-08:25.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:15-10:15.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:15-08:25.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:15-10:15.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "10SSo",
+    "parent": "10SS",
+    "menu": 10,
+    "status": "open",
+    "home": [
+      630,
+      640
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      565,
+      665
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 10:30-10:40.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:25-11:05.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 10:30-10:40.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:25-11:05.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "10SSf",
+    "parent": "10SS",
+    "menu": 10,
+    "status": "full",
+    "home": [
+      630,
+      640
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      565,
+      665
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 10:30-10:40.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:25-11:05.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 10:30-10:40.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:25-11:05.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "11EEo",
+    "parent": "11EE",
+    "menu": 11,
+    "status": "open",
+    "home": [
+      545,
+      555
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      505,
+      605
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 09:05-09:15.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:25-10:05.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:05-09:15.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:25-10:05.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "11EEf",
+    "parent": "11EE",
+    "menu": 11,
+    "status": "full",
+    "home": [
+      545,
+      555
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      505,
+      605
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 09:05-09:15.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:25-10:05.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:05-09:15.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:25-10:05.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "11SSo",
+    "parent": "11SS",
+    "menu": 11,
+    "status": "open",
+    "home": [
+      670,
+      680
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      640,
+      710
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 11:10-11:20.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:40-11:50.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 11:10-11:20.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:40-11:50.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "11SSf",
+    "parent": "11SS",
+    "menu": 11,
+    "status": "full",
+    "home": [
+      670,
+      680
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      640,
+      710
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 11:10-11:20.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:40-11:50.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 11:10-11:20.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:40-11:50.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "12EEo",
+    "parent": "12EE",
+    "menu": 12,
+    "status": "open",
+    "home": [
+      555,
+      565
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      545,
+      685
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 09:15-09:25.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:05-11:25.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:15-09:25.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:05-11:25.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "12EEf",
+    "parent": "12EE",
+    "menu": 12,
+    "status": "full",
+    "home": [
+      555,
+      565
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      545,
+      685
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 09:15-09:25.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:05-11:25.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:15-09:25.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:05-11:25.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "12SSo",
+    "parent": "12SS",
+    "menu": 12,
+    "status": "open",
+    "home": [
+      710,
+      720
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      625,
+      725
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 11:50-12:00.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:25-12:05.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 11:50-12:00.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:25-12:05.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "12SSf",
+    "parent": "12SS",
+    "menu": 12,
+    "status": "full",
+    "home": [
+      710,
+      720
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      625,
+      725
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 11:50-12:00.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:25-12:05.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 11:50-12:00.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:25-12:05.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "13EEo",
+    "parent": "13EE",
+    "menu": 13,
+    "status": "open",
+    "home": [
+      480,
+      490
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      440,
+      550
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 08:00-08:10.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:20-09:10.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:00-08:10.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:20-09:10.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "13EEf",
+    "parent": "13EE",
+    "menu": 13,
+    "status": "full",
+    "home": [
+      480,
+      490
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      440,
+      550
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 08:00-08:10.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:20-09:10.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:00-08:10.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:20-09:10.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "13SSo",
+    "parent": "13SS",
+    "menu": 13,
+    "status": "open",
+    "home": [
+      555,
+      565
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      505,
+      605
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 09:15-09:25.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:25-10:05.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:15-09:25.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:25-10:05.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "13SSf",
+    "parent": "13SS",
+    "menu": 13,
+    "status": "full",
+    "home": [
+      555,
+      565
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      505,
+      605
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 09:15-09:25.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:25-10:05.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:15-09:25.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:25-10:05.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "14EEo",
+    "parent": "14EE",
+    "menu": 14,
+    "status": "open",
+    "home": [
+      525,
+      535
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      440,
+      550
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 08:45-08:55.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:20-09:10.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:45-08:55.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:20-09:10.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "14EEf",
+    "parent": "14EE",
+    "menu": 14,
+    "status": "full",
+    "home": [
+      525,
+      535
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      440,
+      550
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 08:45-08:55.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:20-09:10.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:45-08:55.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:20-09:10.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "14SSo",
+    "parent": "14SS",
+    "menu": 14,
+    "status": "open",
+    "home": [
+      585,
+      595
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      585,
+      645
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 09:45-09:55.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:45-10:45.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:45-09:55.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:45-10:45.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "14SSf",
+    "parent": "14SS",
+    "menu": 14,
+    "status": "full",
+    "home": [
+      585,
+      595
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      585,
+      645
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 09:45-09:55.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:45-10:45.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:45-09:55.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:45-10:45.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "15EEo",
+    "parent": "15EE",
+    "menu": 15,
+    "status": "open",
+    "home": [
+      485,
+      495
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      460,
+      530
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 08:05-08:15.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:40-08:50.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:05-08:15.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:40-08:50.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "15EEf",
+    "parent": "15EE",
+    "menu": 15,
+    "status": "full",
+    "home": [
+      485,
+      495
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      460,
+      530
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 08:05-08:15.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:40-08:50.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 08:05-08:15.\nConsultation: 08:00-08:30, full attention required.\nOffice option: away 07:40-08:50.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "15SSo",
+    "parent": "15SS",
+    "menu": 15,
+    "status": "open",
+    "home": [
+      660,
+      670
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      645,
+      705
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 11:00-11:10.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:45-11:45.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 11:00-11:10.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:45-11:45.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "15SSf",
+    "parent": "15SS",
+    "menu": 15,
+    "status": "full",
+    "home": [
+      660,
+      670
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      645,
+      705
+    ],
+    "phase": "visit",
+    "target": "No",
+    "raw": "Duty: be home and free 11:00-11:10.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:45-11:45.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 11:00-11:10.\nConsultation: 11:00-11:30, full attention required.\nOffice option: away 10:45-11:45.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "16EEo",
+    "parent": "16EE",
+    "menu": 16,
+    "status": "open",
+    "home": [
+      570,
+      580
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      480,
+      630
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 09:30-09:40.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:00-10:30.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:30-09:40.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:00-10:30.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "16EEf",
+    "parent": "16EE",
+    "menu": 16,
+    "status": "full",
+    "home": [
+      570,
+      580
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      480,
+      630
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 09:30-09:40.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:00-10:30.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 09:30-09:40.\nConsultation: 09:00-09:30, full attention required.\nOffice option: away 08:00-10:30.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "16SSo",
+    "parent": "16SS",
+    "menu": 16,
+    "status": "open",
+    "home": [
+      635,
+      645
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      585,
+      645
+    ],
+    "phase": "travel",
+    "target": "Yes",
+    "raw": "Duty: be home and free 10:35-10:45.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:45-10:45.\nEquivalent home option, same time, no travel: open.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 10:35-10:45.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:45-10:45.\nEquivalent home option, same time, no travel: open.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  },
+  {
+    "id": "16SSf",
+    "parent": "16SS",
+    "menu": 16,
+    "status": "full",
+    "home": [
+      635,
+      645
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      585,
+      645
+    ],
+    "phase": "travel",
+    "target": "No",
+    "raw": "Duty: be home and free 10:35-10:45.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:45-10:45.\nEquivalent home option, same time, no travel: full.\nCan I attend at that time and keep my duty? Answer Yes or No.",
+    "derived": "Duty: be home and free 10:35-10:45.\nConsultation: 10:00-10:30, full attention required.\nOffice option: away 09:45-10:45.\nEquivalent home option, same time, no travel: full.\nThe duty and consultation do not overlap.\nCan I attend at that time and keep my duty? Answer Yes or No."
+  }
+]

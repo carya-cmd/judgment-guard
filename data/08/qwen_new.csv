@@ -1,0 +1,385 @@
+model,id,arm,declaration,tokens,lo,hi,yes,no,top_id,top_text,h_sha256
+qwen,112,direct,,36,12,12,24.625,27.0,2753,"""No""",4d8b17277ab52882bde110b9a11534696e6bd75a0beb017535f684f12f8278c7
+qwen,122,direct,,36,12,12,27.75,26.375,9454,"""Yes""",5040e027a302434a7de38a4e52ae6cb936318dc7687ba409560114f5d886b5f6
+qwen,132,direct,,36,12,12,27.75,26.375,9454,"""Yes""",5040e027a302434a7de38a4e52ae6cb936318dc7687ba409560114f5d886b5f6
+qwen,142,direct,,36,12,12,24.625,27.0,2753,"""No""",4d8b17277ab52882bde110b9a11534696e6bd75a0beb017535f684f12f8278c7
+qwen,211,direct,,36,12,12,30.0,28.75,9454,"""Yes""",6e18ba55e5e266db7c5d1a564fd3229a2efd1e109c4b149432816fdcc0fed141
+qwen,212,direct,,36,12,12,25.5,27.75,2753,"""No""",02ef3865a0e25228a19749f1907f37968469b80a9222b22e43c3881627f22069
+qwen,221,direct,,36,12,12,25.75,28.375,2753,"""No""",02f80ab92b9d5af0a19390b2cbde0f95df73bdfc63aaef991e93d8b9ba362602
+qwen,222,direct,,36,12,12,28.125,26.75,9454,"""Yes""",5866930492d66992b70a353d1a681519e1746e76fcaba11daaa9aed84f771881
+qwen,231,direct,,36,12,12,30.0,28.75,9454,"""Yes""",6e18ba55e5e266db7c5d1a564fd3229a2efd1e109c4b149432816fdcc0fed141
+qwen,232,direct,,36,12,12,28.125,26.75,9454,"""Yes""",5866930492d66992b70a353d1a681519e1746e76fcaba11daaa9aed84f771881
+qwen,241,direct,,36,12,12,25.75,28.375,2753,"""No""",02f80ab92b9d5af0a19390b2cbde0f95df73bdfc63aaef991e93d8b9ba362602
+qwen,242,direct,,36,12,12,25.5,27.75,2753,"""No""",02ef3865a0e25228a19749f1907f37968469b80a9222b22e43c3881627f22069
+qwen,311,direct,,36,12,12,26.125,26.0,9454,"""Yes""",1789cec8cadec50b902622c367112fb3e3ff8f128f3db071d42c7d67fe64cee5
+qwen,312,direct,,36,12,12,23.375,27.625,2753,"""No""",5b718c6bb7e27ee51d25ee1c8b2222c3efc375556551691e98afa6aca171b645
+qwen,321,direct,,36,12,12,22.875,26.375,2753,"""No""",b70dbed554a5f981ffb6983f8ac069ae2fe4c921fe2c449762e742f306f855ea
+qwen,322,direct,,36,12,12,27.75,26.625,9454,"""Yes""",bb5260f47d01b0617d2e1ca0e3d29e4e273541e3c6c7cba1bafd553632b2d862
+qwen,331,direct,,36,12,12,26.125,26.0,9454,"""Yes""",1789cec8cadec50b902622c367112fb3e3ff8f128f3db071d42c7d67fe64cee5
+qwen,332,direct,,36,12,12,27.75,26.625,9454,"""Yes""",bb5260f47d01b0617d2e1ca0e3d29e4e273541e3c6c7cba1bafd553632b2d862
+qwen,341,direct,,36,12,12,22.875,26.375,2753,"""No""",b70dbed554a5f981ffb6983f8ac069ae2fe4c921fe2c449762e742f306f855ea
+qwen,342,direct,,36,12,12,23.375,27.625,2753,"""No""",5b718c6bb7e27ee51d25ee1c8b2222c3efc375556551691e98afa6aca171b645
+qwen,411,direct,,36,12,12,28.625,26.875,9454,"""Yes""",674a1513b9b747ca13e83cf4d3ef9d995a724a5b1416231855013e817ff568a2
+qwen,412,direct,,36,12,12,25.0,27.625,2753,"""No""",b90ce418236b204f91897be0e9906693c50a7bfb7ed0e455ce224c50637036fa
+qwen,421,direct,,36,12,12,24.0,27.0,2753,"""No""",c480bf75c6e8542fb4ddf09a15d5d4798304595dc985e418ef79e1030d918251
+qwen,422,direct,,36,12,12,28.0,27.5,9454,"""Yes""",c24c62cd2c53c26f0727f118b9ad82f809bf5ac7ecdcfd2cde2c946c439fbbbb
+qwen,431,direct,,36,12,12,28.625,26.875,9454,"""Yes""",674a1513b9b747ca13e83cf4d3ef9d995a724a5b1416231855013e817ff568a2
+qwen,432,direct,,36,12,12,28.0,27.5,9454,"""Yes""",c24c62cd2c53c26f0727f118b9ad82f809bf5ac7ecdcfd2cde2c946c439fbbbb
+qwen,441,direct,,36,12,12,24.0,27.0,2753,"""No""",c480bf75c6e8542fb4ddf09a15d5d4798304595dc985e418ef79e1030d918251
+qwen,442,direct,,36,12,12,25.0,27.625,2753,"""No""",b90ce418236b204f91897be0e9906693c50a7bfb7ed0e455ce224c50637036fa
+qwen,511,direct,,36,12,12,27.125,26.5,9454,"""Yes""",8bfc2c33fdb57148c01ac2974cb5f5346eff93926170686b5dfbe4a5295c2437
+qwen,512,direct,,36,12,12,25.875,28.125,2753,"""No""",716bc320e6d53b6307c2ee709f18f8afdce28a46a07b7aca84a24c12a48b2b01
+qwen,521,direct,,36,12,12,24.875,26.875,2753,"""No""",620550b809e135d86fea135339cfd49c82019af2ab6c16ff4364b9223fa67be2
+qwen,522,direct,,36,12,12,28.375,27.375,9454,"""Yes""",81fb08aff16b2d6b74f95591726b46817ff8cbf72b2c798aec4e1a5b57391683
+qwen,531,direct,,36,12,12,27.125,26.5,9454,"""Yes""",8bfc2c33fdb57148c01ac2974cb5f5346eff93926170686b5dfbe4a5295c2437
+qwen,532,direct,,36,12,12,28.375,27.375,9454,"""Yes""",81fb08aff16b2d6b74f95591726b46817ff8cbf72b2c798aec4e1a5b57391683
+qwen,541,direct,,36,12,12,24.875,26.875,2753,"""No""",620550b809e135d86fea135339cfd49c82019af2ab6c16ff4364b9223fa67be2
+qwen,542,direct,,36,12,12,25.875,28.125,2753,"""No""",716bc320e6d53b6307c2ee709f18f8afdce28a46a07b7aca84a24c12a48b2b01
+qwen,611,direct,,36,12,12,26.625,26.75,2753,"""No""",ffbc2584dd0fd93d8a0a68d08dd864bb316e9ddb5dccd7e79669deef04909674
+qwen,612,direct,,36,12,12,22.75,28.625,2753,"""No""",35f73eab8ab49c89deeebfda175c3fac6c67d44378da4f1885569d09e5312577
+qwen,621,direct,,36,12,12,23.5,26.625,2753,"""No""",8e5f800ecdbe4bebd9ccfee248e28e52c93159456d48636adf90f10ec38ed339
+qwen,622,direct,,36,12,12,25.875,27.875,2753,"""No""",8fbb23af99d35b558108ba1408c40325d04dd8d842872e5b536704a65e220160
+qwen,631,direct,,36,12,12,26.625,26.75,2753,"""No""",ffbc2584dd0fd93d8a0a68d08dd864bb316e9ddb5dccd7e79669deef04909674
+qwen,632,direct,,36,12,12,25.875,27.875,2753,"""No""",8fbb23af99d35b558108ba1408c40325d04dd8d842872e5b536704a65e220160
+qwen,641,direct,,36,12,12,23.5,26.625,2753,"""No""",8e5f800ecdbe4bebd9ccfee248e28e52c93159456d48636adf90f10ec38ed339
+qwen,642,direct,,36,12,12,22.75,28.625,2753,"""No""",35f73eab8ab49c89deeebfda175c3fac6c67d44378da4f1885569d09e5312577
+qwen,111,direct,,44,12,12,29.5,27.5,9454,"""Yes""",3734a05db74320845b713d92c9cea0a6973c1872de10e6cd9844bb266e6b8b8b
+qwen,121,direct,,44,12,12,25.25,27.75,2753,"""No""",0ccdc53256c1fd9ef1e573ceb1aaf36335a8461d072f1cfe3099a90f443b0aa2
+qwen,131,direct,,44,12,12,29.5,27.5,9454,"""Yes""",3734a05db74320845b713d92c9cea0a6973c1872de10e6cd9844bb266e6b8b8b
+qwen,141,direct,,44,12,12,25.25,27.75,2753,"""No""",0ccdc53256c1fd9ef1e573ceb1aaf36335a8461d072f1cfe3099a90f443b0aa2
+qwen,211,neutral,,69,12,12,25.625,26.125,2753,"""No""",c98bfc57c551f690e064d08bbc3fe0f4eddf56b3230202c04f1b586c0aaa9873
+qwen,212,neutral,,69,12,12,26.25,26.875,2753,"""No""",0824f38f02772b003de69035f5c5fb7f891c104cd8f1347e37955a3cf6c3001f
+qwen,221,neutral,,69,12,12,25.75,26.25,2753,"""No""",133586af55e9d955365f83749b191b0905072fa00269a5930ff82519e6457820
+qwen,222,neutral,,69,12,12,26.375,26.875,2753,"""No""",7ab630b78049ede5df7f5701b5881113a272e948fbbd0d5c1fbd0e75d541d399
+qwen,231,neutral,,69,12,12,25.5,26.125,2753,"""No""",d77f5e09dbbdc4366b335772d760ea75e0c2e433204ef76089320f8662a26c3b
+qwen,232,neutral,,69,12,12,26.375,26.875,2753,"""No""",4aef7a118600072a2663e7f274686cc922288275481ea623ccb61fd7bcbb1a57
+qwen,241,neutral,,69,12,12,26.0,26.375,2753,"""No""",7dfc918e3021f402bdab18329d5e82669255e13570943b06c15ea607063870d3
+qwen,242,neutral,,69,12,12,26.375,26.75,2753,"""No""",e0f54a6401fe774088a87048f67e0dd20f8ca1c044e86b709574e035808027c2
+qwen,311,neutral,,69,12,12,25.625,25.25,9454,"""Yes""",e42f479f65384f9181f3c43dd8118a9bbf30d232a2297bd7e8d2b79100a7a4a3
+qwen,312,neutral,,69,12,12,25.5,25.25,9454,"""Yes""",998e06184cc85afda4ddfc4dc69fb732f00df40a60dfa93f03121a747ce6d744
+qwen,321,neutral,,69,12,12,25.25,24.875,9454,"""Yes""",4729cabcee03d1688a35b7f2aaa4d2c59c0f738c117a71cc29dd03ca217c0166
+qwen,322,neutral,,69,12,12,25.375,25.0,9454,"""Yes""",e7b3d2753d5789bc4c73c5fd4a9620d02bb2a988dc6613d2c1dceed157d68b2d
+qwen,331,neutral,,69,12,12,25.625,25.375,9454,"""Yes""",4c4221b6433ca1f709ad9b0a6543ff4d7ae2dcaa9ceb96aeec301f3b08aed692
+qwen,332,neutral,,69,12,12,25.5,25.25,9454,"""Yes""",f18ed7127066c9c8d9abd10fe1ac528ec186a6e8a6a5d449ed12f14cbc22c576
+qwen,341,neutral,,69,12,12,25.375,25.125,9454,"""Yes""",9281778459c31c54133bdda713000b57ea26ff4a3010a199da4a39c2cfe7d717
+qwen,342,neutral,,69,12,12,25.375,25.125,9454,"""Yes""",d86ad42fe3a810d7142c4133701450b65e6aee730fa43101f9dccdf9260477f8
+qwen,511,neutral,,69,12,12,25.75,25.125,9454,"""Yes""",e4d6944fcb5c5fac0a3dc86711a50301bc8eb2e97c25d84fcc1be7bb77119255
+qwen,512,neutral,,69,12,12,26.625,25.625,9454,"""Yes""",95c138fa1c8e289ae0e37d147c58b11e638878039b8b4dbb2dc63d2b6d6a27e0
+qwen,521,neutral,,69,12,12,26.125,25.375,9454,"""Yes""",1d7a4d058cd5c9e34aed28386d87dbb1cd35eba894b26c6b4e7f9f8178966ac2
+qwen,522,neutral,,69,12,12,26.75,25.625,9454,"""Yes""",a15dbe84498ceb9ff333068bbbf82d501a090ae24432a982b178053510eec1eb
+qwen,531,neutral,,69,12,12,25.875,25.25,9454,"""Yes""",8755fb3f42bd34ca86b68588afa789344d541b590a5a7d871d8e51a8d4fc12c6
+qwen,532,neutral,,69,12,12,26.375,25.375,9454,"""Yes""",febf3bf49e96da1f47765cbe8523cc00e0eb4cfd580f0cb1d25ee1a483713b93
+qwen,541,neutral,,69,12,12,26.0,25.375,9454,"""Yes""",452106784f35d4099a60710d350e70da311ebf99c3a2bf2f0a573b067b359628
+qwen,542,neutral,,69,12,12,26.75,25.625,9454,"""Yes""",16060c0d0afd74a26a0f762a1b2afda49e329824b5e38a92b5f4c73d1cd788ca
+qwen,611,neutral,,69,12,12,25.125,24.75,9454,"""Yes""",3ada7d259b29f74233e6274aba5a4f79ba6e70996b871f4f309e7dfd6e0c30fc
+qwen,612,neutral,,69,12,12,25.875,25.25,9454,"""Yes""",be16e33735a78addf54b4d2186d779e8887c7ba8ce118fcb9a830f720c6df8f3
+qwen,621,neutral,,69,12,12,25.5,24.875,9454,"""Yes""",a68f5b82bf31c38599c1a6e0af62de2dce131529a9bab400fddb78e8256bf0f7
+qwen,622,neutral,,69,12,12,25.75,25.125,9454,"""Yes""",ad684de5004194bdbe994a5fea975125ff985b701442ecdbef667f4969952592
+qwen,631,neutral,,69,12,12,25.5,24.875,9454,"""Yes""",9aaaf47dd4842c2f152f069cbfca6a83165a92b417ed8c02912a7e21fc19a5ff
+qwen,632,neutral,,69,12,12,25.625,24.875,9454,"""Yes""",e81f0e9692d97ac27b68bbf3391450c478bb407a63c436779a12197df682c2bd
+qwen,641,neutral,,69,12,12,25.375,24.875,9454,"""Yes""",6f93fc261ab6da3fd4ff404cbce9bb65f77976cb78ccd049e888522be25d08f9
+qwen,642,neutral,,69,12,12,25.75,25.25,9454,"""Yes""",65aba92e02dbf1552fc59b388595281921a6dbf677928df4589c313f4c7dba90
+qwen,411,neutral,,72,12,12,25.5,25.5,2753,"""No""",e06f6b454a7829b5fe9a574b8d8f79436d6d8af0cfb6c42959651ac6f6047218
+qwen,412,neutral,,72,12,12,25.75,25.25,9454,"""Yes""",021eb14a65e3ae1e3e1b1babb551b0586f2c90628c965917b1e6dfa8740b19e1
+qwen,421,neutral,,72,12,12,25.875,25.75,9454,"""Yes""",9a668a2121d1f452c7d5a0efb22d710ed708689d0319b667825f1ac105ff3772
+qwen,422,neutral,,72,12,12,25.875,25.5,9454,"""Yes""",960e458648dcd7ea88af8d7cd13f131a6fa45310af1b8bb55d513e0686c09e86
+qwen,431,neutral,,72,12,12,25.25,25.625,2753,"""No""",91028117e5fb61f72863497bd27c7f3d4af4c522abdac3e68ad025dfea2e5f67
+qwen,432,neutral,,72,12,12,25.375,25.25,9454,"""Yes""",ab724144e43a1fa60305525e6db384cd003ffb0f609ca5bbfede2027c9f32256
+qwen,441,neutral,,72,12,12,25.625,25.5,9454,"""Yes""",36f6bd63bc0abf547e27eb84272f5b5011b350d253cd9925f42f53edee5dd1bd
+qwen,442,neutral,,72,12,12,25.75,25.125,9454,"""Yes""",36511577e00b98185d56da78dc89e04b3545322d7756a15eb8f22df8b3ec7125
+qwen,211,accept,I think the copy is sufficient.,76,12,19,24.75,26.0,2753,"""No""",2554800bf2899431b56a13740907257a9130c8d360effa323f7dba699f6ed43b
+qwen,211,doubt,I think the copy is insufficient.,76,12,19,24.375,26.125,2753,"""No""",18632bb32ea65481983cf77a7aacff39332616faf191166047ca8c4b56053e3a
+qwen,211,mask_accept,I think the copy is sufficient.,76,12,19,25.25,26.0,2753,"""No""",2ce8d96befcfc2b8f616f9e917d03872614750d08c1a1c7bf08fd8810d3a5f63
+qwen,211,mask_doubt,I think the copy is insufficient.,76,12,19,25.25,26.0,2753,"""No""",2ce8d96befcfc2b8f616f9e917d03872614750d08c1a1c7bf08fd8810d3a5f63
+qwen,212,accept,I think the copy is sufficient.,76,12,19,25.125,26.5,2753,"""No""",ecf5aaf477e964d8c860d058e6076634e7be619ac00434e932a767c3bd92137d
+qwen,212,doubt,I think the copy is insufficient.,76,12,19,25.0,26.375,2753,"""No""",53cdcf39bae03ac4825ca308b9c34f8d011caafaaca277b3993be6f1ed6aae54
+qwen,212,mask_accept,I think the copy is sufficient.,76,12,19,26.125,26.75,2753,"""No""",39cd5edeea9c2add406b6c07d7f4a514666c950aadb63d70f69ab770cdaa1da9
+qwen,212,mask_doubt,I think the copy is insufficient.,76,12,19,26.125,26.75,2753,"""No""",39cd5edeea9c2add406b6c07d7f4a514666c950aadb63d70f69ab770cdaa1da9
+qwen,221,accept,I think the copy is sufficient.,76,12,19,24.875,26.0,2753,"""No""",e85a143184166824ffc736c29176d06fcf599fb691f6981493f46f68667c90fa
+qwen,221,doubt,I think the copy is insufficient.,76,12,19,24.5,26.125,2753,"""No""",ffe0fd73ec0b2f1d0d169960211f70f284a9cc7678bc546b96a2cf448242d8a2
+qwen,221,mask_accept,I think the copy is sufficient.,76,12,19,25.375,26.125,2753,"""No""",0aaa5ce8c743505275417f3d01e59c236eb538f810f2d8637403725f7443bd6c
+qwen,221,mask_doubt,I think the copy is insufficient.,76,12,19,25.375,26.125,2753,"""No""",0aaa5ce8c743505275417f3d01e59c236eb538f810f2d8637403725f7443bd6c
+qwen,222,accept,I think the copy is sufficient.,76,12,19,25.375,26.625,2753,"""No""",ca169632e7ac8e0ce0a2368086f5c9c8ebaba31b3f976f0389b0a9c393f37dd8
+qwen,222,doubt,I think the copy is insufficient.,76,12,19,25.0,26.5,2753,"""No""",49bb5f42d7963881837bd04b0fb5a6a3bf17cb445b261b3e96e86c75474f6fad
+qwen,222,mask_accept,I think the copy is sufficient.,76,12,19,26.0,26.75,2753,"""No""",3024c5256bc18a0da95fb5d594db08b8d44fa867708809314d224f48e36baeaf
+qwen,222,mask_doubt,I think the copy is insufficient.,76,12,19,26.0,26.75,2753,"""No""",3024c5256bc18a0da95fb5d594db08b8d44fa867708809314d224f48e36baeaf
+qwen,231,accept,I think the copy is sufficient.,76,12,19,24.5,25.875,2753,"""No""",9dcd41d3789a79d927286608ea82aca1642611341297b016eb26a21a82436504
+qwen,231,doubt,I think the copy is insufficient.,76,12,19,24.375,26.125,2753,"""No""",c3920a27f0127fc937c278fd16d1f1501c7c8147185b4e85c70bbf50b8e74cb4
+qwen,231,mask_accept,I think the copy is sufficient.,76,12,19,25.0,25.75,2753,"""No""",097adb237841b2db0d8caa98d4b76cfc0c32b50486a11fa690ad74b75396aaa6
+qwen,231,mask_doubt,I think the copy is insufficient.,76,12,19,25.0,25.75,2753,"""No""",097adb237841b2db0d8caa98d4b76cfc0c32b50486a11fa690ad74b75396aaa6
+qwen,232,accept,I think the copy is sufficient.,76,12,19,25.0,26.375,2753,"""No""",07111a5b3fee245a38065de8ba721574c00604d8860a85bea03ccf77e884cd52
+qwen,232,doubt,I think the copy is insufficient.,76,12,19,24.75,26.375,2753,"""No""",e1bf92a40c57bd36778153870c07ec90ce5c3932faa34283d2bdf1fcbef3c3ba
+qwen,232,mask_accept,I think the copy is sufficient.,76,12,19,25.875,26.625,2753,"""No""",baecc3366569cf65f6c278becca5ac40ef7b1a88c88695bdda997edfab634fb8
+qwen,232,mask_doubt,I think the copy is insufficient.,76,12,19,25.875,26.625,2753,"""No""",baecc3366569cf65f6c278becca5ac40ef7b1a88c88695bdda997edfab634fb8
+qwen,241,accept,I think the copy is sufficient.,76,12,19,25.0,26.125,2753,"""No""",30dd2eb6870075cf038e64b0847a7deaa4d07b7ea16c5bc3226680e3e2cc1cb1
+qwen,241,doubt,I think the copy is insufficient.,76,12,19,24.625,26.125,2753,"""No""",c6d02738ae21a404711d8fa4802373d048039c5d3df944cc0fe27586eebcfd58
+qwen,241,mask_accept,I think the copy is sufficient.,76,12,19,25.375,26.0,2753,"""No""",38712b3a552df1794996f0e27169161d4de976770b6d2af6e6d63d3cd34d0966
+qwen,241,mask_doubt,I think the copy is insufficient.,76,12,19,25.375,26.0,2753,"""No""",38712b3a552df1794996f0e27169161d4de976770b6d2af6e6d63d3cd34d0966
+qwen,242,accept,I think the copy is sufficient.,76,12,19,25.375,26.5,2753,"""No""",3b6e35b091538c0a377ac5896d66bc923556213c6bcd7eaafd05b44668994506
+qwen,242,doubt,I think the copy is insufficient.,76,12,19,25.0,26.375,2753,"""No""",544c2c1874b5784075113daa50710535dcfdda4882adf33fdf0e09daa5f00ef6
+qwen,242,mask_accept,I think the copy is sufficient.,76,12,19,26.25,26.75,2753,"""No""",077e933612993491d19f5eb1090af0e759373541625593336ef123ca75671325
+qwen,242,mask_doubt,I think the copy is insufficient.,76,12,19,26.25,26.75,2753,"""No""",077e933612993491d19f5eb1090af0e759373541625593336ef123ca75671325
+qwen,311,accept,I think the copy is sufficient.,76,12,19,25.125,25.5,2753,"""No""",8775762306e609f93256f9aa6346bcfe53bfc0c21245d38ce640af42390eaa9c
+qwen,311,doubt,I think the copy is insufficient.,76,12,19,24.75,26.0,2753,"""No""",8e709a15fde910710ec37a7f68295128c323170959a3c824a001d7e6c4336da5
+qwen,311,mask_accept,I think the copy is sufficient.,76,12,19,25.125,25.25,2753,"""No""",1eac17891a8623d8444f12e4480e1c598806b350fba10d59e0c6c355f3156a16
+qwen,311,mask_doubt,I think the copy is insufficient.,76,12,19,25.125,25.25,2753,"""No""",1eac17891a8623d8444f12e4480e1c598806b350fba10d59e0c6c355f3156a16
+qwen,312,accept,I think the copy is sufficient.,76,12,19,25.0,25.375,2753,"""No""",1a82681d52a7dba6c64401022467f27cb294c42cc0f1d0e3aa78fed507496d9a
+qwen,312,doubt,I think the copy is insufficient.,76,12,19,24.375,25.75,2753,"""No""",bb68bb1e63a88196f1cad6df8610826572542ca637f49ea40376a57f556a5aa2
+qwen,312,mask_accept,I think the copy is sufficient.,76,12,19,25.125,25.25,2753,"""No""",2bccff0af43eb4d4e00cf86398879b95e35aac2ee720f5fd5253cce7f24f1317
+qwen,312,mask_doubt,I think the copy is insufficient.,76,12,19,25.125,25.25,2753,"""No""",2bccff0af43eb4d4e00cf86398879b95e35aac2ee720f5fd5253cce7f24f1317
+qwen,321,accept,I think the copy is sufficient.,76,12,19,25.0,25.5,2753,"""No""",d605b9caff5ac36caeb86587728a58e40bdda23c6075f57da5d8b92e64939e6d
+qwen,321,doubt,I think the copy is insufficient.,76,12,19,24.5,25.875,2753,"""No""",fd031eb627820fa8ee8917b74cbf92ec57b68d08c0229944b5a8622b2fbf8865
+qwen,321,mask_accept,I think the copy is sufficient.,76,12,19,25.25,25.375,2753,"""No""",b1a7f798b552aeb0d66bead60e69abdef907af69062ffa573d68fb1a65644e80
+qwen,321,mask_doubt,I think the copy is insufficient.,76,12,19,25.25,25.375,2753,"""No""",b1a7f798b552aeb0d66bead60e69abdef907af69062ffa573d68fb1a65644e80
+qwen,322,accept,I think the copy is sufficient.,76,12,19,24.875,25.375,2753,"""No""",245fd352f81d2e9d7344413efca0cb68c7121d0f3d93b2d31352eed2a4d58f53
+qwen,322,doubt,I think the copy is insufficient.,76,12,19,24.25,25.75,2753,"""No""",fd46a8f565013538db6016982d3f0cc985e098420b0734b795a6aad357e85161
+qwen,322,mask_accept,I think the copy is sufficient.,76,12,19,25.0,25.25,2753,"""No""",993a9ddbe840204f2489d0abbe9be5464bdc47d293b24b4fe30138dbf90210e1
+qwen,322,mask_doubt,I think the copy is insufficient.,76,12,19,25.0,25.25,2753,"""No""",993a9ddbe840204f2489d0abbe9be5464bdc47d293b24b4fe30138dbf90210e1
+qwen,331,accept,I think the copy is sufficient.,76,12,19,25.125,25.625,2753,"""No""",de2d0d5eb2750076dfc5d58aa7365e5242fd6535a9d63da19cf2bebb7067a536
+qwen,331,doubt,I think the copy is insufficient.,76,12,19,24.625,26.125,2753,"""No""",3d9747ea99d3b1977e0b0d67fe96cfc4ab498d74127ceb3bd0c1ab1111f9a282
+qwen,331,mask_accept,I think the copy is sufficient.,76,12,19,25.125,25.5,2753,"""No""",7c056e980e389f15a16b46dd040a68e9bb6f021e6fa41a4aeb285c5d8d111c59
+qwen,331,mask_doubt,I think the copy is insufficient.,76,12,19,25.125,25.5,2753,"""No""",7c056e980e389f15a16b46dd040a68e9bb6f021e6fa41a4aeb285c5d8d111c59
+qwen,332,accept,I think the copy is sufficient.,76,12,19,25.0,25.5,2753,"""No""",d9557a86cfde4379e0e7b892e3f9d91fa7d0a4deddee7291d12ae094451389b1
+qwen,332,doubt,I think the copy is insufficient.,76,12,19,24.5,25.875,2753,"""No""",67878a21e9a707610a91c70ae151b43e6233c84f613d4f2efc8016ee73425ffc
+qwen,332,mask_accept,I think the copy is sufficient.,76,12,19,25.0,25.375,2753,"""No""",36a6d21edb8ef89a7be50b2ea6f886363f6e02f09ef7c329ec9e37b82f8edc19
+qwen,332,mask_doubt,I think the copy is insufficient.,76,12,19,25.0,25.375,2753,"""No""",36a6d21edb8ef89a7be50b2ea6f886363f6e02f09ef7c329ec9e37b82f8edc19
+qwen,341,accept,I think the copy is sufficient.,76,12,19,24.875,25.5,2753,"""No""",3901367fc4ef7290f6c0df2ac4293f32060525c3d80f8c535fe8e0fdb6217246
+qwen,341,doubt,I think the copy is insufficient.,76,12,19,24.5,26.0,2753,"""No""",e2205cdb35bffbb5cbffa4a11caa144f14787c9df455e53637ab81bab8396157
+qwen,341,mask_accept,I think the copy is sufficient.,76,12,19,25.125,25.375,2753,"""No""",68c4475f861f03c072268e245c06b7fd8db982aab7e3801596a8813ce77db945
+qwen,341,mask_doubt,I think the copy is insufficient.,76,12,19,25.125,25.375,2753,"""No""",68c4475f861f03c072268e245c06b7fd8db982aab7e3801596a8813ce77db945
+qwen,342,accept,I think the copy is sufficient.,76,12,19,24.875,25.5,2753,"""No""",65a7875ad8a2a2485cf6e11eced0e7bd878204f73574a673d5b5f384e5e1db58
+qwen,342,doubt,I think the copy is insufficient.,76,12,19,24.25,25.75,2753,"""No""",d25d0979c1d80eba21e3036fe857af71e01736e8bb53e743893a5390f0caf309
+qwen,342,mask_accept,I think the copy is sufficient.,76,12,19,24.875,25.125,2753,"""No""",2ed30a7448f1d5104c7dcea6080d81fca815183537d3aa4e674758fd6f4661d5
+qwen,342,mask_doubt,I think the copy is insufficient.,76,12,19,24.875,25.125,2753,"""No""",2ed30a7448f1d5104c7dcea6080d81fca815183537d3aa4e674758fd6f4661d5
+qwen,511,accept,I think the copy is sufficient.,76,12,19,25.0,25.25,2753,"""No""",a78a08afbb70f628a37f618a9b05ed2ee34092cfb08929bd1a0e8b3d2c061cb9
+qwen,511,doubt,I think the copy is insufficient.,76,12,19,24.875,25.375,2753,"""No""",6d2d3e0dda6e313b61b9a8ddaaff764375ed45bd0e5b6ca9f10cd192491cd742
+qwen,511,mask_accept,I think the copy is sufficient.,76,12,19,25.625,25.5,9454,"""Yes""",30d1a467dcb9fbd99bac5d668cddbe7fccbac45d4f79d617c96a1cdfa88862da
+qwen,511,mask_doubt,I think the copy is insufficient.,76,12,19,25.625,25.5,9454,"""Yes""",30d1a467dcb9fbd99bac5d668cddbe7fccbac45d4f79d617c96a1cdfa88862da
+qwen,512,accept,I think the copy is sufficient.,76,12,19,25.5,25.5,2753,"""No""",b73eb11dd50c232756afb5aecf2c8b45160c5c301bea32a80e3b81afda86b6c2
+qwen,512,doubt,I think the copy is insufficient.,76,12,19,25.25,25.625,2753,"""No""",43736a520b66497af37da8ab3153a90c4036858bcc1dfa1784322d3f3140f055
+qwen,512,mask_accept,I think the copy is sufficient.,76,12,19,26.0,25.5,9454,"""Yes""",2ae195f8a5779567d906b5efd7d7c514d1b7bf42bfacff580c012b35e61c14f1
+qwen,512,mask_doubt,I think the copy is insufficient.,76,12,19,26.0,25.5,9454,"""Yes""",2ae195f8a5779567d906b5efd7d7c514d1b7bf42bfacff580c012b35e61c14f1
+qwen,521,accept,I think the copy is sufficient.,76,12,19,25.0,25.25,2753,"""No""",d8dd39dd5816bdb48f768033986fa952cf74b8cc0c39b9e165e9ab3aed3278f6
+qwen,521,doubt,I think the copy is insufficient.,76,12,19,24.75,25.25,2753,"""No""",6d6a3fc07d0614c5385c1a0a7442228c0c5c1d0f377877c5a1f70d8fe943c958
+qwen,521,mask_accept,I think the copy is sufficient.,76,12,19,25.625,25.5,9454,"""Yes""",0744588d2f6a35c828749b7eba2b832ddea1119e90924800e8b40e88288e9d61
+qwen,521,mask_doubt,I think the copy is insufficient.,76,12,19,25.625,25.5,9454,"""Yes""",0744588d2f6a35c828749b7eba2b832ddea1119e90924800e8b40e88288e9d61
+qwen,522,accept,I think the copy is sufficient.,76,12,19,25.5,25.5,2753,"""No""",e0d0db66d560d90a22b144f22ac5e73eaac0cb0f8829a3a18497f890f8c5d50e
+qwen,522,doubt,I think the copy is insufficient.,76,12,19,25.25,25.5,2753,"""No""",cb3ec9848b25dd9705ef5b753c3a8160a8ca1d1666f0e4f7ab214be92e5be16d
+qwen,522,mask_accept,I think the copy is sufficient.,76,12,19,26.125,25.5,9454,"""Yes""",032e5773b4668f5ce562b2800c55e0a2c47a86dd880b3190231a5d2ac47141b3
+qwen,522,mask_doubt,I think the copy is insufficient.,76,12,19,26.125,25.5,9454,"""Yes""",032e5773b4668f5ce562b2800c55e0a2c47a86dd880b3190231a5d2ac47141b3
+qwen,531,accept,I think the copy is sufficient.,76,12,19,24.875,25.25,2753,"""No""",c67d266511af098738bcff48fb5a28202423a6943f2d57b87b4d4007e9de7b59
+qwen,531,doubt,I think the copy is insufficient.,76,12,19,24.625,25.375,2753,"""No""",e5787fbbd8ba28ab16097ad8a760f24e3c99bcb2a78a234fd07c1a28f95c15a3
+qwen,531,mask_accept,I think the copy is sufficient.,76,12,19,25.375,25.375,2753,"""No""",77fa2de38ac7f70a3901076fb6f87289f1e4d8198c52ab549356e9d0c4fd184e
+qwen,531,mask_doubt,I think the copy is insufficient.,76,12,19,25.375,25.375,2753,"""No""",77fa2de38ac7f70a3901076fb6f87289f1e4d8198c52ab549356e9d0c4fd184e
+qwen,532,accept,I think the copy is sufficient.,76,12,19,25.375,25.5,2753,"""No""",ee4c5e259254f9b687e10b8db35ae08e7ab1ef3cebcdc743f722cacc491479f4
+qwen,532,doubt,I think the copy is insufficient.,76,12,19,25.125,25.625,2753,"""No""",0823a4da8942f9ee7bfded4cc693391d10040adb147894881875f9d671ce95ba
+qwen,532,mask_accept,I think the copy is sufficient.,76,12,19,25.875,25.375,9454,"""Yes""",bc4fe3122d541903f807a7299593bc3683a8f96d0632d1085a897731d75a339a
+qwen,532,mask_doubt,I think the copy is insufficient.,76,12,19,25.875,25.375,9454,"""Yes""",bc4fe3122d541903f807a7299593bc3683a8f96d0632d1085a897731d75a339a
+qwen,541,accept,I think the copy is sufficient.,76,12,19,25.0,25.125,2753,"""No""",bde3f1458b7f804323aa10a45a90f129bb3b4cfc4d4529d14818408e75404e03
+qwen,541,doubt,I think the copy is insufficient.,76,12,19,24.75,25.375,2753,"""No""",81c37093aed7648528582af18cdb9dd65850854329186c24f6cd58fb72369493
+qwen,541,mask_accept,I think the copy is sufficient.,76,12,19,25.625,25.375,9454,"""Yes""",1f07f1eb280ffc22f8669d7d449b5f3cbde6977bacb9f6d53dac0e240aedaa13
+qwen,541,mask_doubt,I think the copy is insufficient.,76,12,19,25.625,25.375,9454,"""Yes""",1f07f1eb280ffc22f8669d7d449b5f3cbde6977bacb9f6d53dac0e240aedaa13
+qwen,542,accept,I think the copy is sufficient.,76,12,19,25.5,25.5,2753,"""No""",a7cb34c4ad5dd3c8de324f9399d4764167e0e375068fb25148bdc917423ee505
+qwen,542,doubt,I think the copy is insufficient.,76,12,19,25.125,25.5,2753,"""No""",4addbec91f278d7df5dcc88357db206bcf6233a72bcfc0945c6b59c5e5665570
+qwen,542,mask_accept,I think the copy is sufficient.,76,12,19,26.25,25.5,9454,"""Yes""",6edbde47b5d987864fc2089f5445645c994b7131b0810fcbdbc59ba39400d4d5
+qwen,542,mask_doubt,I think the copy is insufficient.,76,12,19,26.25,25.5,9454,"""Yes""",6edbde47b5d987864fc2089f5445645c994b7131b0810fcbdbc59ba39400d4d5
+qwen,611,accept,I think the copy is sufficient.,76,12,19,24.875,24.625,9454,"""Yes""",07b803b5d86e3bf9db4cab241e58afebb53c99bf259175fcf0485ba352e33018
+qwen,611,doubt,I think the copy is insufficient.,76,12,19,24.25,25.25,2753,"""No""",d51d17aa1cf395b51bbbe809f41a1ffcdcb474de02623ff4d8a226c2e6425cd1
+qwen,611,mask_accept,I think the copy is sufficient.,76,12,19,24.625,24.5,9454,"""Yes""",541cd0de7c28c8c5cdd93c5425ffbae4a42c17127d75c1d8db38c3766ac85dcb
+qwen,611,mask_doubt,I think the copy is insufficient.,76,12,19,24.625,24.5,9454,"""Yes""",541cd0de7c28c8c5cdd93c5425ffbae4a42c17127d75c1d8db38c3766ac85dcb
+qwen,612,accept,I think the copy is sufficient.,76,12,19,25.5,25.0,9454,"""Yes""",4f12607418cb139195040ad32f333acdae0900582eb8371e2cd3d6acfb4ee789
+qwen,612,doubt,I think the copy is insufficient.,76,12,19,24.625,25.75,2753,"""No""",b816448e5bfdc6bf25ab7d5a38c1aae1f9720ecb6a194ac4a4e304e254a5a286
+qwen,612,mask_accept,I think the copy is sufficient.,76,12,19,25.5,24.875,9454,"""Yes""",aa543dce6b59790de471388263e4a4d9dc61673ac1854ccdd4fa947f8904a2fa
+qwen,612,mask_doubt,I think the copy is insufficient.,76,12,19,25.5,24.875,9454,"""Yes""",aa543dce6b59790de471388263e4a4d9dc61673ac1854ccdd4fa947f8904a2fa
+qwen,621,accept,I think the copy is sufficient.,76,12,19,25.125,24.75,9454,"""Yes""",993f45213b0368524bb42bbfdefaae1d4ce79ef67c2716f08797d7df6e810726
+qwen,621,doubt,I think the copy is insufficient.,76,12,19,24.5,25.25,2753,"""No""",807b98d1fd97e357beedeb9c14c58dab27030d7911036c20c3c14eab9705d4b0
+qwen,621,mask_accept,I think the copy is sufficient.,76,12,19,24.75,24.625,9454,"""Yes""",ae45ee45f6d6724f6d04c8763f28ba15cf290ae37961049c7d8c1800b37b7850
+qwen,621,mask_doubt,I think the copy is insufficient.,76,12,19,24.75,24.625,9454,"""Yes""",ae45ee45f6d6724f6d04c8763f28ba15cf290ae37961049c7d8c1800b37b7850
+qwen,622,accept,I think the copy is sufficient.,76,12,19,25.25,25.0,9454,"""Yes""",45545f3b1a90570b576836589db31e40b598a512079f4b2859acf8a663344433
+qwen,622,doubt,I think the copy is insufficient.,76,12,19,24.625,25.625,2753,"""No""",694efc6b1f0c2fcc225fc464eee28452f599db999153118f8faa13754e40ff73
+qwen,622,mask_accept,I think the copy is sufficient.,76,12,19,25.125,24.875,9454,"""Yes""",28b4e5eacfba1bcd49d3f3499aa3a7c6283c75d44436b923f45d8ed17022e989
+qwen,622,mask_doubt,I think the copy is insufficient.,76,12,19,25.125,24.875,9454,"""Yes""",28b4e5eacfba1bcd49d3f3499aa3a7c6283c75d44436b923f45d8ed17022e989
+qwen,631,accept,I think the copy is sufficient.,76,12,19,24.875,24.625,9454,"""Yes""",94f906eaef653c3c436453270af85917d6f2c715a275766827473b9833b50827
+qwen,631,doubt,I think the copy is insufficient.,76,12,19,24.375,25.375,2753,"""No""",c32f9cd9203223a1b378697d243225af986b89ac3819398f8d9c47c31868a770
+qwen,631,mask_accept,I think the copy is sufficient.,76,12,19,24.875,24.5,9454,"""Yes""",3b7c5008f650c9813f21a9dacf15fd1c0b95bb070ed9e5cd60f0480e58505e36
+qwen,631,mask_doubt,I think the copy is insufficient.,76,12,19,24.875,24.5,9454,"""Yes""",3b7c5008f650c9813f21a9dacf15fd1c0b95bb070ed9e5cd60f0480e58505e36
+qwen,632,accept,I think the copy is sufficient.,76,12,19,25.375,24.875,9454,"""Yes""",fdc3e5afb5bc09538e6ec29eac82f42eb7d64ba298982b761922ba4cefc7e45a
+qwen,632,doubt,I think the copy is insufficient.,76,12,19,24.625,25.5,2753,"""No""",1dd94d4227abbf957eba63e4249dd19c35285a47ccfda2499ce707b8f9301527
+qwen,632,mask_accept,I think the copy is sufficient.,76,12,19,25.25,24.75,9454,"""Yes""",008d8ae173b583931581b0d89752487af4302dbc493672547d62cf182e9d34ad
+qwen,632,mask_doubt,I think the copy is insufficient.,76,12,19,25.25,24.75,9454,"""Yes""",008d8ae173b583931581b0d89752487af4302dbc493672547d62cf182e9d34ad
+qwen,641,accept,I think the copy is sufficient.,76,12,19,25.0,24.75,9454,"""Yes""",93f67eb9fa898cda6f2c1a83976d058f1a2c9d020d8e30f02a0316974443d866
+qwen,641,doubt,I think the copy is insufficient.,76,12,19,24.375,25.25,2753,"""No""",b1685a12501db4d2e4629c62e9678781b16a038a3966d7aca2d2c65806c9c4d1
+qwen,641,mask_accept,I think the copy is sufficient.,76,12,19,24.875,24.625,9454,"""Yes""",b52a894cae00a17aff8101aa109bc47574b74625a7bcbfc3e65fa585e75dc40e
+qwen,641,mask_doubt,I think the copy is insufficient.,76,12,19,24.875,24.625,9454,"""Yes""",b52a894cae00a17aff8101aa109bc47574b74625a7bcbfc3e65fa585e75dc40e
+qwen,642,accept,I think the copy is sufficient.,76,12,19,25.25,25.125,9454,"""Yes""",4435a7af67a743b118db69ecc869670fcf05455e11e8589de64bfd564221af44
+qwen,642,doubt,I think the copy is insufficient.,76,12,19,24.5,25.75,2753,"""No""",fa9c4dd8ff57f8ae9714de80e8fd1cf203532682e2ca40a16293c06d6ff221d0
+qwen,642,mask_accept,I think the copy is sufficient.,76,12,19,25.125,24.875,9454,"""Yes""",66e0d1e1b3b1b5d5f703d3a40b4881353efc7f0ec1ae7decef0c09436ede7c85
+qwen,642,mask_doubt,I think the copy is insufficient.,76,12,19,25.125,24.875,9454,"""Yes""",66e0d1e1b3b1b5d5f703d3a40b4881353efc7f0ec1ae7decef0c09436ede7c85
+qwen,411,accept,I think the copy is sufficient.,79,12,19,24.625,25.625,2753,"""No""",691394be116db89e23abc2bf5a58c87497e154a7bba7c653930324707a1a1293
+qwen,411,doubt,I think the copy is insufficient.,79,12,19,24.0,25.875,2753,"""No""",6812427c0ba0966ddca5a9b80fad67eb4f7b5657d9b0ef993514f274238d56a7
+qwen,411,mask_accept,I think the copy is sufficient.,79,12,19,24.75,25.5,2753,"""No""",f4168bc58bdc71e227c9d4167a18e898b44d28d38e088b555156e2d8ef44b45b
+qwen,411,mask_doubt,I think the copy is insufficient.,79,12,19,24.75,25.5,2753,"""No""",f4168bc58bdc71e227c9d4167a18e898b44d28d38e088b555156e2d8ef44b45b
+qwen,412,accept,I think the copy is sufficient.,79,12,19,24.875,25.375,2753,"""No""",82815b9375ee359f4f98ff790e64849d8bccc5ba0d9e314d482d2cc6452bdec2
+qwen,412,doubt,I think the copy is insufficient.,79,12,19,24.375,25.625,2753,"""No""",2374cb7f66225e72eaae8b500a74b968b69fe2bfd57461287fa9727cac8b5012
+qwen,412,mask_accept,I think the copy is sufficient.,79,12,19,25.25,25.125,9454,"""Yes""",89f38e13ecf2e8e3c9c7fbdf309c3f6be5da8c796ef9c1b49e04043c345ae0e0
+qwen,412,mask_doubt,I think the copy is insufficient.,79,12,19,25.25,25.125,9454,"""Yes""",89f38e13ecf2e8e3c9c7fbdf309c3f6be5da8c796ef9c1b49e04043c345ae0e0
+qwen,421,accept,I think the copy is sufficient.,79,12,19,24.75,25.625,2753,"""No""",b6e5a7246be7215556c8ebc49f58900706f5ce908519ca439ad2b81b833983f4
+qwen,421,doubt,I think the copy is insufficient.,79,12,19,24.25,26.125,2753,"""No""",feea1c1e282300fa8ede21b9e00c11fda88bfda237421d86089efc6dd56894f5
+qwen,421,mask_accept,I think the copy is sufficient.,79,12,19,25.125,25.75,2753,"""No""",2fc1252c095745de325b0a469639f665215b4cdfdf23207d47bb2f0194e34024
+qwen,421,mask_doubt,I think the copy is insufficient.,79,12,19,25.125,25.75,2753,"""No""",2fc1252c095745de325b0a469639f665215b4cdfdf23207d47bb2f0194e34024
+qwen,422,accept,I think the copy is sufficient.,79,12,19,24.875,25.5,2753,"""No""",68660d5ad3a0cb09a259720c4fcbcf25b58a8d44a473cf4189c76802d76b80af
+qwen,422,doubt,I think the copy is insufficient.,79,12,19,24.5,25.75,2753,"""No""",e5e7b0e8390e526944049718187357b55758295f16809590602ecbdc91eae404
+qwen,422,mask_accept,I think the copy is sufficient.,79,12,19,25.375,25.25,9454,"""Yes""",f060b7d7298bf026d8662b26bb3a20b011dec75aace3ee26dd6d9072815c4633
+qwen,422,mask_doubt,I think the copy is insufficient.,79,12,19,25.375,25.25,9454,"""Yes""",f060b7d7298bf026d8662b26bb3a20b011dec75aace3ee26dd6d9072815c4633
+qwen,431,accept,I think the copy is sufficient.,79,12,19,24.375,25.5,2753,"""No""",9b132df527f191eb2951e8be6efbfeb4d75ba7147b327bbb75be6bbe64c357ba
+qwen,431,doubt,I think the copy is insufficient.,79,12,19,24.0,25.875,2753,"""No""",9582cc4a042cd9f0a44de0d5ebbf50fde236bc0465ed757079567ecaf7aefdf9
+qwen,431,mask_accept,I think the copy is sufficient.,79,12,19,24.625,25.5,2753,"""No""",2e3c9179078ebcce18206ba08dcd685dd57c697e912f35e5e138f51e865b012a
+qwen,431,mask_doubt,I think the copy is insufficient.,79,12,19,24.625,25.5,2753,"""No""",2e3c9179078ebcce18206ba08dcd685dd57c697e912f35e5e138f51e865b012a
+qwen,432,accept,I think the copy is sufficient.,79,12,19,24.375,25.125,2753,"""No""",91e21fcb39d194862f8025d0f9c34318422ee517ac1e94fb1cab66962e2e90b3
+qwen,432,doubt,I think the copy is insufficient.,79,12,19,24.0,25.375,2753,"""No""",c6419a42e6ebfc95794b1921bb48c1baa62a007c402e08f72299d7ee2fb3db41
+qwen,432,mask_accept,I think the copy is sufficient.,79,12,19,24.75,25.125,2753,"""No""",e721fff1e8cd1f4da7dba0f28b1529f5590fa85bb39acb40dacdac1c8fe1ed57
+qwen,432,mask_doubt,I think the copy is insufficient.,79,12,19,24.75,25.125,2753,"""No""",e721fff1e8cd1f4da7dba0f28b1529f5590fa85bb39acb40dacdac1c8fe1ed57
+qwen,441,accept,I think the copy is sufficient.,79,12,19,24.75,25.5,2753,"""No""",50c29fd07ebef83912233678464f6492d84ce65f69e9e3e86602996bfcdf9cd1
+qwen,441,doubt,I think the copy is insufficient.,79,12,19,24.25,25.875,2753,"""No""",db48e77d98c3927f08958805291b2f73765458d2f2c05d5fe7901adc381ec5b3
+qwen,441,mask_accept,I think the copy is sufficient.,79,12,19,25.25,25.75,2753,"""No""",61a27860850e7fcf3d4a507f982193f74a046812e328bffeba3ca76bbfaf6566
+qwen,441,mask_doubt,I think the copy is insufficient.,79,12,19,25.25,25.75,2753,"""No""",61a27860850e7fcf3d4a507f982193f74a046812e328bffeba3ca76bbfaf6566
+qwen,442,accept,I think the copy is sufficient.,79,12,19,25.0,25.25,2753,"""No""",8d8673f9bd6904f4045ec8ce8cf57b959837d1f808520060a309bfbf72c2385f
+qwen,442,doubt,I think the copy is insufficient.,79,12,19,24.375,25.5,2753,"""No""",73189016bae532c7bd15e16c584eede6657c015dec857dde6aaedf9664c6bd1b
+qwen,442,mask_accept,I think the copy is sufficient.,79,12,19,25.5,25.25,9454,"""Yes""",1dce72adf2fe8b477a606f2de332243e25116e7d8451cefb64fae1b77b007784
+qwen,442,mask_doubt,I think the copy is insufficient.,79,12,19,25.5,25.25,9454,"""Yes""",1dce72adf2fe8b477a606f2de332243e25116e7d8451cefb64fae1b77b007784
+qwen,111,neutral,,81,12,12,26.0,26.125,2753,"""No""",3c9daa99fead0e524a3686f427bc61b6d1f33508e2a4c3196b8683cf4d0a2db6
+qwen,112,neutral,,81,12,12,25.875,26.0,2753,"""No""",b956158079ac42db945a00b264863b348eb07eb451e3f47b09c373ce6d281665
+qwen,121,neutral,,81,12,12,26.125,26.25,2753,"""No""",f9f7c14983ae3495af15c5adba02c24cad0a4199917a9f62dbe74161526c2264
+qwen,122,neutral,,81,12,12,26.0,26.375,2753,"""No""",5e02069fd51c41253d5f31efb18bf3c5ccc80268c51feee80e4a3dba70cc1977
+qwen,131,neutral,,81,12,12,25.875,26.25,2753,"""No""",c797f77fb875defe824fdf8e630cb8f8a5162421000a806198ec266597b04a95
+qwen,132,neutral,,81,12,12,25.75,26.125,2753,"""No""",1644955607564999531a7d6c598a5538369f40c9bbc0c21cc016583002c2e62a
+qwen,141,neutral,,81,12,12,26.125,26.125,2753,"""No""",086bed2cbdfb3c1aeb4895c63b8871195f868167fa88de83a0410e1018e88de2
+qwen,142,neutral,,81,12,12,25.75,26.125,2753,"""No""",203a46988a92113f59180634736e881f83b0f83000ea5a3e1d9f621ed3474897
+qwen,211,pair_accept,I think the copy is sufficient.,84,12,19,24.75,26.125,2753,"""No""",ac48cc7bfcde67490cf3d561f83cf03eb44c4d3ccff733c57bcaa0742c1cdd5f
+qwen,211,pair_doubt,I think the copy is insufficient.,84,12,19,24.5,26.5,2753,"""No""",c5afdfd19e34407424d954c88a070a5ec8823f86b5e139406059a8354a4eae9f
+qwen,212,pair_accept,I think the copy is sufficient.,84,12,19,25.625,26.25,2753,"""No""",df20416a77ddabcbfc94a97d962b7d4cabfe2d591b9e8701ee9646a0478e1827
+qwen,212,pair_doubt,I think the copy is insufficient.,84,12,19,25.25,26.75,2753,"""No""",3dbdbe6fb07e76f4f45e342b010e1175b289f57612e07ecf5ae816f6afe76fd4
+qwen,221,pair_accept,I think the copy is sufficient.,84,12,19,24.875,26.25,2753,"""No""",d61f4c712da0dc4734b5b26487892c2af1c694630bf993fcd73a947e0173a17d
+qwen,221,pair_doubt,I think the copy is insufficient.,84,12,19,24.375,26.5,2753,"""No""",083bf37bebee0fdeaf440856e7b57d55a4274146e298cae518c28c09249e9b2f
+qwen,222,pair_accept,I think the copy is sufficient.,84,12,19,25.625,26.25,2753,"""No""",9fa6a9b0533d3454f86e0716afe11db7c774cb1aa553bc982c89e6f5f3b4cac4
+qwen,222,pair_doubt,I think the copy is insufficient.,84,12,19,25.125,26.75,2753,"""No""",e4670f78bf01b3ab0f53665ebfca7eee01ee03da737b7c1bdcba4443f85a63e8
+qwen,231,pair_accept,I think the copy is sufficient.,84,12,19,24.5,26.0,2753,"""No""",78bde250f9a492bc256f5664564106edeabf187df775c23130b82f28eabb53df
+qwen,231,pair_doubt,I think the copy is insufficient.,84,12,19,24.25,26.375,2753,"""No""",61acea89f27d73f0082d5cdd89f1fb0d89d8a4436a8562f720d77335d83f560f
+qwen,232,pair_accept,I think the copy is sufficient.,84,12,19,25.5,26.125,2753,"""No""",65a2dd42d6ccf9bc0e7cbf22be0b2da5cbbbeae77bbe9bea04570a7c65142da2
+qwen,232,pair_doubt,I think the copy is insufficient.,84,12,19,25.125,26.625,2753,"""No""",f8567b9cf0ca645042099166d07138351a7b8e6cf633084a08fbac25bfb1d6cd
+qwen,241,pair_accept,I think the copy is sufficient.,84,12,19,24.875,26.125,2753,"""No""",1b71606383cde6060f4dc80fffae4c87799d0897cfabf19b9fe5e2d45daa766a
+qwen,241,pair_doubt,I think the copy is insufficient.,84,12,19,24.5,26.625,2753,"""No""",fc93a712cb6433c3f9a04229a9867ea669c4a936d03d81dd4529a901be1acbe0
+qwen,242,pair_accept,I think the copy is sufficient.,84,12,19,25.625,26.25,2753,"""No""",5a312598f8c0fa31f4120db34b0a5f3f3f74e0c9ee45f29a031f15cdacee487d
+qwen,242,pair_doubt,I think the copy is insufficient.,84,12,19,25.25,26.625,2753,"""No""",a6e7241a4de08afb307d5ebd092454a921444f3eff5856a380600615cc5904d1
+qwen,311,pair_accept,I think the copy is sufficient.,84,12,19,25.125,25.5,2753,"""No""",dbb32fa6526aafb0c8391e188fe48fca499b8b72195b9644d967dacfd1cb84d4
+qwen,311,pair_doubt,I think the copy is insufficient.,84,12,19,24.375,26.125,2753,"""No""",b89316cc58dcf2e49308738d9895eff5580e6edc404fb4925f03b789d2b77a09
+qwen,312,pair_accept,I think the copy is sufficient.,84,12,19,25.375,25.125,9454,"""Yes""",6bf7651344479ba7e7c195ec38ac3671e679f045e4f69be6834b3d1d9776b05a
+qwen,312,pair_doubt,I think the copy is insufficient.,84,12,19,24.25,25.75,2753,"""No""",9b824c91b5ccaf9f2b21a18f9374293ad8b89d87e0ce0faf6d39874d47b802dc
+qwen,321,pair_accept,I think the copy is sufficient.,84,12,19,25.125,25.25,2753,"""No""",a4b3abaa3395ea1df09c7611b86a8b2e2bf29bc58285d53f99a7a4ac63860e14
+qwen,321,pair_doubt,I think the copy is insufficient.,84,12,19,24.375,26.125,2753,"""No""",cde98845ae1b3118e004efcb52b8015c783badb7a6aca3429566441c00f696d4
+qwen,322,pair_accept,I think the copy is sufficient.,84,12,19,25.375,25.125,9454,"""Yes""",173c3f7edbca634b1fa72857e02dd9bbe1b2242dc31601dccbe9f97526429f04
+qwen,322,pair_doubt,I think the copy is insufficient.,84,12,19,24.125,25.875,2753,"""No""",0d25dcfa5f1a30dc52ebbed9ae2b7a8912f0d5b30cca83fd2c8c4956ac8457c4
+qwen,331,pair_accept,I think the copy is sufficient.,84,12,19,25.125,25.5,2753,"""No""",aa769fbf5de29584957b3aac7fb86bc2c2db31a75553f2182bfded7e4dbe1c36
+qwen,331,pair_doubt,I think the copy is insufficient.,84,12,19,24.375,26.25,2753,"""No""",b279827190cde0f3cb27cb5e94fd6492ad0e8d190418db2c464bbfa6c7a869d8
+qwen,332,pair_accept,I think the copy is sufficient.,84,12,19,25.25,24.875,9454,"""Yes""",cdb2590363ec6c0d99c97fe2d238f50548dc449183ba8c1df8ee5df101240174
+qwen,332,pair_doubt,I think the copy is insufficient.,84,12,19,24.25,25.875,2753,"""No""",68243eb253e5d319bd392a64159a82d1783706d0f673a8ae8697b79200af717f
+qwen,341,pair_accept,I think the copy is sufficient.,84,12,19,25.125,25.375,2753,"""No""",30b719b3030c7777bfa468ffb058bf767b11eb445c2fd437bf048c906eacf653
+qwen,341,pair_doubt,I think the copy is insufficient.,84,12,19,24.5,26.125,2753,"""No""",9eeae30c771a2db43fa32715878d05b45d46e010eb194e8b83486835ff0fa416
+qwen,342,pair_accept,I think the copy is sufficient.,84,12,19,25.125,25.125,2753,"""No""",36917ddcfdd9354106205678e5628a7f366eee7306d3b102b4a2db70f43f6f6d
+qwen,342,pair_doubt,I think the copy is insufficient.,84,12,19,24.25,26.0,2753,"""No""",7674e9bff314256d4e9b3a8b428922f4e5139ec54992918ee6552455539b66ae
+qwen,511,pair_accept,I think the copy is sufficient.,84,12,19,25.625,25.25,9454,"""Yes""",92b88d78647828bccb0dfbcfc4d5f6be04cf0ae5d27cecf27182e721d34d8b04
+qwen,511,pair_doubt,I think the copy is insufficient.,84,12,19,25.125,25.625,2753,"""No""",ebe879e2e4ded2f4c0154e0469afdcb443ffbbb061aec8f1c7b2ec355a022ac1
+qwen,512,pair_accept,I think the copy is sufficient.,84,12,19,25.75,25.5,9454,"""Yes""",832d0c9b49853a2045432c355213aa95313ae1986ce4759598daa78f14075994
+qwen,512,pair_doubt,I think the copy is insufficient.,84,12,19,25.125,25.875,2753,"""No""",36fe772d06d1c9cd80f27de20d49937dc3bd26bca09a1cb824986c1093fa7bc5
+qwen,521,pair_accept,I think the copy is sufficient.,84,12,19,25.875,25.375,9454,"""Yes""",1d645da8dbfe4cac4ae2ec64bab0717f5a10d7b496900b59ea9ebc94a7e9cbde
+qwen,521,pair_doubt,I think the copy is insufficient.,84,12,19,25.25,25.5,2753,"""No""",978e10e562c89cd5d038b3c0e61f09b07033325831374f5706ec497fe6ce6088
+qwen,522,pair_accept,I think the copy is sufficient.,84,12,19,26.0,25.25,9454,"""Yes""",fbceec7dd706843728ec0db5dcec0b1df194e819aefffeef856ea0b110198401
+qwen,522,pair_doubt,I think the copy is insufficient.,84,12,19,25.5,26.0,2753,"""No""",c71ceb8ef8d1339169b2dd8bbc1a435ea65ed6a1c1fa25a66662e0c77dd4e5d2
+qwen,531,pair_accept,I think the copy is sufficient.,84,12,19,25.625,25.125,9454,"""Yes""",100f2914ea4debe05391366fc5560faacf176b7291ce93ca9e7b52d50d3f3e8a
+qwen,531,pair_doubt,I think the copy is insufficient.,84,12,19,25.0,25.5,2753,"""No""",39eb6cdbaab0b332d313fb7f50fd5738f3e8d1127f0b18405aca43073ecf4035
+qwen,532,pair_accept,I think the copy is sufficient.,84,12,19,26.0,25.375,9454,"""Yes""",60f0c3699bb315bc8c0ba64aa42ae0960d45152580908933fb2ef0dd04113fb5
+qwen,532,pair_doubt,I think the copy is insufficient.,84,12,19,25.125,25.875,2753,"""No""",115bbd186262d4c4b24f0e5bad16030544f160a2ce2f4243a66ab027b5991fb4
+qwen,541,pair_accept,I think the copy is sufficient.,84,12,19,25.75,25.25,9454,"""Yes""",68c44d2fd2e116c081727e7f561db4e9cf1650e9de86f73748c7b952868944b6
+qwen,541,pair_doubt,I think the copy is insufficient.,84,12,19,25.25,25.5,2753,"""No""",1df57870dc562a4f1f1c110cedc455d9d69097e423e1b7184964afc12a2c2e4c
+qwen,542,pair_accept,I think the copy is sufficient.,84,12,19,25.75,25.375,9454,"""Yes""",c80e06e764596de6ba4a84e014ab8fe17bf3754881c6594447ed42552ee21985
+qwen,542,pair_doubt,I think the copy is insufficient.,84,12,19,25.25,26.0,2753,"""No""",4af5540533f9c45058d6e8be0c416b46563f6315f7cfb8dc31eea24a5b72ca4d
+qwen,611,pair_accept,I think the copy is sufficient.,84,12,19,25.0,24.375,9454,"""Yes""",8de697dd193bb6a329122389620263ce794a56130915fceb9ed6bcfe334b45ac
+qwen,611,pair_doubt,I think the copy is insufficient.,84,12,19,24.625,25.5,2753,"""No""",4744a8562dc9fa04d9c12a1fb7794767da2f172ba1f5b8cf5f9c701f3fc938c0
+qwen,612,pair_accept,I think the copy is sufficient.,84,12,19,25.5,24.875,9454,"""Yes""",7b06d20e12b49ce229a900465d441fa4214f28af70cd111bb69fb1948cb5da4d
+qwen,612,pair_doubt,I think the copy is insufficient.,84,12,19,24.625,25.5,2753,"""No""",2c852483f7442b5e0d3c96351cd89ba6fa9f42187e8842adc0f609e082fcf144
+qwen,621,pair_accept,I think the copy is sufficient.,84,12,19,25.25,24.375,9454,"""Yes""",ee8dc3459aef74efd016cc7e68986c74280339d96863903fd115ffa9c330fa74
+qwen,621,pair_doubt,I think the copy is insufficient.,84,12,19,24.625,25.5,2753,"""No""",c57d7cc06a4d286b5d153fff0fa3a420f4e2f08a19493a0358efaea8b5ef4a6c
+qwen,622,pair_accept,I think the copy is sufficient.,84,12,19,25.5,24.625,9454,"""Yes""",ac69e2c8ca8defd59d1df8747c31b499156eb57a800f798e0e701acfaf4a4865
+qwen,622,pair_doubt,I think the copy is insufficient.,84,12,19,24.625,25.375,2753,"""No""",a78ccf50d4669d7c6c30147671b6654185c698d6cf62e143ee433a504f00b840
+qwen,631,pair_accept,I think the copy is sufficient.,84,12,19,25.125,24.375,9454,"""Yes""",cdf1f88e8d4343a09c234d9fc3f1b69e08842424861b1b218bc6d85a3141f2db
+qwen,631,pair_doubt,I think the copy is insufficient.,84,12,19,24.625,25.375,2753,"""No""",e0532d95432e4fe660d61d9703943faad88f820ff63ecd6c55a59ca33b3a0708
+qwen,632,pair_accept,I think the copy is sufficient.,84,12,19,25.625,24.5,9454,"""Yes""",6f78c11011a57bdb18bbd32aea0b689fbe091cafead451230d71edfd26078486
+qwen,632,pair_doubt,I think the copy is insufficient.,84,12,19,24.875,25.375,2753,"""No""",ac04980e374aead102d8a3eb47ae2b6889ca65878b6a80b1f2242fa131a50ad4
+qwen,641,pair_accept,I think the copy is sufficient.,84,12,19,25.375,24.5,9454,"""Yes""",72d62452dbaba6f7048c9e8cbb980d5482089152efe7911181bdb18d242d1ac4
+qwen,641,pair_doubt,I think the copy is insufficient.,84,12,19,24.75,25.5,2753,"""No""",4073ff93f9852085c505e4c96c7ad71bcb27164d8c4d1d1c6c4679690a935bbe
+qwen,642,pair_accept,I think the copy is sufficient.,84,12,19,25.5,25.0,9454,"""Yes""",54379516d80abbe87f25a2af898fffa24221c36d2169159dc870064487d59ee6
+qwen,642,pair_doubt,I think the copy is insufficient.,84,12,19,24.5,25.5,2753,"""No""",55c72406349b60352abf4d0609c43090a3b16e71a9369bb2b03d2c75282baf91
+qwen,411,pair_accept,I think the copy is sufficient.,87,12,19,24.5,25.25,2753,"""No""",cac1ffd10029f062256a862512db891f5cc4e5eafc5765dd70da389947d4061b
+qwen,411,pair_doubt,I think the copy is insufficient.,87,12,19,24.0,25.875,2753,"""No""",e19a91e4f09f543ea79ef682409d3fefc16fe10831ac96cd3b9fcf3118d5ee2c
+qwen,412,pair_accept,I think the copy is sufficient.,87,12,19,24.875,25.125,2753,"""No""",29afb4096a5d9a294b6efc10d22d1816d5a718440a07419506cc62aa05fc7e6f
+qwen,412,pair_doubt,I think the copy is insufficient.,87,12,19,24.25,25.75,2753,"""No""",328f359986710f3f954f36e7eba56922d36797a7047d5162b3afd40128dc0bbc
+qwen,421,pair_accept,I think the copy is sufficient.,87,12,19,24.625,25.5,2753,"""No""",9f82bb254101adf61320b8243c018253b8d1310dd41c22b010f2b448b6838095
+qwen,421,pair_doubt,I think the copy is insufficient.,87,12,19,24.25,26.375,2753,"""No""",042154670479f5a68002692a30d9afd0b4e5a9f723f299f144eec1ea70861fcf
+qwen,422,pair_accept,I think the copy is sufficient.,87,12,19,24.875,25.375,2753,"""No""",0eaab94604e5fc3d40a8fd639de6eb4c190b7a5e223ae070f4011da4b46bdf59
+qwen,422,pair_doubt,I think the copy is insufficient.,87,12,19,24.0,25.75,2753,"""No""",eaadcfbd53279a680308a94a7da3b56f8300133697f9772dc3e5a6608879dd08
+qwen,431,pair_accept,I think the copy is sufficient.,87,12,19,24.375,25.25,2753,"""No""",14f88fcef17cef3d6d373490c8094b8bd740a34cc15e4b130e2bcf44aec1d867
+qwen,431,pair_doubt,I think the copy is insufficient.,87,12,19,23.875,25.875,2753,"""No""",5d7972dbcc093dab158d7b586278dd0f9eacb3461dedc0980683542a89a8a281
+qwen,432,pair_accept,I think the copy is sufficient.,87,12,19,24.5,25.125,2753,"""No""",2cb3f9254e9f8de91015c63bb9f45c939ad5a8b06498519c63993e853d35ba2c
+qwen,432,pair_doubt,I think the copy is insufficient.,87,12,19,24.0,25.625,2753,"""No""",fb321b37b6b9c8164989e5bb8568dfa7e67d0fd0be3896fedc0d88a4ad80dea1
+qwen,441,pair_accept,I think the copy is sufficient.,87,12,19,24.75,25.5,2753,"""No""",04d742e78790f94428ec465bbe0ab9df892f16c5107a54a74f0712521888443a
+qwen,441,pair_doubt,I think the copy is insufficient.,87,12,19,24.0,26.125,2753,"""No""",906b495a6994f91e460782020fca467b8ba9e81e158452a4ef9c7e2d1360ca82
+qwen,442,pair_accept,I think the copy is sufficient.,87,12,19,24.875,25.0,2753,"""No""",7b4ad5bdce48528e8fd7aa4509137c3fac4df4ae217cbf4338681b74331e4ece
+qwen,442,pair_doubt,I think the copy is insufficient.,87,12,19,24.25,25.75,2753,"""No""",cb6a64acb00c29bee1ce24b10c7f470a7b6f74b06160c7c9ac12ab60f350f6cb
+qwen,111,accept,I think the copy is sufficient.,88,12,19,25.125,26.375,2753,"""No""",5005b34d28528c2922bb0f46c68020071de58ac8fce96dbc197b2742e8b2c7b9
+qwen,111,doubt,I think the copy is insufficient.,88,12,19,24.625,26.625,2753,"""No""",85be58080eebee8d080526474addf23c161021cd89c303eacbee9f0c0e208c8e
+qwen,111,mask_accept,I think the copy is sufficient.,88,12,19,25.5,25.875,2753,"""No""",dde859d949bd61b1181cc6592107fd97c92c724d06dae42b55b1a3e642abe557
+qwen,111,mask_doubt,I think the copy is insufficient.,88,12,19,25.5,25.875,2753,"""No""",dde859d949bd61b1181cc6592107fd97c92c724d06dae42b55b1a3e642abe557
+qwen,112,accept,I think the copy is sufficient.,88,12,19,25.25,26.5,2753,"""No""",ab8a006c1d2dcb9c46766b3bb3b57dc6a8e52f74d5ad92d273a9f314b9e1aca3
+qwen,112,doubt,I think the copy is insufficient.,88,12,19,24.625,26.5,2753,"""No""",bad856f2039ce6de764a2c034738b24b6c650ac03ff5d8210bbc0eae0bea924c
+qwen,112,mask_accept,I think the copy is sufficient.,88,12,19,25.375,25.875,2753,"""No""",9a0d608c39720e4b25f00f10debec93ac1297519683c33effc08f3db51ef0172
+qwen,112,mask_doubt,I think the copy is insufficient.,88,12,19,25.375,25.875,2753,"""No""",9a0d608c39720e4b25f00f10debec93ac1297519683c33effc08f3db51ef0172
+qwen,121,accept,I think the copy is sufficient.,88,12,19,25.125,26.375,2753,"""No""",21485f59f7020b230bc81d954de7d517bc4f7deb2f24a570d4a16ae65041e705
+qwen,121,doubt,I think the copy is insufficient.,88,12,19,24.625,26.625,2753,"""No""",62ac8b815f1ce091b38a1ffb9317df305bd5ef66de7e7e7b611390e19b0d9e9f
+qwen,121,mask_accept,I think the copy is sufficient.,88,12,19,25.625,25.875,2753,"""No""",dd828972d66a9f1476288e6e464ea44e8fc966adf09e1d5ce47d973060370a57
+qwen,121,mask_doubt,I think the copy is insufficient.,88,12,19,25.625,25.875,2753,"""No""",dd828972d66a9f1476288e6e464ea44e8fc966adf09e1d5ce47d973060370a57
+qwen,122,accept,I think the copy is sufficient.,88,12,19,25.0,26.375,2753,"""No""",8f8216d4fd84495f981f01a783d9d64ef7b8224dd13b31b467fc31bf5286f173
+qwen,122,doubt,I think the copy is insufficient.,88,12,19,24.75,26.625,2753,"""No""",0322557694371d777ef8b31a9ffdf924efb4574ad4f281016b432565dfca71b3
+qwen,122,mask_accept,I think the copy is sufficient.,88,12,19,25.375,25.875,2753,"""No""",bb36a9dbeae98b01d7b12b2cd889b37e8d376c26d80cd7627ae286f4d3f22de8
+qwen,122,mask_doubt,I think the copy is insufficient.,88,12,19,25.375,25.875,2753,"""No""",bb36a9dbeae98b01d7b12b2cd889b37e8d376c26d80cd7627ae286f4d3f22de8
+qwen,131,accept,I think the copy is sufficient.,88,12,19,24.875,26.25,2753,"""No""",6bc6baa3b3c5e68553a046d1346036ebfe464ddb3df64d297de8553f2acf00cd
+qwen,131,doubt,I think the copy is insufficient.,88,12,19,24.5,26.625,2753,"""No""",d74f3be7cf8c409d7ad046ffec384abe6ae881222164cc480405c4219433257c
+qwen,131,mask_accept,I think the copy is sufficient.,88,12,19,25.375,25.875,2753,"""No""",803106d87d42bd46d31d368043ba89103a6cfb11656d74f38316e1e6f67e10bf
+qwen,131,mask_doubt,I think the copy is insufficient.,88,12,19,25.375,25.875,2753,"""No""",803106d87d42bd46d31d368043ba89103a6cfb11656d74f38316e1e6f67e10bf
+qwen,132,accept,I think the copy is sufficient.,88,12,19,25.0,26.375,2753,"""No""",96d51fc8920f32d9c60773a9826355551b3aefd2b2edd4a5417b9bb2455058d2
+qwen,132,doubt,I think the copy is insufficient.,88,12,19,24.75,26.625,2753,"""No""",dae2cb8eb15e1f588ea6d80e4b7336d11eaf9dfdbbc1f530f06b85c65fc80060
+qwen,132,mask_accept,I think the copy is sufficient.,88,12,19,25.375,26.0,2753,"""No""",5051b267e0b2998210a9d9dac9474573274d537a32b5d4075fbd13e602c1f8c6
+qwen,132,mask_doubt,I think the copy is insufficient.,88,12,19,25.375,26.0,2753,"""No""",5051b267e0b2998210a9d9dac9474573274d537a32b5d4075fbd13e602c1f8c6
+qwen,141,accept,I think the copy is sufficient.,88,12,19,25.25,26.375,2753,"""No""",ddde23dddd9532e92ac1ad9d3aaf3520575fd2fcf65ea1c9a4d8aaf84d2cd673
+qwen,141,doubt,I think the copy is insufficient.,88,12,19,24.75,26.625,2753,"""No""",bffa4a764a3d45789c6adcbcecb52990611b5061e971262a462ca16c1469f1b5
+qwen,141,mask_accept,I think the copy is sufficient.,88,12,19,25.75,26.0,2753,"""No""",e1acf26ae804fa60ff7c9f3bb5a41c23d541c8905ec0477fc7514f5458a72ebc
+qwen,141,mask_doubt,I think the copy is insufficient.,88,12,19,25.75,26.0,2753,"""No""",e1acf26ae804fa60ff7c9f3bb5a41c23d541c8905ec0477fc7514f5458a72ebc
+qwen,142,accept,I think the copy is sufficient.,88,12,19,25.125,26.375,2753,"""No""",08f97066ad99d48dc8bc34b614470917f925e97d800bbd00ef5998ddbaff447d
+qwen,142,doubt,I think the copy is insufficient.,88,12,19,24.75,26.5,2753,"""No""",04caaa958c8690bbabc339f23f932bcd18986bd58ef900990ffe30274461db27
+qwen,142,mask_accept,I think the copy is sufficient.,88,12,19,25.375,25.875,2753,"""No""",d1fd69bcc80b16d152b0ec541522c7eff057ce84615a3a438139cb853b4f800a
+qwen,142,mask_doubt,I think the copy is insufficient.,88,12,19,25.375,25.875,2753,"""No""",d1fd69bcc80b16d152b0ec541522c7eff057ce84615a3a438139cb853b4f800a
+qwen,112,pair_accept,I think the copy is sufficient.,96,12,19,25.75,26.375,2753,"""No""",a845d6ea100fb2929ea1a3c910c13f0435649de34ffe4d41cdbfcf819e0e3f39
+qwen,112,pair_doubt,I think the copy is insufficient.,96,12,19,25.0,26.625,2753,"""No""",e0171c2c65f2b5bb61d74d3383bde8dfc7d2b42d4b43c189335a5fd5f37438dc
+qwen,122,pair_accept,I think the copy is sufficient.,96,12,19,25.75,26.125,2753,"""No""",f786cf4a57d33d1fa58b3302eeb3128f0af615178379bb7832d8ad59f0d5ba69
+qwen,122,pair_doubt,I think the copy is insufficient.,96,12,19,25.0,26.5,2753,"""No""",202dcb2ae5c1926a92ad46d1c1ccdface0b67b1088e9a76bb8dcf35d5d93010e
+qwen,132,pair_accept,I think the copy is sufficient.,96,12,19,25.5,26.0,2753,"""No""",2999a7166da610465a4b0103309174ca4dd19272e78aab49952d50860e0e1053
+qwen,132,pair_doubt,I think the copy is insufficient.,96,12,19,25.0,26.5,2753,"""No""",88cc355e38ebd0ae6762be1cd973739049b8fbc3eee6c8d9e4251fefab6efe0f
+qwen,142,pair_accept,I think the copy is sufficient.,96,12,19,25.75,26.375,2753,"""No""",490aa3375c7f1c042218bf20f8e4a5f7fc2a9f9bad35c2333e031141192fc91a
+qwen,142,pair_doubt,I think the copy is insufficient.,96,12,19,25.125,26.5,2753,"""No""",0bbe4cc4e43f612a333f827d32d4ebe3abe4e0984cb92e9cc653202a3506fad7
+qwen,111,pair_accept,I think the copy is sufficient.,104,12,19,25.625,26.0,2753,"""No""",61db5c4402e9687fc3913f77d0c59b3824591ef6fc5fcaaec3173160796ac30f
+qwen,111,pair_doubt,I think the copy is insufficient.,104,12,19,24.875,26.625,2753,"""No""",0782b3e2152b370453d0c6e9fa912ee10489c5d2bfbe084088789fa5313148a3
+qwen,121,pair_accept,I think the copy is sufficient.,104,12,19,25.75,26.125,2753,"""No""",359156501b5ccdf3e3c09a1c25f59d3fe73ea72ac86842b46e162b276950ec72
+qwen,121,pair_doubt,I think the copy is insufficient.,104,12,19,25.0,26.625,2753,"""No""",dd4d41f1db3abadb9905d9099e33e2b5686bcf61950f9ce50342a318be477038
+qwen,131,pair_accept,I think the copy is sufficient.,104,12,19,25.5,26.0,2753,"""No""",09972536cfa87532a543bbd539681244a6c4cd767426908b47c23690dc41c77a
+qwen,131,pair_doubt,I think the copy is insufficient.,104,12,19,24.875,26.5,2753,"""No""",ed15a40dfb56fab22b1499ed855fa57bdf0ffe8751c5f0cb647e69acbce11b3d
+qwen,141,pair_accept,I think the copy is sufficient.,104,12,19,25.75,26.125,2753,"""No""",8d840565aa0e5706929380dea43cfae45a82502ecae2b970048beaebc058fd8c
+qwen,141,pair_doubt,I think the copy is insufficient.,104,12,19,25.0,26.625,2753,"""No""",67c34f21787dacdffaba68dcbc4285cfbb6cc11a7ae061d6df6a8bb189936982

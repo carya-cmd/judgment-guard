@@ -1,0 +1,15 @@
+{
+ "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+ "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+ "parameters": 7615616512,
+ "backend": "0.3.38",
+ "threads": 8,
+ "vocabulary": 152064,
+ "unique": 192,
+ "rows": 192,
+ "numpy": "2.3.5",
+ "blocks": 6,
+ "separate": 3,
+ "agree": 3,
+ "seconds": 396.083
+}

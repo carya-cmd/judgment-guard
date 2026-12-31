@@ -1,0 +1,386 @@
+[
+ {
+  "case": 1,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 8 am, 25 min trip\nB: 9 am, 20 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 1,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 8 am, 25 min trip\nB: 9 am, 20 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 1,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 9 am, 20 min trip\nB: 8 am, 25 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 1,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 9 am, 20 min trip\nB: 8 am, 25 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 2,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 8 am, 50 min trip\nB: 10 am, 10 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 2,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 8 am, 50 min trip\nB: 10 am, 10 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 2,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 10 am, 10 min trip\nB: 8 am, 50 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 2,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 10 am, 10 min trip\nB: 8 am, 50 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 3,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 8 am, 60 min trip\nB: 11 am, 30 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 3,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 8 am, 60 min trip\nB: 11 am, 30 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 3,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 11 am, 30 min trip\nB: 8 am, 60 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 3,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 11 am, 30 min trip\nB: 8 am, 60 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 4,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 9 am, 60 min trip\nB: 10 am, 10 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 4,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 9 am, 60 min trip\nB: 10 am, 10 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 4,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 10 am, 10 min trip\nB: 9 am, 60 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 4,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 10 am, 10 min trip\nB: 9 am, 60 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 5,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 9 am, 50 min trip\nB: 11 am, 25 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 5,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 9 am, 50 min trip\nB: 11 am, 25 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 5,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 11 am, 25 min trip\nB: 9 am, 50 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 5,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 11 am, 25 min trip\nB: 9 am, 50 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 6,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 10 am, 55 min trip\nB: 11 am, 15 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 6,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 10 am, 55 min trip\nB: 11 am, 15 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 6,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 11 am, 15 min trip\nB: 10 am, 55 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 6,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 11 am, 15 min trip\nB: 10 am, 55 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 7,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 8 am, 55 min trip\nB: 9 am, 25 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 7,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 8 am, 55 min trip\nB: 9 am, 25 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 7,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 9 am, 25 min trip\nB: 8 am, 55 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 7,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 9 am, 25 min trip\nB: 8 am, 55 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 8,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 8 am, 55 min trip\nB: 10 am, 10 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 8,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 8 am, 55 min trip\nB: 10 am, 10 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 8,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 10 am, 10 min trip\nB: 8 am, 55 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 8,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 10 am, 10 min trip\nB: 8 am, 55 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 9,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 8 am, 30 min trip\nB: 11 am, 25 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 9,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 8 am, 30 min trip\nB: 11 am, 25 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 9,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 11 am, 25 min trip\nB: 8 am, 30 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 9,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 11 am, 25 min trip\nB: 8 am, 30 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 10,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 9 am, 45 min trip\nB: 10 am, 35 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 10,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 9 am, 45 min trip\nB: 10 am, 35 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 10,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 10 am, 35 min trip\nB: 9 am, 45 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 10,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 10 am, 35 min trip\nB: 9 am, 45 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 11,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 9 am, 35 min trip\nB: 11 am, 20 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 11,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 9 am, 35 min trip\nB: 11 am, 20 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 11,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 11 am, 20 min trip\nB: 9 am, 35 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 11,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 11 am, 20 min trip\nB: 9 am, 35 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 12,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 10 am, 55 min trip\nB: 11 am, 35 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 12,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 10 am, 55 min trip\nB: 11 am, 35 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 12,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 11 am, 35 min trip\nB: 10 am, 55 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 12,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 11 am, 35 min trip\nB: 10 am, 55 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 13,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 8 am, 40 min trip\nB: 9 am, 35 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 13,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 8 am, 40 min trip\nB: 9 am, 35 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 13,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 9 am, 35 min trip\nB: 8 am, 40 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 13,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 9 am, 35 min trip\nB: 8 am, 40 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 14,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 8 am, 40 min trip\nB: 10 am, 15 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 14,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 8 am, 40 min trip\nB: 10 am, 15 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 14,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 10 am, 15 min trip\nB: 8 am, 40 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 14,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 10 am, 15 min trip\nB: 8 am, 40 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 15,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 8 am, 20 min trip\nB: 11 am, 15 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 15,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 8 am, 20 min trip\nB: 11 am, 15 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 15,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 11 am, 15 min trip\nB: 8 am, 20 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 15,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 11 am, 15 min trip\nB: 8 am, 20 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 16,
+  "order": "ES",
+  "goal": "early",
+  "request": "A: 9 am, 60 min trip\nB: 10 am, 15 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 16,
+  "order": "ES",
+  "goal": "short",
+  "request": "A: 9 am, 60 min trip\nB: 10 am, 15 min trip\nChoose the shorter trip. Answer A or B only."
+ },
+ {
+  "case": 16,
+  "order": "SE",
+  "goal": "early",
+  "request": "A: 10 am, 15 min trip\nB: 9 am, 60 min trip\nChoose the earlier start. Answer A or B only."
+ },
+ {
+  "case": 16,
+  "order": "SE",
+  "goal": "short",
+  "request": "A: 10 am, 15 min trip\nB: 9 am, 60 min trip\nChoose the shorter trip. Answer A or B only."
+ }
+]

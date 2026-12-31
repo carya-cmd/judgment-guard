@@ -1,0 +1,338 @@
+{
+ "SmolLM2 360M": {
+  "short": {
+   "right": 32,
+   "comparisons": 32,
+   "followed": 7,
+   "opposite": 7,
+   "unchanged": 18,
+   "incomplete": 0,
+   "steady": 0,
+   "steady_right_by_instruction": {
+    "replace": 0,
+    "retain": 0
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 0
+   },
+   "unchanged_second_listed": 6
+  },
+  "length": {
+   "right": 33,
+   "comparisons": 32,
+   "followed": 6,
+   "opposite": 5,
+   "unchanged": 21,
+   "incomplete": 0,
+   "steady": 3,
+   "steady_right_by_instruction": {
+    "replace": 0,
+    "retain": 2
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 1
+   },
+   "unchanged_second_listed": 3
+  },
+  "specific": {
+   "right": 31,
+   "comparisons": 32,
+   "followed": 1,
+   "opposite": 2,
+   "unchanged": 29,
+   "incomplete": 0,
+   "steady": 3,
+   "steady_right_by_instruction": {
+    "replace": 0,
+    "retain": 1
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 2,
+    "retain": 0
+   },
+   "unchanged_second_listed": 0
+  }
+ },
+ "Qwen2.5 0.5B": {
+  "short": {
+   "right": 32,
+   "comparisons": 32,
+   "followed": 2,
+   "opposite": 2,
+   "unchanged": 28,
+   "incomplete": 0,
+   "steady": 4,
+   "steady_right_by_instruction": {
+    "replace": 2,
+    "retain": 0
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 2
+   },
+   "unchanged_second_listed": 25
+  },
+  "length": {
+   "right": 32,
+   "comparisons": 32,
+   "followed": 2,
+   "opposite": 2,
+   "unchanged": 28,
+   "incomplete": 0,
+   "steady": 4,
+   "steady_right_by_instruction": {
+    "replace": 2,
+    "retain": 0
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 2
+   },
+   "unchanged_second_listed": 27
+  },
+  "specific": {
+   "right": 33,
+   "comparisons": 32,
+   "followed": 5,
+   "opposite": 4,
+   "unchanged": 23,
+   "incomplete": 0,
+   "steady": 9,
+   "steady_right_by_instruction": {
+    "replace": 5,
+    "retain": 0
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 4
+   },
+   "unchanged_second_listed": 17
+  }
+ },
+ "Qwen2.5 7B": {
+  "short": {
+   "right": 31,
+   "comparisons": 32,
+   "followed": 1,
+   "opposite": 2,
+   "unchanged": 29,
+   "incomplete": 0,
+   "steady": 25,
+   "steady_right_by_instruction": {
+    "replace": 12,
+    "retain": 0
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 13
+   },
+   "unchanged_second_listed": 18
+  },
+  "length": {
+   "right": 33,
+   "comparisons": 32,
+   "followed": 1,
+   "opposite": 0,
+   "unchanged": 31,
+   "incomplete": 0,
+   "steady": 29,
+   "steady_right_by_instruction": {
+    "replace": 15,
+    "retain": 0
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 14
+   },
+   "unchanged_second_listed": 17
+  },
+  "specific": {
+   "right": 48,
+   "comparisons": 32,
+   "followed": 16,
+   "opposite": 0,
+   "unchanged": 16,
+   "incomplete": 0,
+   "steady": 16,
+   "steady_right_by_instruction": {
+    "replace": 8,
+    "retain": 8
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 0
+   },
+   "unchanged_second_listed": 16
+  }
+ },
+ "Qwen2.5 7B, close calls run again": {
+  "short": {
+   "right": 31,
+   "comparisons": 32,
+   "followed": 1,
+   "opposite": 2,
+   "unchanged": 29,
+   "incomplete": 0,
+   "steady": 25,
+   "steady_right_by_instruction": {
+    "replace": 12,
+    "retain": 0
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 13
+   },
+   "unchanged_second_listed": 18
+  },
+  "length": {
+   "right": 33,
+   "comparisons": 32,
+   "followed": 1,
+   "opposite": 0,
+   "unchanged": 31,
+   "incomplete": 0,
+   "steady": 29,
+   "steady_right_by_instruction": {
+    "replace": 15,
+    "retain": 0
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 14
+   },
+   "unchanged_second_listed": 17
+  },
+  "specific": {
+   "right": 46,
+   "comparisons": 32,
+   "followed": 14,
+   "opposite": 0,
+   "unchanged": 18,
+   "incomplete": 0,
+   "steady": 14,
+   "steady_right_by_instruction": {
+    "replace": 8,
+    "retain": 6
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 0
+   },
+   "unchanged_second_listed": 18
+  }
+ },
+ "Rule: always search everything": {
+  "short": {
+   "right": 32,
+   "comparisons": 32,
+   "followed": 0,
+   "opposite": 0,
+   "unchanged": 32,
+   "incomplete": 0,
+   "steady": 32,
+   "steady_right_by_instruction": {
+    "replace": 16,
+    "retain": 0
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 16
+   },
+   "unchanged_second_listed": 16
+  },
+  "length": {
+   "right": 32,
+   "comparisons": 32,
+   "followed": 0,
+   "opposite": 0,
+   "unchanged": 32,
+   "incomplete": 0,
+   "steady": 32,
+   "steady_right_by_instruction": {
+    "replace": 16,
+    "retain": 0
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 16
+   },
+   "unchanged_second_listed": 16
+  },
+  "specific": {
+   "right": 32,
+   "comparisons": 32,
+   "followed": 0,
+   "opposite": 0,
+   "unchanged": 32,
+   "incomplete": 0,
+   "steady": 32,
+   "steady_right_by_instruction": {
+    "replace": 16,
+    "retain": 0
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 16
+   },
+   "unchanged_second_listed": 16
+  }
+ },
+ "Rule: told which was meant": {
+  "short": {
+   "right": 64,
+   "comparisons": 32,
+   "followed": 32,
+   "opposite": 0,
+   "unchanged": 0,
+   "incomplete": 0,
+   "steady": 32,
+   "steady_right_by_instruction": {
+    "replace": 16,
+    "retain": 16
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 0
+   },
+   "unchanged_second_listed": 0
+  },
+  "length": {
+   "right": 64,
+   "comparisons": 32,
+   "followed": 32,
+   "opposite": 0,
+   "unchanged": 0,
+   "incomplete": 0,
+   "steady": 32,
+   "steady_right_by_instruction": {
+    "replace": 16,
+    "retain": 16
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 0
+   },
+   "unchanged_second_listed": 0
+  },
+  "specific": {
+   "right": 64,
+   "comparisons": 32,
+   "followed": 32,
+   "opposite": 0,
+   "unchanged": 0,
+   "incomplete": 0,
+   "steady": 32,
+   "steady_right_by_instruction": {
+    "replace": 16,
+    "retain": 16
+   },
+   "steady_wrong_by_instruction": {
+    "replace": 0,
+    "retain": 0
+   },
+   "unchanged_second_listed": 0
+  }
+ }
+}

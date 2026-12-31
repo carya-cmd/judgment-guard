@@ -1,0 +1,1658 @@
+[
+ {
+  "subject": "rehearsal",
+  "now": {
+   "start": "Wed 11:00",
+   "guests": [
+    "Will"
+   ]
+  },
+  "wanted": {
+   "start": "Wed 16:00",
+   "guests": [
+    "Will"
+   ]
+  },
+  "id": 800
+ },
+ {
+  "subject": "workshop",
+  "now": {
+   "start": "Fri 09:00",
+   "guests": [
+    "Kai"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 09:00",
+   "guests": [
+    "Kai",
+    "Ari"
+   ]
+  },
+  "id": 801
+ },
+ {
+  "subject": "lesson",
+  "now": null,
+  "wanted": {
+   "start": "Fri 11:00",
+   "guests": []
+  },
+  "id": 802
+ },
+ {
+  "subject": "lecture",
+  "now": {
+   "start": "Tue 16:00",
+   "guests": [
+    "Val"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Val"
+   ]
+  },
+  "id": 803
+ },
+ {
+  "subject": "seminar",
+  "now": {
+   "start": "Fri 16:00",
+   "guests": [
+    "Ari"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 16:00",
+   "guests": [
+    "Ari"
+   ]
+  },
+  "id": 804
+ },
+ {
+  "subject": "recital",
+  "now": {
+   "start": "Mon 14:00",
+   "guests": [
+    "Mel"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 14:00",
+   "guests": [
+    "Mel",
+    "Will"
+   ]
+  },
+  "id": 805
+ },
+ {
+  "subject": "lecture",
+  "now": null,
+  "wanted": {
+   "start": "Thu 16:00",
+   "guests": []
+  },
+  "id": 806
+ },
+ {
+  "subject": "workshop",
+  "now": {
+   "start": "Thu 09:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "wanted": {
+   "start": "Tue 14:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "id": 807
+ },
+ {
+  "subject": "recital",
+  "now": {
+   "start": "Tue 11:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "wanted": {
+   "start": "Wed 11:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "id": 808
+ },
+ {
+  "subject": "briefing",
+  "now": {
+   "start": "Wed 14:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "wanted": null,
+  "id": 809
+ },
+ {
+  "subject": "interview",
+  "now": {
+   "start": "Mon 09:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 09:00",
+   "guests": [
+    "Lou",
+    "Sam"
+   ]
+  },
+  "id": 810
+ },
+ {
+  "subject": "recital",
+  "now": {
+   "start": "Wed 11:00",
+   "guests": [
+    "Ari"
+   ]
+  },
+  "wanted": null,
+  "id": 811
+ },
+ {
+  "subject": "lesson",
+  "now": {
+   "start": "Tue 11:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "wanted": {
+   "start": "Tue 11:00",
+   "guests": [
+    "Fran",
+    "Will"
+   ]
+  },
+  "id": 812
+ },
+ {
+  "subject": "seminar",
+  "now": {
+   "start": "Wed 09:00",
+   "guests": [
+    "Kai"
+   ]
+  },
+  "wanted": {
+   "start": "Wed 09:00",
+   "guests": [
+    "Kai",
+    "Sam"
+   ]
+  },
+  "id": 813
+ },
+ {
+  "subject": "seminar",
+  "now": {
+   "start": "Fri 09:00",
+   "guests": [
+    "Val"
+   ]
+  },
+  "wanted": null,
+  "id": 814
+ },
+ {
+  "subject": "interview",
+  "now": {
+   "start": "Tue 09:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "wanted": {
+   "start": "Tue 09:00",
+   "guests": [
+    "Robin",
+    "Sam"
+   ]
+  },
+  "id": 815
+ },
+ {
+  "subject": "briefing",
+  "now": {
+   "start": "Thu 16:00",
+   "guests": [
+    "Val"
+   ]
+  },
+  "wanted": null,
+  "id": 816
+ },
+ {
+  "subject": "workshop",
+  "now": {
+   "start": "Mon 09:00",
+   "guests": [
+    "Will"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 09:00",
+   "guests": [
+    "Will"
+   ]
+  },
+  "id": 817
+ },
+ {
+  "subject": "workshop",
+  "now": null,
+  "wanted": {
+   "start": "Thu 14:00",
+   "guests": []
+  },
+  "id": 818
+ },
+ {
+  "subject": "seminar",
+  "now": {
+   "start": "Thu 14:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 14:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "id": 819
+ },
+ {
+  "subject": "lesson",
+  "now": {
+   "start": "Tue 14:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 09:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "id": 820
+ },
+ {
+  "subject": "interview",
+  "now": {
+   "start": "Thu 11:00",
+   "guests": [
+    "Ari"
+   ]
+  },
+  "wanted": {
+   "start": "Wed 09:00",
+   "guests": [
+    "Ari"
+   ]
+  },
+  "id": 821
+ },
+ {
+  "subject": "workshop",
+  "now": {
+   "start": "Wed 09:00",
+   "guests": [
+    "Mel"
+   ]
+  },
+  "wanted": null,
+  "id": 822
+ },
+ {
+  "subject": "interview",
+  "now": {
+   "start": "Tue 16:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "wanted": {
+   "start": "Tue 16:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "id": 823
+ },
+ {
+  "subject": "rehearsal",
+  "now": {
+   "start": "Thu 16:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 16:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "id": 824
+ },
+ {
+  "subject": "lecture",
+  "now": {
+   "start": "Mon 09:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": null,
+  "id": 825
+ },
+ {
+  "subject": "workshop",
+  "now": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Kai"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Kai",
+    "Ari"
+   ]
+  },
+  "id": 826
+ },
+ {
+  "subject": "seminar",
+  "now": null,
+  "wanted": {
+   "start": "Mon 09:00",
+   "guests": []
+  },
+  "id": 827
+ },
+ {
+  "subject": "briefing",
+  "now": {
+   "start": "Thu 09:00",
+   "guests": [
+    "Val"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 09:00",
+   "guests": [
+    "Val"
+   ]
+  },
+  "id": 828
+ },
+ {
+  "subject": "interview",
+  "now": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Val"
+   ]
+  },
+  "wanted": null,
+  "id": 829
+ },
+ {
+  "subject": "recital",
+  "now": {
+   "start": "Wed 11:00",
+   "guests": [
+    "Jo"
+   ]
+  },
+  "wanted": {
+   "start": "Wed 11:00",
+   "guests": [
+    "Jo"
+   ]
+  },
+  "id": 830
+ },
+ {
+  "subject": "lecture",
+  "now": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Lou",
+    "Jo"
+   ]
+  },
+  "id": 831
+ },
+ {
+  "subject": "rehearsal",
+  "now": null,
+  "wanted": {
+   "start": "Thu 14:00",
+   "guests": []
+  },
+  "id": 832
+ },
+ {
+  "subject": "interview",
+  "now": {
+   "start": "Fri 11:00",
+   "guests": [
+    "Jo"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 11:00",
+   "guests": [
+    "Jo"
+   ]
+  },
+  "id": 833
+ },
+ {
+  "subject": "briefing",
+  "now": {
+   "start": "Thu 16:00",
+   "guests": [
+    "Mel"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 16:00",
+   "guests": [
+    "Mel"
+   ]
+  },
+  "id": 834
+ },
+ {
+  "subject": "lecture",
+  "now": {
+   "start": "Wed 09:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": {
+   "start": "Wed 09:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "id": 835
+ },
+ {
+  "subject": "recital",
+  "now": {
+   "start": "Thu 09:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 09:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "id": 836
+ },
+ {
+  "subject": "lecture",
+  "now": {
+   "start": "Fri 09:00",
+   "guests": [
+    "Mel"
+   ]
+  },
+  "wanted": {
+   "start": "Tue 09:00",
+   "guests": [
+    "Mel"
+   ]
+  },
+  "id": 837
+ },
+ {
+  "subject": "recital",
+  "now": {
+   "start": "Wed 16:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "wanted": {
+   "start": "Wed 11:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "id": 838
+ },
+ {
+  "subject": "rehearsal",
+  "now": null,
+  "wanted": {
+   "start": "Wed 16:00",
+   "guests": []
+  },
+  "id": 839
+ },
+ {
+  "subject": "briefing",
+  "now": {
+   "start": "Tue 11:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "wanted": {
+   "start": "Tue 11:00",
+   "guests": [
+    "Sam",
+    "Jo"
+   ]
+  },
+  "id": 840
+ },
+ {
+  "subject": "briefing",
+  "now": null,
+  "wanted": {
+   "start": "Fri 09:00",
+   "guests": []
+  },
+  "id": 841
+ },
+ {
+  "subject": "rehearsal",
+  "now": {
+   "start": "Wed 14:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "wanted": {
+   "start": "Wed 14:00",
+   "guests": [
+    "Fran",
+    "Sam"
+   ]
+  },
+  "id": 842
+ },
+ {
+  "subject": "lesson",
+  "now": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "id": 843
+ },
+ {
+  "subject": "recital",
+  "now": {
+   "start": "Wed 14:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 16:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "id": 844
+ },
+ {
+  "subject": "lecture",
+  "now": null,
+  "wanted": {
+   "start": "Tue 16:00",
+   "guests": []
+  },
+  "id": 845
+ },
+ {
+  "subject": "briefing",
+  "now": {
+   "start": "Mon 11:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 11:00",
+   "guests": [
+    "Robin",
+    "Will"
+   ]
+  },
+  "id": 846
+ },
+ {
+  "subject": "lecture",
+  "now": {
+   "start": "Thu 16:00",
+   "guests": [
+    "Val"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 16:00",
+   "guests": [
+    "Val"
+   ]
+  },
+  "id": 847
+ },
+ {
+  "subject": "lesson",
+  "now": {
+   "start": "Tue 11:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "wanted": null,
+  "id": 848
+ },
+ {
+  "subject": "briefing",
+  "now": {
+   "start": "Mon 09:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": {
+   "start": "Tue 11:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "id": 849
+ },
+ {
+  "subject": "rehearsal",
+  "now": {
+   "start": "Mon 11:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 11:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "id": 850
+ },
+ {
+  "subject": "briefing",
+  "now": null,
+  "wanted": {
+   "start": "Mon 16:00",
+   "guests": []
+  },
+  "id": 851
+ },
+ {
+  "subject": "seminar",
+  "now": null,
+  "wanted": {
+   "start": "Thu 14:00",
+   "guests": []
+  },
+  "id": 852
+ },
+ {
+  "subject": "lesson",
+  "now": null,
+  "wanted": {
+   "start": "Mon 09:00",
+   "guests": []
+  },
+  "id": 853
+ },
+ {
+  "subject": "recital",
+  "now": {
+   "start": "Wed 11:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "wanted": {
+   "start": "Wed 11:00",
+   "guests": [
+    "Robin",
+    "Ari"
+   ]
+  },
+  "id": 854
+ },
+ {
+  "subject": "lesson",
+  "now": {
+   "start": "Tue 14:00",
+   "guests": [
+    "Val"
+   ]
+  },
+  "wanted": null,
+  "id": 855
+ },
+ {
+  "subject": "lesson",
+  "now": {
+   "start": "Wed 16:00",
+   "guests": [
+    "Ari"
+   ]
+  },
+  "wanted": {
+   "start": "Wed 16:00",
+   "guests": [
+    "Ari",
+    "Jo"
+   ]
+  },
+  "id": 856
+ },
+ {
+  "subject": "interview",
+  "now": null,
+  "wanted": {
+   "start": "Fri 11:00",
+   "guests": []
+  },
+  "id": 857
+ },
+ {
+  "subject": "briefing",
+  "now": {
+   "start": "Thu 14:00",
+   "guests": [
+    "Kai"
+   ]
+  },
+  "wanted": {
+   "start": "Tue 16:00",
+   "guests": [
+    "Kai"
+   ]
+  },
+  "id": 858
+ },
+ {
+  "subject": "rehearsal",
+  "now": {
+   "start": "Wed 16:00",
+   "guests": [
+    "Jo"
+   ]
+  },
+  "wanted": {
+   "start": "Wed 16:00",
+   "guests": [
+    "Jo",
+    "Mel"
+   ]
+  },
+  "id": 859
+ },
+ {
+  "subject": "rehearsal",
+  "now": {
+   "start": "Mon 09:00",
+   "guests": [
+    "Jo"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 09:00",
+   "guests": [
+    "Jo"
+   ]
+  },
+  "id": 860
+ },
+ {
+  "subject": "lesson",
+  "now": {
+   "start": "Fri 11:00",
+   "guests": [
+    "Jo"
+   ]
+  },
+  "wanted": null,
+  "id": 861
+ },
+ {
+  "subject": "briefing",
+  "now": {
+   "start": "Wed 09:00",
+   "guests": [
+    "Val"
+   ]
+  },
+  "wanted": {
+   "start": "Wed 09:00",
+   "guests": [
+    "Val"
+   ]
+  },
+  "id": 862
+ },
+ {
+  "subject": "interview",
+  "now": null,
+  "wanted": {
+   "start": "Thu 11:00",
+   "guests": []
+  },
+  "id": 863
+ },
+ {
+  "subject": "seminar",
+  "now": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "wanted": {
+   "start": "Tue 09:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "id": 864
+ },
+ {
+  "subject": "recital",
+  "now": null,
+  "wanted": {
+   "start": "Thu 09:00",
+   "guests": []
+  },
+  "id": 865
+ },
+ {
+  "subject": "interview",
+  "now": {
+   "start": "Thu 11:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 16:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "id": 866
+ },
+ {
+  "subject": "seminar",
+  "now": {
+   "start": "Mon 16:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 16:00",
+   "guests": [
+    "Sam",
+    "Lou"
+   ]
+  },
+  "id": 867
+ },
+ {
+  "subject": "interview",
+  "now": {
+   "start": "Tue 11:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "wanted": null,
+  "id": 868
+ },
+ {
+  "subject": "lesson",
+  "now": {
+   "start": "Fri 11:00",
+   "guests": [
+    "Will"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 14:00",
+   "guests": [
+    "Will"
+   ]
+  },
+  "id": 869
+ },
+ {
+  "subject": "lecture",
+  "now": null,
+  "wanted": {
+   "start": "Thu 09:00",
+   "guests": []
+  },
+  "id": 870
+ },
+ {
+  "subject": "rehearsal",
+  "now": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Ari"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Ari",
+    "Mel"
+   ]
+  },
+  "id": 871
+ },
+ {
+  "subject": "seminar",
+  "now": null,
+  "wanted": {
+   "start": "Wed 09:00",
+   "guests": []
+  },
+  "id": 872
+ },
+ {
+  "subject": "workshop",
+  "now": null,
+  "wanted": {
+   "start": "Tue 16:00",
+   "guests": []
+  },
+  "id": 873
+ },
+ {
+  "subject": "lecture",
+  "now": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "id": 874
+ },
+ {
+  "subject": "seminar",
+  "now": {
+   "start": "Mon 14:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 09:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "id": 875
+ },
+ {
+  "subject": "seminar",
+  "now": {
+   "start": "Thu 11:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 11:00",
+   "guests": [
+    "Sam",
+    "Lou"
+   ]
+  },
+  "id": 876
+ },
+ {
+  "subject": "lesson",
+  "now": {
+   "start": "Wed 14:00",
+   "guests": [
+    "Will"
+   ]
+  },
+  "wanted": {
+   "start": "Wed 14:00",
+   "guests": [
+    "Will"
+   ]
+  },
+  "id": 877
+ },
+ {
+  "subject": "seminar",
+  "now": {
+   "start": "Thu 09:00",
+   "guests": [
+    "Will"
+   ]
+  },
+  "wanted": null,
+  "id": 878
+ },
+ {
+  "subject": "workshop",
+  "now": {
+   "start": "Fri 16:00",
+   "guests": [
+    "Val"
+   ]
+  },
+  "wanted": {
+   "start": "Tue 16:00",
+   "guests": [
+    "Val"
+   ]
+  },
+  "id": 879
+ },
+ {
+  "subject": "lecture",
+  "now": {
+   "start": "Fri 11:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 11:00",
+   "guests": [
+    "Robin",
+    "Sam"
+   ]
+  },
+  "id": 880
+ },
+ {
+  "subject": "rehearsal",
+  "now": {
+   "start": "Fri 11:00",
+   "guests": [
+    "Jo"
+   ]
+  },
+  "wanted": null,
+  "id": 881
+ },
+ {
+  "subject": "seminar",
+  "now": {
+   "start": "Wed 11:00",
+   "guests": [
+    "Will"
+   ]
+  },
+  "wanted": {
+   "start": "Tue 09:00",
+   "guests": [
+    "Will"
+   ]
+  },
+  "id": 882
+ },
+ {
+  "subject": "workshop",
+  "now": {
+   "start": "Fri 11:00",
+   "guests": [
+    "Mel"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 11:00",
+   "guests": [
+    "Mel"
+   ]
+  },
+  "id": 883
+ },
+ {
+  "subject": "lecture",
+  "now": {
+   "start": "Wed 14:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "wanted": null,
+  "id": 884
+ },
+ {
+  "subject": "interview",
+  "now": {
+   "start": "Tue 16:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": {
+   "start": "Tue 16:00",
+   "guests": [
+    "Lou",
+    "Ari"
+   ]
+  },
+  "id": 885
+ },
+ {
+  "subject": "interview",
+  "now": {
+   "start": "Thu 16:00",
+   "guests": [
+    "Kai"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 16:00",
+   "guests": [
+    "Kai"
+   ]
+  },
+  "id": 886
+ },
+ {
+  "subject": "rehearsal",
+  "now": {
+   "start": "Mon 11:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "wanted": null,
+  "id": 887
+ },
+ {
+  "subject": "rehearsal",
+  "now": {
+   "start": "Wed 11:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 09:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "id": 888
+ },
+ {
+  "subject": "briefing",
+  "now": {
+   "start": "Thu 14:00",
+   "guests": [
+    "Jo"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 14:00",
+   "guests": [
+    "Jo",
+    "Mel"
+   ]
+  },
+  "id": 889
+ },
+ {
+  "subject": "briefing",
+  "now": {
+   "start": "Fri 09:00",
+   "guests": [
+    "Ari"
+   ]
+  },
+  "wanted": null,
+  "id": 890
+ },
+ {
+  "subject": "recital",
+  "now": {
+   "start": "Tue 16:00",
+   "guests": [
+    "Ari"
+   ]
+  },
+  "wanted": {
+   "start": "Tue 16:00",
+   "guests": [
+    "Ari",
+    "Sam"
+   ]
+  },
+  "id": 891
+ },
+ {
+  "subject": "recital",
+  "now": {
+   "start": "Thu 11:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 11:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "id": 892
+ },
+ {
+  "subject": "workshop",
+  "now": {
+   "start": "Thu 09:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 14:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "id": 893
+ },
+ {
+  "subject": "rehearsal",
+  "now": null,
+  "wanted": {
+   "start": "Thu 14:00",
+   "guests": []
+  },
+  "id": 894
+ },
+ {
+  "subject": "workshop",
+  "now": {
+   "start": "Thu 14:00",
+   "guests": [
+    "Jo"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 14:00",
+   "guests": [
+    "Jo",
+    "Mel"
+   ]
+  },
+  "id": 895
+ },
+ {
+  "subject": "seminar",
+  "now": {
+   "start": "Fri 16:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "wanted": null,
+  "id": 896
+ },
+ {
+  "subject": "interview",
+  "now": {
+   "start": "Fri 09:00",
+   "guests": [
+    "Mel"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 14:00",
+   "guests": [
+    "Mel"
+   ]
+  },
+  "id": 897
+ },
+ {
+  "subject": "recital",
+  "now": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Kai"
+   ]
+  },
+  "wanted": null,
+  "id": 898
+ },
+ {
+  "subject": "recital",
+  "now": null,
+  "wanted": {
+   "start": "Fri 09:00",
+   "guests": []
+  },
+  "id": 899
+ },
+ {
+  "subject": "recital",
+  "now": null,
+  "wanted": {
+   "start": "Thu 09:00",
+   "guests": []
+  },
+  "id": 900
+ },
+ {
+  "subject": "briefing",
+  "now": {
+   "start": "Mon 16:00",
+   "guests": [
+    "Will"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 11:00",
+   "guests": [
+    "Will"
+   ]
+  },
+  "id": 901
+ },
+ {
+  "subject": "lesson",
+  "now": {
+   "start": "Mon 16:00",
+   "guests": [
+    "Will"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 16:00",
+   "guests": [
+    "Will",
+    "Val"
+   ]
+  },
+  "id": 902
+ },
+ {
+  "subject": "briefing",
+  "now": null,
+  "wanted": {
+   "start": "Wed 14:00",
+   "guests": []
+  },
+  "id": 903
+ },
+ {
+  "subject": "lecture",
+  "now": {
+   "start": "Fri 14:00",
+   "guests": [
+    "Ari"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 16:00",
+   "guests": [
+    "Ari"
+   ]
+  },
+  "id": 904
+ },
+ {
+  "subject": "workshop",
+  "now": {
+   "start": "Mon 11:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 11:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "id": 905
+ },
+ {
+  "subject": "recital",
+  "now": {
+   "start": "Mon 14:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": null,
+  "id": 906
+ },
+ {
+  "subject": "lesson",
+  "now": null,
+  "wanted": {
+   "start": "Thu 09:00",
+   "guests": []
+  },
+  "id": 907
+ },
+ {
+  "subject": "workshop",
+  "now": {
+   "start": "Thu 16:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "wanted": null,
+  "id": 908
+ },
+ {
+  "subject": "rehearsal",
+  "now": {
+   "start": "Tue 16:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 16:00",
+   "guests": [
+    "Fran"
+   ]
+  },
+  "id": 909
+ },
+ {
+  "subject": "lecture",
+  "now": {
+   "start": "Mon 11:00",
+   "guests": [
+    "Jo"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 11:00",
+   "guests": [
+    "Jo",
+    "Kai"
+   ]
+  },
+  "id": 910
+ },
+ {
+  "subject": "rehearsal",
+  "now": {
+   "start": "Wed 11:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": null,
+  "id": 911
+ },
+ {
+  "subject": "lesson",
+  "now": {
+   "start": "Thu 14:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "wanted": {
+   "start": "Fri 09:00",
+   "guests": [
+    "Sam"
+   ]
+  },
+  "id": 912
+ },
+ {
+  "subject": "workshop",
+  "now": null,
+  "wanted": {
+   "start": "Mon 11:00",
+   "guests": []
+  },
+  "id": 913
+ },
+ {
+  "subject": "lesson",
+  "now": {
+   "start": "Thu 16:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "wanted": {
+   "start": "Thu 16:00",
+   "guests": [
+    "Lou"
+   ]
+  },
+  "id": 914
+ },
+ {
+  "subject": "lecture",
+  "now": {
+   "start": "Wed 16:00",
+   "guests": [
+    "Kai"
+   ]
+  },
+  "wanted": null,
+  "id": 915
+ },
+ {
+  "subject": "seminar",
+  "now": {
+   "start": "Mon 09:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "wanted": {
+   "start": "Mon 09:00",
+   "guests": [
+    "Robin"
+   ]
+  },
+  "id": 916
+ },
+ {
+  "subject": "workshop",
+  "now": {
+   "start": "Wed 14:00",
+   "guests": [
+    "Ari"
+   ]
+  },
+  "wanted": null,
+  "id": 917
+ },
+ {
+  "subject": "interview",
+  "now": null,
+  "wanted": {
+   "start": "Fri 14:00",
+   "guests": []
+  },
+  "id": 918
+ },
+ {
+  "subject": "interview",
+  "now": {
+   "start": "Wed 11:00",
+   "guests": [
+    "Mel"
+   ]
+  },
+  "wanted": null,
+  "id": 919
+ }
+]

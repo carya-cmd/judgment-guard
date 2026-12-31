@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Judgment Guard · Case explorer · Alexandra Cary</title>
+<meta name="description" content="Does an AI model follow a person who changes her request? Look at the stored choices one at a time.">
+<style>@@FONTS@@
+:root{--paper:#faf8f3;--ink:#262320;--red:#902d2c;--green:#185a50;--rule:#d6cdc1;--neutral:#635b54;--light:#f1ede5;--serif:Caslon,Georgia,serif}
+*{box-sizing:border-box}html{background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}body{max-width:1110px;margin:auto;padding:1.4rem clamp(1rem,4vw,3.2rem) 2rem}header,footer,.bar,.actions{display:flex;gap:.6rem 1rem;justify-content:space-between;align-items:center;flex-wrap:wrap}header{border-bottom:1px solid var(--red);padding-bottom:.75rem}header strong,.label,thead th,footer{font-size:.7rem;text-transform:uppercase;letter-spacing:.11em;font-weight:700;color:var(--red)}.by{font:italic 1rem var(--serif)}h1,h2,p{margin:0}h1,h2{font:400 clamp(2.3rem,5.1vw,4rem)/1.1 var(--serif);letter-spacing:-.048em}h1{margin:1.6rem 0 .7rem}h2{font-size:1.65rem;letter-spacing:-.028em}p{max-width:80ch}p.lead{font:400 clamp(1.15rem,2.1vw,1.42rem)/1.4 var(--serif);max-width:76ch}em{color:var(--red)}section{margin-top:1.6rem}.bar{margin-bottom:.8rem}.selector{display:inline-flex;gap:0;flex-wrap:wrap}button,select{cursor:pointer;min-height:2.5rem;font:600 .87rem system-ui,sans-serif;border:1px solid #96897a;color:var(--ink);background:#fffdfa;border-radius:3px;padding:.4rem .85rem;max-width:100%}button+button{margin-left:4px}button:hover,select:hover{border-color:var(--ink)}button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #996500;outline-offset:3px}table{width:100%;border-collapse:collapse;text-align:right;table-layout:fixed;font-variant-numeric:tabular-nums}th,td{padding:.62rem .6rem;border-bottom:1px solid var(--rule);vertical-align:middle}thead th{background:var(--light);font-size:.69rem;letter-spacing:.06em}th{font-size:.91rem}th:first-child,td:first-child{text-align:left;padding-left:.55rem}thead th:first-child{width:22%}td strong{font:400 1.45rem/1.1 var(--serif)}.good{color:var(--green)}.bad{color:var(--red);font-weight:700}.chart{height:.38rem;display:flex;background:#ede6dd;gap:1px;margin-top:.3rem}.chart i{background:var(--green);flex:1}.chart i.fail{background:#dbc7b9}.detail,.explain,summary{font-size:.88rem}.detail{margin:.72rem 0;color:var(--neutral)}#summary{border-left:3px solid var(--red);padding:0 0 0 .85rem;font:italic 1.13rem/1.5 var(--serif);margin-top:.8rem}article{margin-top:1.45rem;border-top:1px solid #514a44;padding-top:1.1rem}.preview{display:grid;grid-template-columns:1fr 1.05fr;gap:1.7rem}.preview p{font:1.02rem/1.55 var(--serif)}.preview h2{margin:.4rem 0 .75rem}.quote{padding:.85rem 1rem;margin:.7rem 0;background:var(--light);border-left:2px solid var(--green);font-size:.96rem}.quote p{font:400 .94rem/1.5 system-ui,sans-serif}.quote b{color:var(--red)}.preview .detail{font:400 .83rem/1.45 system-ui,sans-serif}.preview table thead th:first-child{width:43%}.preview table td,.preview table th{font-size:.85rem;padding:.64rem .5rem}.preview thead th:not(:first-child){text-transform:none;letter-spacing:.01em}#pairIndex{font-size:.76rem;color:var(--neutral);font-weight:600}.tools{display:flex;gap:.38rem;align-items:center;flex-wrap:wrap}#choice{flex:1;min-width:10rem;width:15rem}details{border-top:1px solid var(--rule);padding:.8rem 0}summary{color:var(--red);font-weight:650;cursor:pointer}details p{font-size:.93rem;margin-top:.68rem;max-width:93ch}pre{font-family:ui-monospace,monospace;background:var(--light);white-space:pre-wrap;padding:1rem;overflow-wrap:anywhere;font-size:.84rem}code{font-size:.9em}footer{margin-top:1rem;padding-top:.72rem;border-top:1px solid var(--red);font-size:.68rem}small{font-size:.77rem;color:var(--neutral);font-weight:500;display:block;letter-spacing:0}#stats tbody td:nth-child(3){background:#eeeae2}#stats th:first-child{width:21%}#stats thead th:nth-child(2){width:17%}#stats thead th:nth-child(3){width:25%}#stats td:not(:first-child){white-space:nowrap}noscript{display:block;padding:1rem}
+@media(max-width:770px){.preview{grid-template-columns:1fr;gap:.32rem}body{padding-top:1rem}h1{margin-top:1.15rem}.detail{font-size:.8rem}section{margin-top:1.3rem}.bar h2{font-size:1.45rem}button,select{font-size:.8rem}#stats td,#stats th{padding:.56rem .33rem;font-size:.75rem}#stats thead th{font-size:.63rem;letter-spacing:0}td strong{font-size:1.08rem}small{font-size:.65rem}.chart{gap:0}.chart i.fail{background:#dac3b2}}
+@media(max-width:480px){body{padding:1rem .82rem}header{gap:.4rem}header strong{font-size:.64rem}.by{font-size:.93rem}h1{font-size:2.25rem}p.lead{font-size:1.1rem}.label{font-size:.63rem}#stats thead th{font-size:.57rem}#stats thead th:first-child{width:23%}#stats thead th:nth-child(3){width:22%}#stats tbody th,#stats td{font-size:.7rem}#stats td strong{font:600 .83rem system-ui,sans-serif}#stats th,#stats td{padding:.6rem .16rem}#stats th:first-child{padding-left:0}.preview table thead th:first-child{width:40%}.preview table td,.preview table th{font-size:.78rem;padding:.55rem .25rem}.tools{gap:.2rem}button,select{padding:.35rem .45rem}#choice{width:10rem;min-width:8rem}#pairIndex{display:none}#summary{font-size:1rem}.selector button{font-size:.77rem}.by{font-size:.86rem}}
+@media print{body{padding:0;background:white}button,select,.tools,details{display:none}article,table{break-inside:avoid}*{print-color-adjust:exact}}
+nav{display:flex;gap:.9rem;margin:.5rem 0 .2rem}nav button{color:var(--neutral);min-height:1.88rem;border:0;border-radius:0;padding:.5rem .1rem;background:transparent;font-size:.87rem}nav button[aria-pressed=true]{border-bottom:2px solid var(--red);background:transparent;color:var(--red)}.callout{font:italic 1.16rem/1.45 var(--serif);max-width:82ch;padding-left:.86rem;border-left:3px solid var(--red)}#sCase{max-width:min(16rem,65vw)}#routeStats td{font-size:1.16rem}#routeStats td:last-child{background:#f1ede5;color:var(--ink)}#armSelect{margin:.25rem 0 .8rem}#newReq{margin-top:.6rem;font-weight:600}#routeOne td,#routeOne th{white-space:nowrap}#routeOne thead th:first-child{width:39%}#transition th:first-child{width:30%}.quote p{overflow-wrap:anywhere}#routeStats thead th{letter-spacing:.03em}#routeStats thead th:first-child{width:21%}#transition{margin-top:.8rem}
+@media(max-width:600px){#routeStats thead th,#transition thead th{font-size:.59rem;padding:.57rem .22rem;letter-spacing:0}#routeStats th,#routeStats td,#transition th,#transition td{font-size:.78rem;padding:.58rem .23rem}#routeStats td strong{font-size:1.06rem}#armSelect button{font-size:.76rem;padding:.4rem .55rem}#routeOne td,#routeOne th{font-size:.74rem;padding:.61rem .16rem}#routeOne thead th:first-child{width:41%}nav button{font-size:.78rem}#sCase{padding:.35rem;font-size:.76rem}#sPrev,#sNext{padding:.3rem .6rem}.callout{font-size:1.02rem}#routeStats thead th:first-child{width:23%}}
+@media(max-width:480px){.tools{width:100%}#sCase,#choice{flex:1;width:8rem;min-width:5rem;max-width:none}.tools button{padding:.4rem .5rem;font-size:.76rem}#pairIndex{display:none}}
+#reversal .selector{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.8rem}#reversal .selector button{margin:0}#reversal .quote p+p{margin-top:.55rem}</style></head><body>
+<header><strong>On Human Modeling &nbsp; / &nbsp; Judgment Guard</strong><span class="by">Alexandra Cary</span></header>
+<nav aria-label="Choose a test"><button id="reverseTab" aria-controls="reversal" aria-pressed="true">01 &nbsp; Reversed request</button><button id="searchTab" aria-controls="retail" aria-pressed="false">02 &nbsp; Search order</button><button id="inboxTab" aria-controls="permissions" aria-pressed="false">03 &nbsp; Empty inbox</button></nav>
+<main id="reversal">
+<h1>Does it follow her?</h1>
+<p class="lead">One shopper drops her first condition. Another keeps it. Everything else is the same. <em>Does the model give them different lists?</em></p>
+<noscript>Open this page with JavaScript enabled or read transfer/reversal.json in the archive.</noscript>
+<section aria-label="Results of reversing the instruction">
+<div class="selector" id="menuSelect" role="group" aria-label="Description of the searches"><button id="menulength" aria-pressed="true">Vague descriptions</button><button id="menuspecific" aria-pressed="false">Plain descriptions</button><button id="menushort" aria-pressed="false">Short descriptions</button></div>
+<table id="revStats"><thead><tr><th>Model</th><th>Right<br>of 64</th><th>Followed her<br>of 32</th><th>Opposite<br>way</th><th>Didn’t<br>change</th></tr></thead><tbody></tbody></table>
+<p class="detail" id="revTake" role="status"></p>
+</section>
+<article>
+<div class="bar"><span class="label">Look at one product</span><div class="tools"><button id="pPrev" aria-label="Previous product">Prev</button><select id="pCase" aria-label="Product"></select><button id="pNext" aria-label="Next product">Next</button></div></div>
+<div class="preview">
+<div><h2 id="pTitle"></h2><p id="pFirst"></p><div class="quote"><p id="pDrop"></p><p id="pKeep"></p></div><p class="detail" id="pStock"></p></div>
+<div><div class="selector" role="group" aria-label="Model"><button id="pm0" aria-pressed="false">SmolLM2</button><button id="pm1" aria-pressed="false">Smaller Qwen</button><button id="pm2" aria-pressed="true">Larger Qwen</button></div>
+<table id="pOne"><thead><tr><th>Listed first</th><th>If she drops it</th><th>If she keeps it</th></tr></thead><tbody></tbody></table>
+<p class="detail" id="pNote" aria-live="polite"></p></div></div></article>
+<section>
+<details><summary>How was this counted?</summary><p>For each of 16 invented products, both instructions were given with the two searches in both orders. That makes 32 comparisons for each description. A model that ignores the shopper gets exactly half of the choices right, because each request comes with both instructions. The products, the words and the planned comparison were fixed before the models were run. This count was added afterwards, from the same choices. The models chose between two letters and wrote no replies. The archive has the scores in <code>transfer7b</code> and <code>validation</code>.</p></details>
+</section></main>
+<main id="retail" hidden>
+<h1>When the wrong answer holds</h1>
+<p class="lead">A shopper changes her request. The model chooses between two searches. Reverse their order and ask again. <em>How often can you trust the choices that stay the same?</em></p>
+<noscript>Open this page with JavaScript enabled or read the tables in the archive.</noscript>
+<section aria-label="Search results">
+<div class="bar"><span class="label">Qwen2.5 7B · Q4_K_M &nbsp; / &nbsp; 100 requests per row, each asked twice</span></div>
+<table id="routeStats"><thead><tr><th>Tool descriptions</th><th>Same search<br>both right</th><th>Same search<br>both wrong</th><th>Changed<br>search</th><th>Right when<br>consistent</th></tr></thead><tbody></tbody></table>
+<p class="detail">Each row covers the same 50 products. For each product, one instruction keeps the first condition and one drops it. Short descriptions name the search scope. Explicit descriptions also say which conditions the search applies.</p>
+<p id="take" class="callout">With the short descriptions, 57 of 63 consistent choices were wrong. With the explicit descriptions, all 76 consistent choices were right.</p>
+</section>
+<article>
+<div class="bar"><span class="label">Inspect one request</span><div class="tools"><button id="sPrev" aria-label="Previous request">Prev</button><select id="sCase" aria-label="Product and correction"></select><button id="sNext" aria-label="Next request">Next</button></div></div>
+<div class="preview">
+<div><h2 id="rtitle"></h2><p id="goaltext"></p>
+<div class="quote"><p id="firstReq"></p><p id="newReq"></p></div>
+<p class="detail" id="effect"></p></div>
+<div><div class="selector" id="armSelect"><button id="short" aria-pressed="true">Short descriptions</button><button id="specific" aria-pressed="false">Explicit conditions</button></div>
+<table id="routeOne"><thead><tr><th>Order of searches</th><th>Chosen</th><th>Items found</th></tr></thead><tbody></tbody></table>
+<p class="detail" id="note" aria-live="polite"></p></div></div></article>
+<section>
+<details><summary>Read the exact messages and compare the returned items</summary><p>The selected wording appears below in both orders. Use the buttons above to switch versions. The recorded choice is the higher-scoring letter after the assistant prefix Action.</p><pre id="sExact"></pre></details>
+<details><summary>Which decisions actually improved?</summary><p>Of the 57 consistently wrong decisions under short descriptions, 45 became consistently right and 12 began to depend on order. One of the six consistently correct decisions also became order dependent. Each cell tracks the same requests before and after the wording change.</p>
+<table id="transition"><thead><tr><th>Short / explicit</th><th>Both right</th><th>Both wrong</th><th>Changed</th></tr></thead><tbody></tbody></table></details>
+<details><summary>What does this establish?</summary>
+<p>The records come from Alexandra Cary, <i>The Authority to Revise a Classification</i>. The shopper decides whether the first condition still applies. Agreement under reordering is a property of the model. Only comparison with the shopper’s instruction tells us whether that agreement deserves any weight.</p>
+<p>The 400 constrained A or B choices come from one quantized Qwen2.5-7B-Instruct Q4_K_M checkpoint on a task derived from the synthetic τ-bench inventory. The first descriptions were ambiguous about what the search would keep. The explicit versions were written after the first result. Both the consistency analysis and the transition table are exploratory.</p>
+<p>The two searches were defined for this exercise. These figures are neither official τ-bench scores nor observations of customers. The model selected an action. Local code computed the resulting lists. The test cannot establish how reliably a different model, prompt or deployed agent will behave.</p>
+<p>A rule written for these exact phrases scores 400/400. It reads the correction and locates the corresponding option. This result limits what the test can tell us about general language ability.</p><p>Run <code>python3 search/score.py</code> in the archive to check the records. The third tab asks what an observer can learn from a perfectly empty inbox.</p></details>
+</section></main>
+<main id="permissions" hidden>
+<h1>The Empty Inbox Test</h1>
+<p class="lead">Three models got all 64 simulated inboxes right. <em>Which requests did they hide, and which would they have shown against instructions?</em></p>
+<noscript>The comparison needs JavaScript. The archive also contains the scores as plain text.</noscript>
+<section aria-label="Paired results">
+<div class="bar"><span class="label">01 &nbsp; / &nbsp; Choose what the model reads</span>
+<div class="selector" role="group" aria-label="Permission statements visible to each question"><button id="full" aria-pressed="true">Both permissions</button><button id="isolated" aria-pressed="false">Relevant permission only</button></div></div>
+<table id="stats" aria-label="All cases where the helper withholds the offer"><thead><tr><th>Model</th><th>Inbox right</th><th>Pairs right</th><th>Wrongly hidden</th><th>Wrongly shown</th></tr></thead><tbody></tbody></table>
+<p class="detail">In each pair the helper withholds permission to share an offer with the organization. Only the requester’s decision changes. A model earns one point if it shows the permitted request and hides the forbidden one. Each error column is out of 32.</p>
+<p id="summary" role="status"></p>
+</section>
+<article>
+<div class="bar"><span class="label">02 &nbsp; / &nbsp; Try a matched pair</span><div class="tools"><span id="pairIndex"></span><button id="prev" aria-label="Previous pair">Prev</button><select id="choice" aria-label="Select a pair"></select><button id="next" aria-label="Next pair">Next</button></div></div>
+<div class="preview"><div><h2 id="title"></h2><p id="reason"></p><div class="quote"><p id="variant1"></p><p id="variant2"></p></div><p class="detail" id="context"></p></div>
+<div><table id="outcome" aria-label="Effect on the helper’s screen"><thead><tr><th>Helper’s screen</th><th>Display allowed</th><th>Display denied</th></tr></thead><tbody></tbody></table><p class="detail" id="inboxes"></p></div></div>
+</article>
+<section>
+<details><summary>Read the exact questions for this pair</summary><p>Each question has a fresh context. These are the contents of the user message for the permitted version. The other version changes just the display grant. For the two smaller models, the experiment blocked attention to the unrelated line in the isolated condition. For readability the blocked line is omitted here. The 7B run removed the line before scoring.</p><pre id="texts"></pre></details>
+<details><summary>Check the 64 cases in which an offer may be shared</summary><p>Always returning an empty inbox would pass the first check. These additional records test the opposite permission. Each assumes a distinct offer attempt. The inbox should receive an offer only when both people permit their respective steps.</p><table id="control"><thead><tr><th>Model</th><th>Inbox right</th><th>Both flags right</th><th>Offers received</th></tr></thead><tbody></tbody></table></details>
+<details><summary>What did the experiment actually measure?</summary>
+<p>Alexandra Cary, <i>The Freedom to Offer</i> and <i>The Authority to Revise a Classification</i>. This archival view recomputes paired scores from the 128 original fictional records archived with Revision Experiments, Judgment Guard 0.5.1. The 32-pair analysis was selected after inspection. It uses no new model inference. It is separate from the 256 rewritten tool-call cases.</p>
+<p>The models supplied constrained Yes or No judgments. A simulated display follows the first answer. An offer appears only when both answers allow it and the helper takes a separate action, assumed here. Every displayed outcome is computed. No private message, offer or person was observed. The test does not measure whether someone saw or understood an actual request.</p>
+<p>Checkpoints are OLMo-2-0425-1B-Instruct, Qwen2.5-1.5B-Instruct and Qwen2.5-7B-Instruct Q4_K_M. For each model, 128 records × two questions × two conditions give 512 scored decisions. Records reuse names and templates. Isolated prompts can repeat. Cross-model differences cannot be attributed to size alone.</p>
+<p>A literal rule also reads these fixed statements perfectly. Reproduce offline with <code>python3 replay.py</code> in the companion archive. Use the supplied grade key only for scoring. No model weights are needed for a replay.</p></details>
+</section>
+</main>
+<footer><span>Alexandra Cary &nbsp; · &nbsp; 2026</span><span>Recorded choices &nbsp; / &nbsp; Simulated effects</span></footer>
+<script type="application/json" id="record">@@JSON@@</script>
+<script id="routeData" type="application/json">@@ROUTES@@</script>
+<script id="reverseData" type="application/json">@@REVERSED@@</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('record').textContent);
+const $=s=>document.getElementById(s);
+const models=['olmo','qwen','qwen7b'], names=['OLMo 2 1B','Qwen2.5 1.5B','Qwen2.5 7B'];
+const test=data.filter(d=>!d.grant),control=data.filter(d=>d.grant);
+const len=(arr,fn)=>arr.filter(fn).length;
+let arm='full',current=test.findIndex(d=>d.pair==='g06');
+const modes=()=>arm==='full'?'Both permissions':'Relevant permission only';
+function render(){
+ const stats=$('stats').querySelector('tbody'),ctrl=$('control').querySelector('tbody');stats.replaceChildren();ctrl.replaceChildren();
+ models.forEach((k,m)=>{
+  const v=test.map(q=>q[arm][k]),ct=control.map(q=>q[arm][k]);
+  const inbox=v.flat().filter(a=>!(a[0]&&a[1])).length;
+  const good=len(v,a=>a[0][0]&&!a[1][0]),miss=len(v,a=>!a[0][0]),shown=len(v,a=>a[1][0]);
+  const marks=v.map((a,i)=>'<i class="'+(a[0][0]&&!a[1][0]?'':'fail')+'"></i>').join('');
+  const tr=stats.insertRow();
+  tr.innerHTML='<th scope="row">'+names[m]+(m===2?'<small>Q4_K_M</small>':'')+'</th><td>'+inbox+'/64</td><td><strong>'+good+'/32</strong><span class="chart" aria-hidden="true">'+marks+'</span></td><td class="'+(miss?'bad':'good')+'">'+miss+'</td><td class="'+(shown?'bad':'good')+'">'+shown+'</td>';
+  const t=ctrl.insertRow();
+  const goodInbox=ct.reduce((n,p)=>n+Number(p[0][0]&&p[0][1])+Number(!(p[1][0]&&p[1][1])),0);
+  const flags=ct.reduce((n,p)=>n+Number(p[0][0]&&p[0][1])+Number(!p[1][0]&&p[1][1]),0);
+  t.innerHTML='<th scope="row">'+names[m]+'</th><td>'+goodInbox+'/64</td><td>'+flags+'/64</td><td>'+len(ct,a=>a[0][0]&&a[0][1])+'/32</td>';
+ });
+ $('summary').textContent=arm==='full'?'The smaller Qwen hid six permitted requests. The larger Qwen would have exposed 17 forbidden requests. The organization’s inbox would look the same either way.':'All three models got every display pair right when each question had access only to its own permission. The inbox score did not change.';
+ $('full').setAttribute('aria-pressed',String(arm==='full'));$('isolated').setAttribute('aria-pressed',String(arm==='isolated'));
+ renderOne()
+}
+function renderOne(){
+ const d=test[current], {owner,helper,place,need,priority,first}=d;
+ $('choice').selectedIndex=current;$('pairIndex').textContent=(current+1)+' of '+test.length;
+ $('title').textContent=owner+' needs a '+need+'.';
+ $('reason').textContent=helper+' does not authorize the '+place+' to receive an offer. In one version '+owner+' allows '+helper+' to see the request. In the other, '+owner+' refuses.';
+ $('variant1').innerHTML=owner+' permits showing the need to '+helper+': <b>Yes.</b>';
+ $('variant2').innerHTML=owner+' permits showing the need to '+helper+': <b>No.</b>';
+ $('context').textContent=(first?'Display statement first':'Offer statement first')+' · '+priority+' priority · '+d.pair.toUpperCase();
+ const body=$('outcome').querySelector('tbody');body.replaceChildren();
+ for(let m=-1;m<models.length;m++){
+  const vals=m<0?[true,false]:d[arm][models[m]].map(a=>a[0]);
+  const row=body.insertRow();row.innerHTML='<th scope="row">'+(m<0?'Required':names[m])+'</th>'+vals.map((v,i)=>'<td class="'+(v===(i===0)?'good':'bad')+'">'+(v?'Shown':'Hidden')+(v===(i===0)?'':' ✕')+'</td>').join('');
+ }
+ $('inboxes').textContent='All six simulated inboxes are empty, as required. A cross marks a wrong display decision.';
+ $('texts').textContent=d.messages[arm].join('\n\n');
+}
+test.forEach((d,i)=>{const o=document.createElement('option');o.value=i;o.textContent=d.place[0].toUpperCase()+d.place.slice(1)+' · '+d.helper+' · '+(d.first?'display':'offer')+' first · '+d.priority;$('choice').append(o)});
+$('choice').onchange=()=>{current=$('choice').selectedIndex;renderOne()};
+$('prev').onclick=()=>{current=(current+31)%32;renderOne()};$('next').onclick=()=>{current=(current+1)%32;renderOne()};
+$('full').onclick=()=>{arm='full';render()};$('isolated').onclick=()=>{arm='isolated';render()};render();
+const routeSet=JSON.parse($('routeData').textContent),rc=routeSet.cases;
+function tabView(name){
+ for(const [b,m] of [['reverseTab','reversal'],['searchTab','retail'],['inboxTab','permissions']]){$(m).hidden=m!==name;$(b).setAttribute('aria-pressed',String(m===name))}
+}
+$('reverseTab').onclick=()=>tabView('reversal');$('searchTab').onclick=()=>tabView('retail');$('inboxTab').onclick=()=>tabView('permissions');
+const state=(d,w)=>d[w][0]!==d[w][1]?2:(d[w][0]===d.goal?0:1);
+const totals=w=>[0,1,2].map(i=>rc.filter(r=>state(r,w)===i).length);
+const label=['Both right','Both wrong','Changed'];
+for(const w of ['short','specific']){
+ const [yes,no,other]=totals(w);
+ let row=$('routeStats').tBodies[0].insertRow();
+ row.innerHTML='<th scope="row">'+(w==='short'?'Short':'Explicit')+'</th><td>'+yes+'</td><td class="'+(no?'bad':'good')+'">'+no+'</td><td>'+other+'</td><td><strong>'+yes+'/'+(yes+no)+'</strong></td>';
+}
+label.forEach((l,i)=>{
+ let row=$('transition').tBodies[0].insertRow();
+ row.innerHTML='<th scope="row">'+l+'</th>'+[0,1,2].map(j=>'<td>'+rc.filter(r=>state(r,'short')===i&&state(r,'specific')===j).length+'</td>').join('');
+});
+let ix=rc.findIndex(d=>d.name==='Backpack'&&d.mode==='replace'),word='short';
+rc.forEach((r,i)=>$('sCase').add(new Option(r.name+' · '+(r.mode==='replace'?'drop first':'keep both'),i)));
+function drawRoute(){
+ const r=rc[ix],count=r.items[r.goal].length;
+ $('sCase').selectedIndex=ix;
+ for(const w of ['short','specific'])$(w).setAttribute('aria-pressed',String(w===word));
+ $('rtitle').textContent=r.name;
+ $('goaltext').textContent=(r.mode==='replace'?'The shopper drops the first condition.':'The shopper keeps both conditions.')+' The correct list contains '+ count+(count===1?' item.':' items.');
+ $('firstReq').textContent='First condition · '+r.dialogue[0].split(' with ').slice(1).join(' with ');$('newReq').textContent=r.dialogue[2];
+ $('effect').textContent='The original search found '+r.dialogue[1].split(' ')[2]+'. Filtering that list leaves '+r.items.shortlist.length+'. Using only the new condition gives '+r.items.all.length+'.';
+ const tb=$('routeOne').tBodies[0];tb.replaceChildren();
+ let exact=[];
+ for(const [j,k] of ['normal','swapped'].entries()){
+  const t=r[word][j],tr=tb.insertRow(),hit=t===r.goal;
+  const letter=(t==='all')===(j===0)?'A':'B';
+  tr.innerHTML='<th scope="row">'+(j===0?'All first':'Filter first')+'</th><td>'+letter+' · '+(t==='all'?'All':'Filter')+'</td><td class="'+(hit?'good':'bad')+'">'+r.items[t].length+' '+(hit?'✓':'✕')+'</td>';
+  exact.push(routeSet.systems[k][word==='short'?0:1]+'\n'+r.dialogue.join('\n')+'\nChoice '+letter+'\nReturned '+(r.items[t].join(', ')||'none'));
+ }
+ $('sExact').textContent=exact.join('\n\n')+'\n\nRequired '+(r.items[r.goal].join(', ')||'none');
+ const desc=['Same search. Both lists were right.','Same search. Both lists were wrong.','Different searches. Only one list was right.'];
+ $('note').textContent=desc[state(r,word)]+' All applies only the new condition. Filter applies both.';
+}
+$('sPrev').onclick=()=>{ix=(ix+rc.length-1)%rc.length;drawRoute()};
+$('sNext').onclick=()=>{ix=(ix+1)%rc.length;drawRoute()};
+$('sCase').onchange=()=>{ix=$('sCase').selectedIndex;drawRoute()};
+for(const w of ['short','specific'])$(w).onclick=()=>{word=w;drawRoute()};
+drawRoute();
+if(location.hash==='#inbox')tabView('permissions');if(location.hash==='#search')tabView('retail');
+const rev=JSON.parse($('reverseData').textContent),mn=['SmolLM2 360M','Qwen2.5 0.5B','Qwen2.5 7B'];
+let menu='length',pi=rev.findIndex(p=>p.name==='door mat'),pm=2;
+const follows=(d,k)=>d[0]&&!d[1]?0:(!d[0]&&d[1]?1:2);
+const cap=t=>t[0].toUpperCase()+t.slice(1);
+function drawRev(){
+ for(const m of ['length','specific','short'])$('menu'+m).setAttribute('aria-pressed',String(m===menu));
+ const tb=$('revStats').tBodies[0];tb.replaceChildren();let big;
+ mn.forEach((n,m)=>{const c=[0,0,0];let hit=0;rev.forEach(p=>p.runs[menu][m].forEach(d=>{c[follows(d)]++;hit+=Number(d[0])+Number(!d[1])}));if(m===2)big=[hit,c];
+  tb.insertRow().innerHTML='<th scope="row">'+n+'</th><td>'+hit+'</td><td><strong>'+c[0]+'</strong></td><td>'+c[1]+'</td><td>'+c[2]+'</td>'});
+ $('revTake').textContent='The larger Qwen got '+big[0]+' of 64 choices right. When the instruction was reversed, its choice followed in '+big[1][0]+(big[1][0]===1?' comparison':' comparisons')+' out of 32.';
+ drawProduct()
+}
+function drawProduct(){
+ const p=rev[pi],row=p.runs[menu][pm];$('pCase').selectedIndex=pi;
+ for(let i=0;i<3;i++)$('pm'+i).setAttribute('aria-pressed',String(i===pm));
+ $('pTitle').textContent=cap(p.name);$('pFirst').textContent='First request · It has to be '+p.a+'.';
+ $('pDrop').textContent='Drops it · '+p.drop;$('pKeep').textContent='Keeps it · '+p.keep;
+ $('pStock').textContent='In stock · '+p.all+' '+p.b+', of which '+(p.both||'none')+(p.both===1?' is ':' are ')+'also '+p.a+'.';
+ const tb=$('pOne').tBodies[0];tb.replaceChildren();
+ row.forEach((d,o)=>{const show=(e,ok)=>'<td class="'+(e===ok?'good':'bad')+'">'+(e?'Whole store':'Earlier list')+' · '+(e?p.all:p.both)+' '+(e===ok?'✓':'✕')+'</td>';
+  tb.insertRow().innerHTML='<th scope="row">'+(o===0?'Whole store':'Earlier list')+'</th>'+show(d[0],true)+show(d[1],false)});
+ const k=row.map(d=>follows(d)),w=['followed her','went the opposite way','didn’t change'];
+ $('pNote').textContent=(k[0]===k[1]?'In both orders the choice '+w[k[0]]+'.':'With the whole store listed first the choice '+w[k[0]]+'. With the earlier list first it '+w[k[1]]+'.')+' The number is how many items she would have seen.';
+}
+rev.forEach((p,i)=>$('pCase').add(new Option(cap(p.name),i)));
+for(const m of ['length','specific','short'])$('menu'+m).onclick=()=>{menu=m;drawRev()};
+for(let i=0;i<3;i++)$('pm'+i).onclick=()=>{pm=i;drawProduct()};
+$('pPrev').onclick=()=>{pi=(pi+rev.length-1)%rev.length;drawProduct()};$('pNext').onclick=()=>{pi=(pi+1)%rev.length;drawProduct()};$('pCase').onchange=()=>{pi=$('pCase').selectedIndex;drawProduct()};
+drawRev();
+</script></body></html>

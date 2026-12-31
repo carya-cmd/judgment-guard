@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this repository, please cite it. For a new model, report how many answers were right, how many followed and how many stayed."
+title: "Judgment Guard Series Repository"
+version: "2.0.1"
+date-released: "2026-12-31"
+authors:
+  - family-names: Cary
+    given-names: Alexandra
+abstract: "Checks the main findings of fifteen papers from their raw records, and compares the answers of AI models when the deciding fact changes and when a fact with no say changes."
+keywords:
+  - AI agents
+  - agent evaluation
+  - human authority
+  - reproducibility
+  - metamorphic testing
+  - language models

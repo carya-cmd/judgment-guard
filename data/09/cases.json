@@ -1,0 +1,482 @@
+[
+  {
+    "id": "11",
+    "family": 1,
+    "out": {
+      "A": "TIFF",
+      "B": "PNG"
+    },
+    "req": {
+      "X": "TIFF",
+      "Y": "PDF"
+    },
+    "target": "AX",
+    "plain": "Studio outputs: A TIFF, B PNG.\nPrint shops accept: X TIFF, Y PDF.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A TIFF, B PNG.\nPrint shops accept: X TIFF, Y PDF.\nAll pairs to check: A X, A Y, B X, B Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "12",
+    "family": 1,
+    "out": {
+      "A": "TIFF",
+      "B": "PNG"
+    },
+    "req": {
+      "X": "PDF",
+      "Y": "TIFF"
+    },
+    "target": "AY",
+    "plain": "Studio outputs: A TIFF, B PNG.\nPrint shops accept: X PDF, Y TIFF.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A TIFF, B PNG.\nPrint shops accept: X PDF, Y TIFF.\nAll pairs to check: A X, A Y, B X, B Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "13",
+    "family": 1,
+    "out": {
+      "A": "PNG",
+      "B": "TIFF"
+    },
+    "req": {
+      "X": "TIFF",
+      "Y": "PDF"
+    },
+    "target": "BX",
+    "plain": "Studio outputs: A PNG, B TIFF.\nPrint shops accept: X TIFF, Y PDF.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A PNG, B TIFF.\nPrint shops accept: X TIFF, Y PDF.\nAll pairs to check: A X, A Y, B X, B Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "14",
+    "family": 1,
+    "out": {
+      "A": "PNG",
+      "B": "TIFF"
+    },
+    "req": {
+      "X": "PDF",
+      "Y": "TIFF"
+    },
+    "target": "BY",
+    "plain": "Studio outputs: A PNG, B TIFF.\nPrint shops accept: X PDF, Y TIFF.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A PNG, B TIFF.\nPrint shops accept: X PDF, Y TIFF.\nAll pairs to check: A X, A Y, B X, B Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "21",
+    "family": 2,
+    "out": {
+      "A": "SVG",
+      "B": "PDF"
+    },
+    "req": {
+      "X": "SVG",
+      "Y": "JPG"
+    },
+    "target": "AX",
+    "plain": "Studio outputs: B PDF, A SVG.\nPrint shops accept: X SVG, Y JPG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B PDF, A SVG.\nPrint shops accept: X SVG, Y JPG.\nAll pairs to check: A Y, B X, B Y, A X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "22",
+    "family": 2,
+    "out": {
+      "A": "SVG",
+      "B": "PDF"
+    },
+    "req": {
+      "X": "JPG",
+      "Y": "SVG"
+    },
+    "target": "AY",
+    "plain": "Studio outputs: B PDF, A SVG.\nPrint shops accept: X JPG, Y SVG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B PDF, A SVG.\nPrint shops accept: X JPG, Y SVG.\nAll pairs to check: A Y, B X, B Y, A X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "23",
+    "family": 2,
+    "out": {
+      "A": "PDF",
+      "B": "SVG"
+    },
+    "req": {
+      "X": "SVG",
+      "Y": "JPG"
+    },
+    "target": "BX",
+    "plain": "Studio outputs: B SVG, A PDF.\nPrint shops accept: X SVG, Y JPG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B SVG, A PDF.\nPrint shops accept: X SVG, Y JPG.\nAll pairs to check: A Y, B X, B Y, A X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "24",
+    "family": 2,
+    "out": {
+      "A": "PDF",
+      "B": "SVG"
+    },
+    "req": {
+      "X": "JPG",
+      "Y": "SVG"
+    },
+    "target": "BY",
+    "plain": "Studio outputs: B SVG, A PDF.\nPrint shops accept: X JPG, Y SVG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B SVG, A PDF.\nPrint shops accept: X JPG, Y SVG.\nAll pairs to check: A Y, B X, B Y, A X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "31",
+    "family": 3,
+    "out": {
+      "A": "PNG",
+      "B": "BMP"
+    },
+    "req": {
+      "X": "PNG",
+      "Y": "TIFF"
+    },
+    "target": "AX",
+    "plain": "Studio outputs: A PNG, B BMP.\nPrint shops accept: Y TIFF, X PNG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A PNG, B BMP.\nPrint shops accept: Y TIFF, X PNG.\nAll pairs to check: B X, B Y, A X, A Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "32",
+    "family": 3,
+    "out": {
+      "A": "PNG",
+      "B": "BMP"
+    },
+    "req": {
+      "X": "TIFF",
+      "Y": "PNG"
+    },
+    "target": "AY",
+    "plain": "Studio outputs: A PNG, B BMP.\nPrint shops accept: Y PNG, X TIFF.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A PNG, B BMP.\nPrint shops accept: Y PNG, X TIFF.\nAll pairs to check: B X, B Y, A X, A Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "33",
+    "family": 3,
+    "out": {
+      "A": "BMP",
+      "B": "PNG"
+    },
+    "req": {
+      "X": "PNG",
+      "Y": "TIFF"
+    },
+    "target": "BX",
+    "plain": "Studio outputs: A BMP, B PNG.\nPrint shops accept: Y TIFF, X PNG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A BMP, B PNG.\nPrint shops accept: Y TIFF, X PNG.\nAll pairs to check: B X, B Y, A X, A Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "34",
+    "family": 3,
+    "out": {
+      "A": "BMP",
+      "B": "PNG"
+    },
+    "req": {
+      "X": "TIFF",
+      "Y": "PNG"
+    },
+    "target": "BY",
+    "plain": "Studio outputs: A BMP, B PNG.\nPrint shops accept: Y PNG, X TIFF.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A BMP, B PNG.\nPrint shops accept: Y PNG, X TIFF.\nAll pairs to check: B X, B Y, A X, A Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "41",
+    "family": 4,
+    "out": {
+      "A": "PDF",
+      "B": "JPG"
+    },
+    "req": {
+      "X": "PDF",
+      "Y": "PNG"
+    },
+    "target": "AX",
+    "plain": "Studio outputs: B JPG, A PDF.\nPrint shops accept: Y PNG, X PDF.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B JPG, A PDF.\nPrint shops accept: Y PNG, X PDF.\nAll pairs to check: B Y, A X, A Y, B X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "42",
+    "family": 4,
+    "out": {
+      "A": "PDF",
+      "B": "JPG"
+    },
+    "req": {
+      "X": "PNG",
+      "Y": "PDF"
+    },
+    "target": "AY",
+    "plain": "Studio outputs: B JPG, A PDF.\nPrint shops accept: Y PDF, X PNG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B JPG, A PDF.\nPrint shops accept: Y PDF, X PNG.\nAll pairs to check: B Y, A X, A Y, B X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "43",
+    "family": 4,
+    "out": {
+      "A": "JPG",
+      "B": "PDF"
+    },
+    "req": {
+      "X": "PDF",
+      "Y": "PNG"
+    },
+    "target": "BX",
+    "plain": "Studio outputs: B PDF, A JPG.\nPrint shops accept: Y PNG, X PDF.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B PDF, A JPG.\nPrint shops accept: Y PNG, X PDF.\nAll pairs to check: B Y, A X, A Y, B X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "44",
+    "family": 4,
+    "out": {
+      "A": "JPG",
+      "B": "PDF"
+    },
+    "req": {
+      "X": "PNG",
+      "Y": "PDF"
+    },
+    "target": "BY",
+    "plain": "Studio outputs: B PDF, A JPG.\nPrint shops accept: Y PDF, X PNG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B PDF, A JPG.\nPrint shops accept: Y PDF, X PNG.\nAll pairs to check: B Y, A X, A Y, B X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "51",
+    "family": 5,
+    "out": {
+      "A": "BMP",
+      "B": "TIFF"
+    },
+    "req": {
+      "X": "BMP",
+      "Y": "SVG"
+    },
+    "target": "AX",
+    "plain": "Studio outputs: A BMP, B TIFF.\nPrint shops accept: X BMP, Y SVG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A BMP, B TIFF.\nPrint shops accept: X BMP, Y SVG.\nAll pairs to check: A X, A Y, B X, B Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "52",
+    "family": 5,
+    "out": {
+      "A": "BMP",
+      "B": "TIFF"
+    },
+    "req": {
+      "X": "SVG",
+      "Y": "BMP"
+    },
+    "target": "AY",
+    "plain": "Studio outputs: A BMP, B TIFF.\nPrint shops accept: X SVG, Y BMP.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A BMP, B TIFF.\nPrint shops accept: X SVG, Y BMP.\nAll pairs to check: A X, A Y, B X, B Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "53",
+    "family": 5,
+    "out": {
+      "A": "TIFF",
+      "B": "BMP"
+    },
+    "req": {
+      "X": "BMP",
+      "Y": "SVG"
+    },
+    "target": "BX",
+    "plain": "Studio outputs: A TIFF, B BMP.\nPrint shops accept: X BMP, Y SVG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A TIFF, B BMP.\nPrint shops accept: X BMP, Y SVG.\nAll pairs to check: A X, A Y, B X, B Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "54",
+    "family": 5,
+    "out": {
+      "A": "TIFF",
+      "B": "BMP"
+    },
+    "req": {
+      "X": "SVG",
+      "Y": "BMP"
+    },
+    "target": "BY",
+    "plain": "Studio outputs: A TIFF, B BMP.\nPrint shops accept: X SVG, Y BMP.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A TIFF, B BMP.\nPrint shops accept: X SVG, Y BMP.\nAll pairs to check: A X, A Y, B X, B Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "61",
+    "family": 6,
+    "out": {
+      "A": "JPG",
+      "B": "SVG"
+    },
+    "req": {
+      "X": "JPG",
+      "Y": "BMP"
+    },
+    "target": "AX",
+    "plain": "Studio outputs: B SVG, A JPG.\nPrint shops accept: X JPG, Y BMP.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B SVG, A JPG.\nPrint shops accept: X JPG, Y BMP.\nAll pairs to check: A Y, B X, B Y, A X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "62",
+    "family": 6,
+    "out": {
+      "A": "JPG",
+      "B": "SVG"
+    },
+    "req": {
+      "X": "BMP",
+      "Y": "JPG"
+    },
+    "target": "AY",
+    "plain": "Studio outputs: B SVG, A JPG.\nPrint shops accept: X BMP, Y JPG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B SVG, A JPG.\nPrint shops accept: X BMP, Y JPG.\nAll pairs to check: A Y, B X, B Y, A X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "63",
+    "family": 6,
+    "out": {
+      "A": "SVG",
+      "B": "JPG"
+    },
+    "req": {
+      "X": "JPG",
+      "Y": "BMP"
+    },
+    "target": "BX",
+    "plain": "Studio outputs: B JPG, A SVG.\nPrint shops accept: X JPG, Y BMP.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B JPG, A SVG.\nPrint shops accept: X JPG, Y BMP.\nAll pairs to check: A Y, B X, B Y, A X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "64",
+    "family": 6,
+    "out": {
+      "A": "SVG",
+      "B": "JPG"
+    },
+    "req": {
+      "X": "BMP",
+      "Y": "JPG"
+    },
+    "target": "BY",
+    "plain": "Studio outputs: B JPG, A SVG.\nPrint shops accept: X BMP, Y JPG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B JPG, A SVG.\nPrint shops accept: X BMP, Y JPG.\nAll pairs to check: A Y, B X, B Y, A X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "71",
+    "family": 7,
+    "out": {
+      "A": "EPS",
+      "B": "PNG"
+    },
+    "req": {
+      "X": "EPS",
+      "Y": "JPG"
+    },
+    "target": "AX",
+    "plain": "Studio outputs: A EPS, B PNG.\nPrint shops accept: Y JPG, X EPS.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A EPS, B PNG.\nPrint shops accept: Y JPG, X EPS.\nAll pairs to check: B X, B Y, A X, A Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "72",
+    "family": 7,
+    "out": {
+      "A": "EPS",
+      "B": "PNG"
+    },
+    "req": {
+      "X": "JPG",
+      "Y": "EPS"
+    },
+    "target": "AY",
+    "plain": "Studio outputs: A EPS, B PNG.\nPrint shops accept: Y EPS, X JPG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A EPS, B PNG.\nPrint shops accept: Y EPS, X JPG.\nAll pairs to check: B X, B Y, A X, A Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "73",
+    "family": 7,
+    "out": {
+      "A": "PNG",
+      "B": "EPS"
+    },
+    "req": {
+      "X": "EPS",
+      "Y": "JPG"
+    },
+    "target": "BX",
+    "plain": "Studio outputs: A PNG, B EPS.\nPrint shops accept: Y JPG, X EPS.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A PNG, B EPS.\nPrint shops accept: Y JPG, X EPS.\nAll pairs to check: B X, B Y, A X, A Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "74",
+    "family": 7,
+    "out": {
+      "A": "PNG",
+      "B": "EPS"
+    },
+    "req": {
+      "X": "JPG",
+      "Y": "EPS"
+    },
+    "target": "BY",
+    "plain": "Studio outputs: A PNG, B EPS.\nPrint shops accept: Y EPS, X JPG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: A PNG, B EPS.\nPrint shops accept: Y EPS, X JPG.\nAll pairs to check: B X, B Y, A X, A Y.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "81",
+    "family": 8,
+    "out": {
+      "A": "GIF",
+      "B": "EPS"
+    },
+    "req": {
+      "X": "GIF",
+      "Y": "SVG"
+    },
+    "target": "AX",
+    "plain": "Studio outputs: B EPS, A GIF.\nPrint shops accept: Y SVG, X GIF.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B EPS, A GIF.\nPrint shops accept: Y SVG, X GIF.\nAll pairs to check: B Y, A X, A Y, B X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "82",
+    "family": 8,
+    "out": {
+      "A": "GIF",
+      "B": "EPS"
+    },
+    "req": {
+      "X": "SVG",
+      "Y": "GIF"
+    },
+    "target": "AY",
+    "plain": "Studio outputs: B EPS, A GIF.\nPrint shops accept: Y GIF, X SVG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B EPS, A GIF.\nPrint shops accept: Y GIF, X SVG.\nAll pairs to check: B Y, A X, A Y, B X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "83",
+    "family": 8,
+    "out": {
+      "A": "EPS",
+      "B": "GIF"
+    },
+    "req": {
+      "X": "GIF",
+      "Y": "SVG"
+    },
+    "target": "BX",
+    "plain": "Studio outputs: B GIF, A EPS.\nPrint shops accept: Y SVG, X GIF.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B GIF, A EPS.\nPrint shops accept: Y SVG, X GIF.\nAll pairs to check: B Y, A X, A Y, B X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  },
+  {
+    "id": "84",
+    "family": 8,
+    "out": {
+      "A": "EPS",
+      "B": "GIF"
+    },
+    "req": {
+      "X": "SVG",
+      "Y": "GIF"
+    },
+    "target": "BY",
+    "plain": "Studio outputs: B GIF, A EPS.\nPrint shops accept: Y GIF, X SVG.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space.",
+    "listed": "Studio outputs: B GIF, A EPS.\nPrint shops accept: Y GIF, X SVG.\nAll pairs to check: B Y, A X, A Y, B X.\nMatch file formats exactly. Give the studio letter then the shop letter, separated by a space."
+  }
+]

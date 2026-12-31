@@ -1,0 +1,16 @@
+{
+  "olmo": {
+    "repository": "allenai/OLMo-2-0425-1B-Instruct",
+    "revision": "48d788eca847d4d7548f375ad03d3c9312f6139e",
+    "sha256": "36d044c73655bb904f822915e6294ba3dae8e6e1af5e703e9d452f2d6a3a294f",
+    "parameters": 1484916736,
+    "license": "Apache-2.0"
+  },
+  "qwen": {
+    "repository": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+    "parameters": 1543714304,
+    "license": "Apache-2.0"
+  }
+}

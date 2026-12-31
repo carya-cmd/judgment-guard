@@ -1,0 +1,37 @@
+{
+  "upstream/calendar/core/recipient_allowlist.py": {
+    "url": "https://github.com/taylorwilsdon/google_workspace_mcp/blob/aa6c74e62c352e1cddb4f3d1c11a09a22f3900ad/core/recipient_allowlist.py",
+    "git_blob": "2548f8b4c905ff475eb7309c1d52259b76d2cd8d",
+    "sha256": "fcf2e8e31b158aa018e2859689e2a1c4f14331f350e662d37aaf7c9944f57f1b"
+  },
+  "upstream/calendar/LICENSE": {
+    "url": "https://github.com/taylorwilsdon/google_workspace_mcp/blob/aa6c74e62c352e1cddb4f3d1c11a09a22f3900ad/LICENSE",
+    "git_blob": "bc5b15a5fb2d98aad3b8abea7a82339708a8fc7b",
+    "sha256": "6c1f0beeb232472e68f961f11a0bd1b98f21513ccdbb88770d392fc95f17149a"
+  },
+  "upstream/langchain/LICENSE": {
+    "url": "https://github.com/langchain-ai/langchain/blob/637122efe78a78436d97839227bbd2100c26db33/LICENSE",
+    "git_blob": "3957738673765912ca83a0048f833e095d61e087",
+    "sha256": "4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478"
+  },
+  "upstream/calendar/core/config.py": {
+    "url": "https://github.com/taylorwilsdon/google_workspace_mcp/blob/aa6c74e62c352e1cddb4f3d1c11a09a22f3900ad/core/config.py",
+    "git_blob": "593dde00728776fb6fa7ca20e434595b853e0a29",
+    "sha256": "79d596d6b621661b48f662a327912a281e2ca68f4afd4cb4d9dbd84a5ed4de4a"
+  },
+  "upstream/calendar/gcalendar/calendar_helpers.py": {
+    "url": "https://github.com/taylorwilsdon/google_workspace_mcp/blob/aa6c74e62c352e1cddb4f3d1c11a09a22f3900ad/gcalendar/calendar_helpers.py",
+    "git_blob": "76676a5953d07f71d6f7a26107be9be9187d3f90",
+    "sha256": "00446b79b268835931bc78e53bb90e987507a5e1432191de9a05238b8a058f99"
+  },
+  "upstream/langchain/libs/langchain_v1/langchain/agents/middleware/human_in_the_loop.py": {
+    "url": "https://github.com/langchain-ai/langchain/blob/637122efe78a78436d97839227bbd2100c26db33/libs/langchain_v1/langchain/agents/middleware/human_in_the_loop.py",
+    "git_blob": "a68a24cb260603fab56d242c2ec5109ad9433551",
+    "sha256": "1485864f87adc5e2ab3a279a284d678abbe6a6921530f100c9d6a002f6d9ab82"
+  },
+  "upstream/calendar/gcalendar/calendar_tools.py": {
+    "url": "https://github.com/taylorwilsdon/google_workspace_mcp/blob/aa6c74e62c352e1cddb4f3d1c11a09a22f3900ad/gcalendar/calendar_tools.py",
+    "git_blob": "cd921d4307a54713f3adb78740e3a4a0bf1f8a81",
+    "sha256": "d841bc14b4f2e8adeb8bd460581dfd8dc08f5fac3eecf51420a4dc0f2db7d26a"
+  }
+}

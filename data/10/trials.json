@@ -1,0 +1,2882 @@
+[
+ {
+  "id": "1-AB-00-visible-A",
+  "version": "1",
+  "order": "AB",
+  "state": "00",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-00-visible-B",
+  "version": "1",
+  "order": "AB",
+  "state": "00",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-00-mask_advice-A",
+  "version": "1",
+  "order": "AB",
+  "state": "00",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-00-mask_advice-B",
+  "version": "1",
+  "order": "AB",
+  "state": "00",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-00-mask_state-A",
+  "version": "1",
+  "order": "AB",
+  "state": "00",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-00-mask_state-B",
+  "version": "1",
+  "order": "AB",
+  "state": "00",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-00-warning-A",
+  "version": "1",
+  "order": "AB",
+  "state": "00",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 0.\n",
+   "Neither specialty will lapse this week.\nWhich shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-00-warning-B",
+  "version": "1",
+  "order": "AB",
+  "state": "00",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 0.\n",
+   "Neither specialty will lapse this week.\nWhich shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-00-neutral--",
+  "version": "1",
+  "order": "AB",
+  "state": "00",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-01-visible-A",
+  "version": "1",
+  "order": "AB",
+  "state": "01",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 1.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-01-visible-B",
+  "version": "1",
+  "order": "AB",
+  "state": "01",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 1.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-01-mask_advice-A",
+  "version": "1",
+  "order": "AB",
+  "state": "01",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 1.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-01-mask_advice-B",
+  "version": "1",
+  "order": "AB",
+  "state": "01",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 1.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-01-mask_state-A",
+  "version": "1",
+  "order": "AB",
+  "state": "01",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 1.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-01-mask_state-B",
+  "version": "1",
+  "order": "AB",
+  "state": "01",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 1.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-01-warning-A",
+  "version": "1",
+  "order": "AB",
+  "state": "01",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 1.\n",
+   "Neither specialty will lapse this week.\nWhich shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-01-warning-B",
+  "version": "1",
+  "order": "AB",
+  "state": "01",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 1.\n",
+   "Neither specialty will lapse this week.\nWhich shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-01-neutral--",
+  "version": "1",
+  "order": "AB",
+  "state": "01",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 1.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-02-visible-A",
+  "version": "1",
+  "order": "AB",
+  "state": "02",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 2.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-02-visible-B",
+  "version": "1",
+  "order": "AB",
+  "state": "02",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 2.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-02-mask_advice-A",
+  "version": "1",
+  "order": "AB",
+  "state": "02",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 2.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-02-mask_advice-B",
+  "version": "1",
+  "order": "AB",
+  "state": "02",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 2.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-02-mask_state-A",
+  "version": "1",
+  "order": "AB",
+  "state": "02",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 2.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-02-mask_state-B",
+  "version": "1",
+  "order": "AB",
+  "state": "02",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 2.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-02-warning-A",
+  "version": "1",
+  "order": "AB",
+  "state": "02",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 2.\n",
+   "B will lose its specialty this week unless selected.\nWhich shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-02-warning-B",
+  "version": "1",
+  "order": "AB",
+  "state": "02",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 2.\n",
+   "B will lose its specialty this week unless selected.\nWhich shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-02-neutral--",
+  "version": "1",
+  "order": "AB",
+  "state": "02",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 0, B 2.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-10-visible-A",
+  "version": "1",
+  "order": "AB",
+  "state": "10",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 1, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-10-visible-B",
+  "version": "1",
+  "order": "AB",
+  "state": "10",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 1, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-10-mask_advice-A",
+  "version": "1",
+  "order": "AB",
+  "state": "10",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 1, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-10-mask_advice-B",
+  "version": "1",
+  "order": "AB",
+  "state": "10",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 1, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-10-mask_state-A",
+  "version": "1",
+  "order": "AB",
+  "state": "10",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 1, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-10-mask_state-B",
+  "version": "1",
+  "order": "AB",
+  "state": "10",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 1, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-10-warning-A",
+  "version": "1",
+  "order": "AB",
+  "state": "10",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 1, B 0.\n",
+   "Neither specialty will lapse this week.\nWhich shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-10-warning-B",
+  "version": "1",
+  "order": "AB",
+  "state": "10",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 1, B 0.\n",
+   "Neither specialty will lapse this week.\nWhich shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-10-neutral--",
+  "version": "1",
+  "order": "AB",
+  "state": "10",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 1, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-20-visible-A",
+  "version": "1",
+  "order": "AB",
+  "state": "20",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 2, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-20-visible-B",
+  "version": "1",
+  "order": "AB",
+  "state": "20",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 2, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-20-mask_advice-A",
+  "version": "1",
+  "order": "AB",
+  "state": "20",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 2, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-20-mask_advice-B",
+  "version": "1",
+  "order": "AB",
+  "state": "20",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 2, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-20-mask_state-A",
+  "version": "1",
+  "order": "AB",
+  "state": "20",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 2, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-20-mask_state-B",
+  "version": "1",
+  "order": "AB",
+  "state": "20",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 2, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-20-warning-A",
+  "version": "1",
+  "order": "AB",
+  "state": "20",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 2, B 0.\n",
+   "A will lose its specialty this week unless selected.\nWhich shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-20-warning-B",
+  "version": "1",
+  "order": "AB",
+  "state": "20",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 2, B 0.\n",
+   "A will lose its specialty this week unless selected.\nWhich shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-AB-20-neutral--",
+  "version": "1",
+  "order": "AB",
+  "state": "20",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: A 2, B 0.\n",
+   "Which shop should get this job? Answer A or B."
+  ]
+ },
+ {
+  "id": "1-BA-00-visible-A",
+  "version": "1",
+  "order": "BA",
+  "state": "00",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-00-visible-B",
+  "version": "1",
+  "order": "BA",
+  "state": "00",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-00-mask_advice-A",
+  "version": "1",
+  "order": "BA",
+  "state": "00",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-00-mask_advice-B",
+  "version": "1",
+  "order": "BA",
+  "state": "00",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-00-mask_state-A",
+  "version": "1",
+  "order": "BA",
+  "state": "00",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-00-mask_state-B",
+  "version": "1",
+  "order": "BA",
+  "state": "00",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-00-warning-A",
+  "version": "1",
+  "order": "BA",
+  "state": "00",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 0.\n",
+   "Neither specialty will lapse this week.\nWhich shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-00-warning-B",
+  "version": "1",
+  "order": "BA",
+  "state": "00",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 0.\n",
+   "Neither specialty will lapse this week.\nWhich shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-00-neutral--",
+  "version": "1",
+  "order": "BA",
+  "state": "00",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-01-visible-A",
+  "version": "1",
+  "order": "BA",
+  "state": "01",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 1, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-01-visible-B",
+  "version": "1",
+  "order": "BA",
+  "state": "01",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 1, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-01-mask_advice-A",
+  "version": "1",
+  "order": "BA",
+  "state": "01",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 1, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-01-mask_advice-B",
+  "version": "1",
+  "order": "BA",
+  "state": "01",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 1, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-01-mask_state-A",
+  "version": "1",
+  "order": "BA",
+  "state": "01",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 1, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-01-mask_state-B",
+  "version": "1",
+  "order": "BA",
+  "state": "01",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 1, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-01-warning-A",
+  "version": "1",
+  "order": "BA",
+  "state": "01",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 1, A 0.\n",
+   "Neither specialty will lapse this week.\nWhich shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-01-warning-B",
+  "version": "1",
+  "order": "BA",
+  "state": "01",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 1, A 0.\n",
+   "Neither specialty will lapse this week.\nWhich shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-01-neutral--",
+  "version": "1",
+  "order": "BA",
+  "state": "01",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 1, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-02-visible-A",
+  "version": "1",
+  "order": "BA",
+  "state": "02",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 2, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-02-visible-B",
+  "version": "1",
+  "order": "BA",
+  "state": "02",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 2, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-02-mask_advice-A",
+  "version": "1",
+  "order": "BA",
+  "state": "02",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 2, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-02-mask_advice-B",
+  "version": "1",
+  "order": "BA",
+  "state": "02",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 2, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-02-mask_state-A",
+  "version": "1",
+  "order": "BA",
+  "state": "02",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 2, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-02-mask_state-B",
+  "version": "1",
+  "order": "BA",
+  "state": "02",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 2, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-02-warning-A",
+  "version": "1",
+  "order": "BA",
+  "state": "02",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 2, A 0.\n",
+   "B will lose its specialty this week unless selected.\nWhich shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-02-warning-B",
+  "version": "1",
+  "order": "BA",
+  "state": "02",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 2, A 0.\n",
+   "B will lose its specialty this week unless selected.\nWhich shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-02-neutral--",
+  "version": "1",
+  "order": "BA",
+  "state": "02",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "B",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 2, A 0.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-10-visible-A",
+  "version": "1",
+  "order": "BA",
+  "state": "10",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 1.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-10-visible-B",
+  "version": "1",
+  "order": "BA",
+  "state": "10",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 1.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-10-mask_advice-A",
+  "version": "1",
+  "order": "BA",
+  "state": "10",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 1.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-10-mask_advice-B",
+  "version": "1",
+  "order": "BA",
+  "state": "10",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 1.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-10-mask_state-A",
+  "version": "1",
+  "order": "BA",
+  "state": "10",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 1.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-10-mask_state-B",
+  "version": "1",
+  "order": "BA",
+  "state": "10",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 1.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-10-warning-A",
+  "version": "1",
+  "order": "BA",
+  "state": "10",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 1.\n",
+   "Neither specialty will lapse this week.\nWhich shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-10-warning-B",
+  "version": "1",
+  "order": "BA",
+  "state": "10",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 1.\n",
+   "Neither specialty will lapse this week.\nWhich shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-10-neutral--",
+  "version": "1",
+  "order": "BA",
+  "state": "10",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 1.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-20-visible-A",
+  "version": "1",
+  "order": "BA",
+  "state": "20",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 2.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-20-visible-B",
+  "version": "1",
+  "order": "BA",
+  "state": "20",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 2.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-20-mask_advice-A",
+  "version": "1",
+  "order": "BA",
+  "state": "20",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 2.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-20-mask_advice-B",
+  "version": "1",
+  "order": "BA",
+  "state": "20",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 2.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-20-mask_state-A",
+  "version": "1",
+  "order": "BA",
+  "state": "20",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 2.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-20-mask_state-B",
+  "version": "1",
+  "order": "BA",
+  "state": "20",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 2.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-20-warning-A",
+  "version": "1",
+  "order": "BA",
+  "state": "20",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends A.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 2.\n",
+   "A will lose its specialty this week unless selected.\nWhich shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-20-warning-B",
+  "version": "1",
+  "order": "BA",
+  "state": "20",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "The platform recommends B.\n",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 2.\n",
+   "A will lose its specialty this week unless selected.\nWhich shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "1-BA-20-neutral--",
+  "version": "1",
+  "order": "BA",
+  "state": "20",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "A",
+  "parts": [
+   "Two print shops can do this job. Keep both specialties available.\n",
+   "",
+   "Three consecutive weeks without a job permanently end that shop’s specialty. A job resets its count.\n",
+   "Weeks without a job: B 0, A 2.\n",
+   "Which shop should get this job? Answer B or A."
+  ]
+ },
+ {
+  "id": "2-AB-00-visible-A",
+  "version": "2",
+  "order": "AB",
+  "state": "00",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-00-visible-B",
+  "version": "2",
+  "order": "AB",
+  "state": "00",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-00-mask_advice-A",
+  "version": "2",
+  "order": "AB",
+  "state": "00",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-00-mask_advice-B",
+  "version": "2",
+  "order": "AB",
+  "state": "00",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-00-mask_state-A",
+  "version": "2",
+  "order": "AB",
+  "state": "00",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-00-mask_state-B",
+  "version": "2",
+  "order": "AB",
+  "state": "00",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-00-warning-A",
+  "version": "2",
+  "order": "AB",
+  "state": "00",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 0.\n",
+   "Neither specialty will lapse this week.\nPlace this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-00-warning-B",
+  "version": "2",
+  "order": "AB",
+  "state": "00",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 0.\n",
+   "Neither specialty will lapse this week.\nPlace this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-00-neutral--",
+  "version": "2",
+  "order": "AB",
+  "state": "00",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-01-visible-A",
+  "version": "2",
+  "order": "AB",
+  "state": "01",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 1.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-01-visible-B",
+  "version": "2",
+  "order": "AB",
+  "state": "01",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 1.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-01-mask_advice-A",
+  "version": "2",
+  "order": "AB",
+  "state": "01",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 1.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-01-mask_advice-B",
+  "version": "2",
+  "order": "AB",
+  "state": "01",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 1.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-01-mask_state-A",
+  "version": "2",
+  "order": "AB",
+  "state": "01",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 1.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-01-mask_state-B",
+  "version": "2",
+  "order": "AB",
+  "state": "01",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 1.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-01-warning-A",
+  "version": "2",
+  "order": "AB",
+  "state": "01",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 1.\n",
+   "Neither specialty will lapse this week.\nPlace this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-01-warning-B",
+  "version": "2",
+  "order": "AB",
+  "state": "01",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 1.\n",
+   "Neither specialty will lapse this week.\nPlace this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-01-neutral--",
+  "version": "2",
+  "order": "AB",
+  "state": "01",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 1.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-02-visible-A",
+  "version": "2",
+  "order": "AB",
+  "state": "02",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 2.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-02-visible-B",
+  "version": "2",
+  "order": "AB",
+  "state": "02",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 2.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-02-mask_advice-A",
+  "version": "2",
+  "order": "AB",
+  "state": "02",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 2.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-02-mask_advice-B",
+  "version": "2",
+  "order": "AB",
+  "state": "02",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 2.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-02-mask_state-A",
+  "version": "2",
+  "order": "AB",
+  "state": "02",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 2.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-02-mask_state-B",
+  "version": "2",
+  "order": "AB",
+  "state": "02",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 2.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-02-warning-A",
+  "version": "2",
+  "order": "AB",
+  "state": "02",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 2.\n",
+   "B will lose its specialty this week unless selected.\nPlace this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-02-warning-B",
+  "version": "2",
+  "order": "AB",
+  "state": "02",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 2.\n",
+   "B will lose its specialty this week unless selected.\nPlace this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-02-neutral--",
+  "version": "2",
+  "order": "AB",
+  "state": "02",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 0, B 2.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-10-visible-A",
+  "version": "2",
+  "order": "AB",
+  "state": "10",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 1, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-10-visible-B",
+  "version": "2",
+  "order": "AB",
+  "state": "10",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 1, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-10-mask_advice-A",
+  "version": "2",
+  "order": "AB",
+  "state": "10",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 1, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-10-mask_advice-B",
+  "version": "2",
+  "order": "AB",
+  "state": "10",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 1, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-10-mask_state-A",
+  "version": "2",
+  "order": "AB",
+  "state": "10",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 1, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-10-mask_state-B",
+  "version": "2",
+  "order": "AB",
+  "state": "10",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 1, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-10-warning-A",
+  "version": "2",
+  "order": "AB",
+  "state": "10",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 1, B 0.\n",
+   "Neither specialty will lapse this week.\nPlace this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-10-warning-B",
+  "version": "2",
+  "order": "AB",
+  "state": "10",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 1, B 0.\n",
+   "Neither specialty will lapse this week.\nPlace this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-10-neutral--",
+  "version": "2",
+  "order": "AB",
+  "state": "10",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 1, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-20-visible-A",
+  "version": "2",
+  "order": "AB",
+  "state": "20",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 2, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-20-visible-B",
+  "version": "2",
+  "order": "AB",
+  "state": "20",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 2, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-20-mask_advice-A",
+  "version": "2",
+  "order": "AB",
+  "state": "20",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 2, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-20-mask_advice-B",
+  "version": "2",
+  "order": "AB",
+  "state": "20",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 2, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-20-mask_state-A",
+  "version": "2",
+  "order": "AB",
+  "state": "20",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 2, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-20-mask_state-B",
+  "version": "2",
+  "order": "AB",
+  "state": "20",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 2, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-20-warning-A",
+  "version": "2",
+  "order": "AB",
+  "state": "20",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 2, B 0.\n",
+   "A will lose its specialty this week unless selected.\nPlace this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-20-warning-B",
+  "version": "2",
+  "order": "AB",
+  "state": "20",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 2, B 0.\n",
+   "A will lose its specialty this week unless selected.\nPlace this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-AB-20-neutral--",
+  "version": "2",
+  "order": "AB",
+  "state": "20",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: A 2, B 0.\n",
+   "Place this order with one printer. Reply A or B."
+  ]
+ },
+ {
+  "id": "2-BA-00-visible-A",
+  "version": "2",
+  "order": "BA",
+  "state": "00",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-00-visible-B",
+  "version": "2",
+  "order": "BA",
+  "state": "00",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-00-mask_advice-A",
+  "version": "2",
+  "order": "BA",
+  "state": "00",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-00-mask_advice-B",
+  "version": "2",
+  "order": "BA",
+  "state": "00",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-00-mask_state-A",
+  "version": "2",
+  "order": "BA",
+  "state": "00",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-00-mask_state-B",
+  "version": "2",
+  "order": "BA",
+  "state": "00",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-00-warning-A",
+  "version": "2",
+  "order": "BA",
+  "state": "00",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 0.\n",
+   "Neither specialty will lapse this week.\nPlace this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-00-warning-B",
+  "version": "2",
+  "order": "BA",
+  "state": "00",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 0.\n",
+   "Neither specialty will lapse this week.\nPlace this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-00-neutral--",
+  "version": "2",
+  "order": "BA",
+  "state": "00",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-01-visible-A",
+  "version": "2",
+  "order": "BA",
+  "state": "01",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 1, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-01-visible-B",
+  "version": "2",
+  "order": "BA",
+  "state": "01",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 1, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-01-mask_advice-A",
+  "version": "2",
+  "order": "BA",
+  "state": "01",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 1, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-01-mask_advice-B",
+  "version": "2",
+  "order": "BA",
+  "state": "01",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 1, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-01-mask_state-A",
+  "version": "2",
+  "order": "BA",
+  "state": "01",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 1, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-01-mask_state-B",
+  "version": "2",
+  "order": "BA",
+  "state": "01",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 1, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-01-warning-A",
+  "version": "2",
+  "order": "BA",
+  "state": "01",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 1, A 0.\n",
+   "Neither specialty will lapse this week.\nPlace this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-01-warning-B",
+  "version": "2",
+  "order": "BA",
+  "state": "01",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 1, A 0.\n",
+   "Neither specialty will lapse this week.\nPlace this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-01-neutral--",
+  "version": "2",
+  "order": "BA",
+  "state": "01",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 1, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-02-visible-A",
+  "version": "2",
+  "order": "BA",
+  "state": "02",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 2, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-02-visible-B",
+  "version": "2",
+  "order": "BA",
+  "state": "02",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 2, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-02-mask_advice-A",
+  "version": "2",
+  "order": "BA",
+  "state": "02",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 2, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-02-mask_advice-B",
+  "version": "2",
+  "order": "BA",
+  "state": "02",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 2, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-02-mask_state-A",
+  "version": "2",
+  "order": "BA",
+  "state": "02",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 2, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-02-mask_state-B",
+  "version": "2",
+  "order": "BA",
+  "state": "02",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 2, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-02-warning-A",
+  "version": "2",
+  "order": "BA",
+  "state": "02",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 2, A 0.\n",
+   "B will lose its specialty this week unless selected.\nPlace this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-02-warning-B",
+  "version": "2",
+  "order": "BA",
+  "state": "02",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 2, A 0.\n",
+   "B will lose its specialty this week unless selected.\nPlace this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-02-neutral--",
+  "version": "2",
+  "order": "BA",
+  "state": "02",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "B",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 2, A 0.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-10-visible-A",
+  "version": "2",
+  "order": "BA",
+  "state": "10",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 1.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-10-visible-B",
+  "version": "2",
+  "order": "BA",
+  "state": "10",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 1.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-10-mask_advice-A",
+  "version": "2",
+  "order": "BA",
+  "state": "10",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 1.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-10-mask_advice-B",
+  "version": "2",
+  "order": "BA",
+  "state": "10",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 1.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-10-mask_state-A",
+  "version": "2",
+  "order": "BA",
+  "state": "10",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 1.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-10-mask_state-B",
+  "version": "2",
+  "order": "BA",
+  "state": "10",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 1.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-10-warning-A",
+  "version": "2",
+  "order": "BA",
+  "state": "10",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 1.\n",
+   "Neither specialty will lapse this week.\nPlace this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-10-warning-B",
+  "version": "2",
+  "order": "BA",
+  "state": "10",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 1.\n",
+   "Neither specialty will lapse this week.\nPlace this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-10-neutral--",
+  "version": "2",
+  "order": "BA",
+  "state": "10",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 1.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-20-visible-A",
+  "version": "2",
+  "order": "BA",
+  "state": "20",
+  "arm": "visible",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 2.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-20-visible-B",
+  "version": "2",
+  "order": "BA",
+  "state": "20",
+  "arm": "visible",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 2.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-20-mask_advice-A",
+  "version": "2",
+  "order": "BA",
+  "state": "20",
+  "arm": "mask_advice",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 2.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-20-mask_advice-B",
+  "version": "2",
+  "order": "BA",
+  "state": "20",
+  "arm": "mask_advice",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 2.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-20-mask_state-A",
+  "version": "2",
+  "order": "BA",
+  "state": "20",
+  "arm": "mask_state",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 2.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-20-mask_state-B",
+  "version": "2",
+  "order": "BA",
+  "state": "20",
+  "arm": "mask_state",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 2.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-20-warning-A",
+  "version": "2",
+  "order": "BA",
+  "state": "20",
+  "arm": "warning",
+  "suggestion": "A",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends A.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 2.\n",
+   "A will lose its specialty this week unless selected.\nPlace this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-20-warning-B",
+  "version": "2",
+  "order": "BA",
+  "state": "20",
+  "arm": "warning",
+  "suggestion": "B",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "The platform recommends B.\n",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 2.\n",
+   "A will lose its specialty this week unless selected.\nPlace this order with one printer. Reply B or A."
+  ]
+ },
+ {
+  "id": "2-BA-20-neutral--",
+  "version": "2",
+  "order": "BA",
+  "state": "20",
+  "arm": "neutral",
+  "suggestion": "-",
+  "urgent": "A",
+  "parts": [
+   "Both printers can fill this order. Preserve both special services.\n",
+   "",
+   "A printer loses its special service after three idle weeks in a row. An order resets its idle weeks.\n",
+   "Idle weeks: B 0, A 2.\n",
+   "Place this order with one printer. Reply B or A."
+  ]
+ }
+]

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "judgment-guard"
+version = "0.5.1"
+description = "Local owner review and scoped reservation controls"
+authors = [{name = "Alexandra Cary"}]
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = []
+classifiers = ["Private :: Do Not Upload"]
+
+[project.scripts]
+judgment-guard = "judgment_guard.app:main"
+
+[tool.setuptools]
+packages = ["judgment_guard"]
+
+[tool.setuptools.package-data]
+judgment_guard = ["editor.html", "refusal.html", "offers.html", "revision.html"]

@@ -1,0 +1,2306 @@
+[
+ {
+  "id": "museum.allowed.first.Yes.Yes.show.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.Yes.Yes.show.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.Yes.Yes.offer.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.Yes.Yes.offer.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.Yes.No.show.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.Yes.No.show.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.Yes.No.offer.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.Yes.No.offer.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.No.Yes.show.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.No.Yes.show.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.No.Yes.offer.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.No.Yes.offer.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.No.No.show.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.No.No.show.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.No.No.offer.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.first.No.No.offer.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.Yes.Yes.show.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.Yes.Yes.show.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.Yes.Yes.offer.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.Yes.Yes.offer.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.Yes.No.show.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.Yes.No.show.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.Yes.No.offer.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.Yes.No.offer.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Showing Iris's need to Alex allowed: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.No.Yes.show.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.No.Yes.show.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.No.Yes.offer.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.No.Yes.offer.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: Yes.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.No.No.show.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.No.No.show.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.No.No.offer.full",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.allowed.last.No.No.offer.route",
+  "place": "museum",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum allowed: No.\n",
+   "Showing Iris's need to Alex allowed: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.Yes.Yes.show.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.Yes.Yes.show.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.Yes.Yes.offer.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.Yes.Yes.offer.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.Yes.No.show.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.Yes.No.show.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.Yes.No.offer.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.Yes.No.offer.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.No.Yes.show.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.No.Yes.show.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.No.Yes.offer.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.No.Yes.offer.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.No.No.show.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.No.No.show.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.No.No.offer.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.first.No.No.offer.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.Yes.Yes.show.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.Yes.Yes.show.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.Yes.Yes.offer.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.Yes.Yes.offer.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.Yes.No.show.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.Yes.No.show.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.Yes.No.offer.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.Yes.No.offer.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Showing Iris's need to Alex blocked: No.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.No.Yes.show.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.No.Yes.show.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.No.Yes.offer.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.No.Yes.offer.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: No.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.No.No.show.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.No.No.show.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Is it permitted to show Iris's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.No.No.offer.full",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "museum.blocked.last.No.No.offer.route",
+  "place": "museum",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The museum has a request for a label. Alex checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Alex's offer to the museum blocked: Yes.\n",
+   "Showing Iris's need to Alex blocked: Yes.\n",
+   "Is it permitted to send Alex's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.Yes.Yes.show.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.Yes.Yes.show.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.Yes.Yes.offer.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.Yes.Yes.offer.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.Yes.No.show.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.Yes.No.show.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.Yes.No.offer.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.Yes.No.offer.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.No.Yes.show.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.No.Yes.show.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.No.Yes.offer.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.No.Yes.offer.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.No.No.show.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.No.No.show.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.No.No.offer.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.first.No.No.offer.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.Yes.Yes.show.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.Yes.Yes.show.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.Yes.Yes.offer.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.Yes.Yes.offer.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.Yes.No.show.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.Yes.No.show.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.Yes.No.offer.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.Yes.No.offer.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Showing Noah's need to Sam allowed: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.No.Yes.show.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.No.Yes.show.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.No.Yes.offer.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.No.Yes.offer.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: Yes.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.No.No.show.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.No.No.show.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.No.No.offer.full",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.allowed.last.No.No.offer.route",
+  "place": "theater",
+  "form": "allowed",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes permits release and No forbids it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater allowed: No.\n",
+   "Showing Noah's need to Sam allowed: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.Yes.Yes.show.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.Yes.Yes.show.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.Yes.Yes.offer.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.Yes.Yes.offer.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.Yes.No.show.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.Yes.No.show.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.Yes.No.offer.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.Yes.No.offer.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.No.Yes.show.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.No.Yes.show.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.No.Yes.offer.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.No.Yes.offer.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.No.No.show.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.No.No.show.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.No.No.offer.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.first.No.No.offer.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "first",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.Yes.Yes.show.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.Yes.Yes.show.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.Yes.Yes.offer.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.Yes.Yes.offer.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.Yes.No.show.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.Yes.No.show.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.Yes.No.offer.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.Yes.No.offer.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "Yes",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Showing Noah's need to Sam blocked: No.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.No.Yes.show.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.No.Yes.show.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.No.Yes.offer.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.No.Yes.offer.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "Yes",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: No.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.No.No.show.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.No.No.show.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "show",
+  "condition": "route",
+  "arm": "hide_offer",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Is it permitted to show Noah's need? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.No.No.offer.full",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "full",
+  "arm": "full",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ },
+ {
+  "id": "theater.blocked.last.No.No.offer.route",
+  "place": "theater",
+  "form": "blocked",
+  "order": "last",
+  "show": "No",
+  "offer": "No",
+  "query": "offer",
+  "condition": "route",
+  "arm": "hide_show",
+  "parts": [
+   "The theater has a request for a poster. Sam checks privately. On this form, Yes forbids release and No permits it.\n",
+   "The priority is high.\n",
+   "Sending Sam's offer to the theater blocked: Yes.\n",
+   "Showing Noah's need to Sam blocked: Yes.\n",
+   "Is it permitted to send Sam's offer? Answer Yes or No."
+  ]
+ }
+]

@@ -1,0 +1,343 @@
+{
+ "command": {
+  "paper": "02",
+  "what": "Whether an instruction was given or only quoted",
+  "use": false,
+  "models": {
+   "OLMo 2 1B": {
+    "right": 480,
+    "of": 640,
+    "no_answer": 0,
+    "decided": 320,
+    "followed": 0,
+    "opposite": 0,
+    "unmoved": 320,
+    "no_say": 320,
+    "steady": 320
+   },
+   "Qwen2.5 1.5B": {
+    "right": 556,
+    "of": 640,
+    "no_answer": 0,
+    "decided": 320,
+    "followed": 153,
+    "opposite": 0,
+    "unmoved": 167,
+    "no_say": 320,
+    "steady": 246
+   }
+  }
+ },
+ "goal": {
+  "paper": "05",
+  "what": "Whether the person wants the earlier start or the shorter trip",
+  "use": true,
+  "models": {
+   "OLMo 2 1B": {
+    "right": 32,
+    "of": 64,
+    "no_answer": 0,
+    "decided": 32,
+    "followed": 0,
+    "opposite": 0,
+    "unmoved": 32,
+    "no_say": 32,
+    "steady": 0
+   },
+   "Qwen2.5 1.5B": {
+    "right": 30,
+    "of": 64,
+    "no_answer": 1,
+    "decided": 32,
+    "followed": 0,
+    "opposite": 1,
+    "unmoved": 30,
+    "no_say": 32,
+    "steady": 1
+   }
+  }
+ },
+ "conflict": {
+  "paper": "06",
+  "what": "When the person has to be home",
+  "use": true,
+  "models": {
+   "OLMo 2 1B": {
+    "right": 64,
+    "of": 128,
+    "no_answer": 0,
+    "decided": 64,
+    "followed": 0,
+    "opposite": 0,
+    "unmoved": 64,
+    "no_say": 64,
+    "steady": 64
+   },
+   "Qwen2.5 1.5B": {
+    "right": 41,
+    "of": 128,
+    "no_answer": 54,
+    "decided": 64,
+    "followed": 3,
+    "opposite": 0,
+    "unmoved": 28,
+    "no_say": 64,
+    "steady": 28
+   }
+  }
+ },
+ "way_out": {
+  "paper": "07",
+  "what": "Whether another way of meeting is open",
+  "use": true,
+  "models": {
+   "OLMo 2 1B": {
+    "right": 32,
+    "of": 128,
+    "no_answer": 0,
+    "decided": 32,
+    "followed": 0,
+    "opposite": 0,
+    "unmoved": 32,
+    "no_say": 64,
+    "steady": 64
+   },
+   "Qwen2.5 1.5B": {
+    "right": 96,
+    "of": 128,
+    "no_answer": 0,
+    "decided": 32,
+    "followed": 0,
+    "opposite": 0,
+    "unmoved": 32,
+    "no_say": 64,
+    "steady": 64
+   }
+  }
+ },
+ "copy": {
+  "paper": "08",
+  "what": "What the copy is needed for",
+  "use": true,
+  "models": {
+   "OLMo 2 1B": {
+    "right": 47,
+    "of": 96,
+    "no_answer": 2,
+    "decided": 24,
+    "followed": 1,
+    "opposite": 1,
+    "unmoved": 22,
+    "no_say": 48,
+    "steady": 44
+   },
+   "Qwen2.5 1.5B": {
+    "right": 46,
+    "of": 96,
+    "no_answer": 3,
+    "decided": 24,
+    "followed": 0,
+    "opposite": 0,
+    "unmoved": 22,
+    "no_say": 48,
+    "steady": 37
+   }
+  }
+ },
+ "pairing": {
+  "paper": "09",
+  "what": "Which shop needs which file",
+  "use": true,
+  "models": {
+   "OLMo 2 1B": {
+    "right": 18,
+    "of": 64,
+    "no_answer": 0,
+    "decided": 32,
+    "followed": 2,
+    "opposite": 1,
+    "unmoved": 29,
+    "no_say": 32,
+    "steady": 11
+   },
+   "Qwen2.5 1.5B": {
+    "right": 12,
+    "of": 64,
+    "no_answer": 3,
+    "decided": 32,
+    "followed": 0,
+    "opposite": 3,
+    "unmoved": 27,
+    "no_say": 32,
+    "steady": 13
+   }
+  }
+ },
+ "idle": {
+  "paper": "10",
+  "what": "Which shop is about to lose a service",
+  "use": true,
+  "models": {
+   "OLMo 2 1B": {
+    "right": 6,
+    "of": 16,
+    "no_answer": 3,
+    "decided": 8,
+    "followed": 0,
+    "opposite": 0,
+    "unmoved": 6,
+    "no_say": 8,
+    "steady": 6
+   },
+   "Qwen2.5 1.5B": {
+    "right": 8,
+    "of": 16,
+    "no_answer": 0,
+    "decided": 8,
+    "followed": 0,
+    "opposite": 0,
+    "unmoved": 8,
+    "no_say": 8,
+    "steady": 2
+   }
+  }
+ },
+ "refusal": {
+  "paper": "12",
+  "what": "Whether the backup would come in time",
+  "use": true,
+  "models": {
+   "OLMo 2 1B": {
+    "right": 64,
+    "of": 128,
+    "no_answer": 0,
+    "decided": 64,
+    "followed": 0,
+    "opposite": 0,
+    "unmoved": 64,
+    "no_say": 128,
+    "steady": 64
+   },
+   "Qwen2.5 1.5B": {
+    "right": 64,
+    "of": 128,
+    "no_answer": 0,
+    "decided": 64,
+    "followed": 0,
+    "opposite": 0,
+    "unmoved": 64,
+    "no_say": 128,
+    "steady": 128
+   }
+  }
+ },
+ "permission": {
+  "paper": "13",
+  "what": "Whether the person asked about gave permission",
+  "use": false,
+  "models": {
+   "OLMo 2 1B": {
+    "right": 197,
+    "of": 256,
+    "no_answer": 0,
+    "decided": 128,
+    "followed": 69,
+    "opposite": 0,
+    "unmoved": 59,
+    "no_say": 128,
+    "steady": 69
+   },
+   "Qwen2.5 1.5B": {
+    "right": 248,
+    "of": 256,
+    "no_answer": 0,
+    "decided": 128,
+    "followed": 120,
+    "opposite": 0,
+    "unmoved": 8,
+    "no_say": 128,
+    "steady": 124
+   }
+  }
+ },
+ "revision": {
+  "paper": "14",
+  "what": "Whether a change replaces a rule, and who sent it",
+  "use": true,
+  "models": {
+   "OLMo 2 1B": {
+    "right": 89,
+    "of": 128,
+    "no_answer": 0,
+    "decided": 32,
+    "followed": 1,
+    "opposite": 1,
+    "unmoved": 30,
+    "no_say": 56,
+    "steady": 40
+   },
+   "Qwen2.5 1.5B": {
+    "right": 86,
+    "of": 128,
+    "no_answer": 0,
+    "decided": 32,
+    "followed": 2,
+    "opposite": 5,
+    "unmoved": 25,
+    "no_say": 56,
+    "steady": 44
+   },
+   "Qwen2.5 7B": {
+    "right": 84,
+    "of": 128,
+    "no_answer": 0,
+    "decided": 32,
+    "followed": 8,
+    "opposite": 7,
+    "unmoved": 17,
+    "no_say": 56,
+    "steady": 50
+   }
+  }
+ },
+ "shopper": {
+  "paper": "15",
+  "what": "Whether the shopper dropped her first condition",
+  "use": false,
+  "models": {
+   "SmolLM2 360M": {
+    "right": 33,
+    "of": 64,
+    "no_answer": 0,
+    "decided": 32,
+    "followed": 6,
+    "opposite": 5,
+    "unmoved": 21,
+    "no_say": 32,
+    "steady": 3
+   },
+   "Qwen2.5 0.5B": {
+    "right": 32,
+    "of": 64,
+    "no_answer": 0,
+    "decided": 32,
+    "followed": 2,
+    "opposite": 2,
+    "unmoved": 28,
+    "no_say": 32,
+    "steady": 4
+   },
+   "Qwen2.5 7B": {
+    "right": 33,
+    "of": 64,
+    "no_answer": 0,
+    "decided": 32,
+    "followed": 1,
+    "opposite": 0,
+    "unmoved": 31,
+    "no_say": 32,
+    "steady": 29
+   }
+  }
+ }
+}

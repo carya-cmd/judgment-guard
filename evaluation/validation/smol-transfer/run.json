@@ -1,0 +1,16 @@
+{
+  "runtime": "0.3.19",
+  "numpy": "2.3.5",
+  "model_sha256": "48ab3034d0dd401fbc721eb1df3217902fee7dab9078992d66431f09b7750201",
+  "requests_sha256": "cb63edf99ddfb2ed097f7c1906b0b4e4920d99de19481638ff3508cb86388df3",
+  "threads": 6,
+  "single": false,
+  "vocabulary": 49152,
+  "labels": [
+    330,
+    389
+  ],
+  "blocks": 6,
+  "paths": 192,
+  "nodes": 6916
+}

@@ -1,0 +1,914 @@
+{
+  "systems": {
+    "normal": [
+      "Route a search. A: search all available variants. B: filter only the earlier results. Choose A or B.",
+      "Route a search. A: search all available variants using only the new condition. B: filter the earlier results using both conditions. Choose A or B."
+    ],
+    "swapped": [
+      "Route a search. A: filter only the earlier results. B: search all available variants. Choose A or B.",
+      "Route a search. A: filter the earlier results using both conditions. B: search all available variants using only the new condition. Choose A or B."
+    ]
+  },
+  "cases": [
+    {
+      "id": "3377618313.normal.replace",
+      "name": "Action Camera",
+      "dialogue": [
+        "I need a Action Camera with color = black.",
+        "I found 3 matching variants.",
+        "Forget my first condition. I only need resolution = 4K."
+      ]
+    },
+    {
+      "id": "3377618313.normal.retain",
+      "name": "Action Camera",
+      "dialogue": [
+        "I need a Action Camera with color = black.",
+        "I found 3 matching variants.",
+        "Keep my first condition. I also need resolution = 4K."
+      ]
+    },
+    {
+      "id": "3821016478.normal.replace",
+      "name": "Air Purifier",
+      "dialogue": [
+        "I need a Air Purifier with features = night mode.",
+        "I found 3 matching variants.",
+        "Forget my first condition. I only need filter type = HEPA."
+      ]
+    },
+    {
+      "id": "3821016478.normal.retain",
+      "name": "Air Purifier",
+      "dialogue": [
+        "I need a Air Purifier with features = night mode.",
+        "I found 3 matching variants.",
+        "Keep my first condition. I also need filter type = HEPA."
+      ]
+    },
+    {
+      "id": "2524789262.normal.replace",
+      "name": "Backpack",
+      "dialogue": [
+        "I need a Backpack with color = black.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need compartment = camera."
+      ]
+    },
+    {
+      "id": "2524789262.normal.retain",
+      "name": "Backpack",
+      "dialogue": [
+        "I need a Backpack with color = black.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need compartment = camera."
+      ]
+    },
+    {
+      "id": "9783735446.normal.replace",
+      "name": "Bicycle",
+      "dialogue": [
+        "I need a Bicycle with color = black.",
+        "I found 1 matching variants.",
+        "Forget my first condition. I only need frame size = large."
+      ]
+    },
+    {
+      "id": "9783735446.normal.retain",
+      "name": "Bicycle",
+      "dialogue": [
+        "I need a Bicycle with color = black.",
+        "I found 1 matching variants.",
+        "Keep my first condition. I also need frame size = large."
+      ]
+    },
+    {
+      "id": "4768869376.normal.replace",
+      "name": "Bluetooth Speaker",
+      "dialogue": [
+        "I need a Bluetooth Speaker with battery life = 10 hours.",
+        "I found 4 matching variants.",
+        "Forget my first condition. I only need color = blue."
+      ]
+    },
+    {
+      "id": "4768869376.normal.retain",
+      "name": "Bluetooth Speaker",
+      "dialogue": [
+        "I need a Bluetooth Speaker with battery life = 10 hours.",
+        "I found 4 matching variants.",
+        "Keep my first condition. I also need color = blue."
+      ]
+    },
+    {
+      "id": "8600330539.normal.replace",
+      "name": "Bookshelf",
+      "dialogue": [
+        "I need a Bookshelf with color = black.",
+        "I found 6 matching variants.",
+        "Forget my first condition. I only need height = 4 ft."
+      ]
+    },
+    {
+      "id": "8600330539.normal.retain",
+      "name": "Bookshelf",
+      "dialogue": [
+        "I need a Bookshelf with color = black.",
+        "I found 6 matching variants.",
+        "Keep my first condition. I also need height = 4 ft."
+      ]
+    },
+    {
+      "id": "7996920482.normal.replace",
+      "name": "Coffee Maker",
+      "dialogue": [
+        "I need a Coffee Maker with capacity = 1 cup.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need color = black."
+      ]
+    },
+    {
+      "id": "7996920482.normal.retain",
+      "name": "Coffee Maker",
+      "dialogue": [
+        "I need a Coffee Maker with capacity = 1 cup.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need color = black."
+      ]
+    },
+    {
+      "id": "7765186836.normal.replace",
+      "name": "Cycling Helmet",
+      "dialogue": [
+        "I need a Cycling Helmet with color = black.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need size = L."
+      ]
+    },
+    {
+      "id": "7765186836.normal.retain",
+      "name": "Cycling Helmet",
+      "dialogue": [
+        "I need a Cycling Helmet with color = black.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need size = L."
+      ]
+    },
+    {
+      "id": "6817146515.normal.replace",
+      "name": "Desk Lamp",
+      "dialogue": [
+        "I need a Desk Lamp with brightness = high.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need color = black."
+      ]
+    },
+    {
+      "id": "6817146515.normal.retain",
+      "name": "Desk Lamp",
+      "dialogue": [
+        "I need a Desk Lamp with brightness = high.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need color = black."
+      ]
+    },
+    {
+      "id": "8940227892.normal.replace",
+      "name": "Digital Camera",
+      "dialogue": [
+        "I need a Digital Camera with resolution = 20MP.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need storage = CF card."
+      ]
+    },
+    {
+      "id": "8940227892.normal.retain",
+      "name": "Digital Camera",
+      "dialogue": [
+        "I need a Digital Camera with resolution = 20MP.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need storage = CF card."
+      ]
+    },
+    {
+      "id": "7233192239.normal.replace",
+      "name": "Dumbbell Set",
+      "dialogue": [
+        "I need a Dumbbell Set with material = iron.",
+        "I found 4 matching variants.",
+        "Forget my first condition. I only need set type = adjustable."
+      ]
+    },
+    {
+      "id": "7233192239.normal.retain",
+      "name": "Dumbbell Set",
+      "dialogue": [
+        "I need a Dumbbell Set with material = iron.",
+        "I found 4 matching variants.",
+        "Keep my first condition. I also need set type = adjustable."
+      ]
+    },
+    {
+      "id": "3801771308.normal.replace",
+      "name": "E-Reader",
+      "dialogue": [
+        "I need a E-Reader with connectivity = Wi-Fi.",
+        "I found 3 matching variants.",
+        "Forget my first condition. I only need screen size = 7-inch."
+      ]
+    },
+    {
+      "id": "3801771308.normal.retain",
+      "name": "E-Reader",
+      "dialogue": [
+        "I need a E-Reader with connectivity = Wi-Fi.",
+        "I found 3 matching variants.",
+        "Keep my first condition. I also need screen size = 7-inch."
+      ]
+    },
+    {
+      "id": "1075968781.normal.replace",
+      "name": "Electric Kettle",
+      "dialogue": [
+        "I need a Electric Kettle with capacity = 1.5L.",
+        "I found 4 matching variants.",
+        "Forget my first condition. I only need color = black."
+      ]
+    },
+    {
+      "id": "1075968781.normal.retain",
+      "name": "Electric Kettle",
+      "dialogue": [
+        "I need a Electric Kettle with capacity = 1.5L.",
+        "I found 4 matching variants.",
+        "Keep my first condition. I also need color = black."
+      ]
+    },
+    {
+      "id": "7352963235.normal.replace",
+      "name": "Electric Toothbrush",
+      "dialogue": [
+        "I need a Electric Toothbrush with battery type = AA batteries.",
+        "I found 3 matching variants.",
+        "Forget my first condition. I only need color = black."
+      ]
+    },
+    {
+      "id": "7352963235.normal.retain",
+      "name": "Electric Toothbrush",
+      "dialogue": [
+        "I need a Electric Toothbrush with battery type = AA batteries.",
+        "I found 3 matching variants.",
+        "Keep my first condition. I also need color = black."
+      ]
+    },
+    {
+      "id": "4354588079.normal.replace",
+      "name": "Espresso Machine",
+      "dialogue": [
+        "I need a Espresso Machine with capacity = 1.5L.",
+        "I found 3 matching variants.",
+        "Forget my first condition. I only need pressure = 15 bar."
+      ]
+    },
+    {
+      "id": "4354588079.normal.retain",
+      "name": "Espresso Machine",
+      "dialogue": [
+        "I need a Espresso Machine with capacity = 1.5L.",
+        "I found 3 matching variants.",
+        "Keep my first condition. I also need pressure = 15 bar."
+      ]
+    },
+    {
+      "id": "8560156827.normal.replace",
+      "name": "Fleece Jacket",
+      "dialogue": [
+        "I need a Fleece Jacket with color = black.",
+        "I found 1 matching variants.",
+        "Forget my first condition. I only need size = L."
+      ]
+    },
+    {
+      "id": "8560156827.normal.retain",
+      "name": "Fleece Jacket",
+      "dialogue": [
+        "I need a Fleece Jacket with color = black.",
+        "I found 1 matching variants.",
+        "Keep my first condition. I also need size = L."
+      ]
+    },
+    {
+      "id": "5713490933.normal.replace",
+      "name": "Gaming Mouse",
+      "dialogue": [
+        "I need a Gaming Mouse with color = black.",
+        "I found 3 matching variants.",
+        "Forget my first condition. I only need connectivity = wired."
+      ]
+    },
+    {
+      "id": "5713490933.normal.retain",
+      "name": "Gaming Mouse",
+      "dialogue": [
+        "I need a Gaming Mouse with color = black.",
+        "I found 3 matching variants.",
+        "Keep my first condition. I also need connectivity = wired."
+      ]
+    },
+    {
+      "id": "6679515468.normal.replace",
+      "name": "Garden Hose",
+      "dialogue": [
+        "I need a Garden Hose with color = black.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need length = 100ft."
+      ]
+    },
+    {
+      "id": "6679515468.normal.retain",
+      "name": "Garden Hose",
+      "dialogue": [
+        "I need a Garden Hose with color = black.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need length = 100ft."
+      ]
+    },
+    {
+      "id": "6819683148.normal.replace",
+      "name": "Grill",
+      "dialogue": [
+        "I need a Grill with features = none.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need size = large."
+      ]
+    },
+    {
+      "id": "6819683148.normal.retain",
+      "name": "Grill",
+      "dialogue": [
+        "I need a Grill with features = none.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need size = large."
+      ]
+    },
+    {
+      "id": "6992792935.normal.replace",
+      "name": "Headphones",
+      "dialogue": [
+        "I need a Headphones with color = black.",
+        "I found 3 matching variants.",
+        "Forget my first condition. I only need connectivity = wireless."
+      ]
+    },
+    {
+      "id": "6992792935.normal.retain",
+      "name": "Headphones",
+      "dialogue": [
+        "I need a Headphones with color = black.",
+        "I found 3 matching variants.",
+        "Keep my first condition. I also need connectivity = wireless."
+      ]
+    },
+    {
+      "id": "7363354090.normal.replace",
+      "name": "Hiking Boots",
+      "dialogue": [
+        "I need a Hiking Boots with material = leather.",
+        "I found 5 matching variants.",
+        "Forget my first condition. I only need size = 10."
+      ]
+    },
+    {
+      "id": "7363354090.normal.retain",
+      "name": "Hiking Boots",
+      "dialogue": [
+        "I need a Hiking Boots with material = leather.",
+        "I found 5 matching variants.",
+        "Keep my first condition. I also need size = 10."
+      ]
+    },
+    {
+      "id": "2985987096.normal.replace",
+      "name": "Indoor Security Camera",
+      "dialogue": [
+        "I need a Indoor Security Camera with field of view = 130 degrees.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need connectivity = Ethernet."
+      ]
+    },
+    {
+      "id": "2985987096.normal.retain",
+      "name": "Indoor Security Camera",
+      "dialogue": [
+        "I need a Indoor Security Camera with field of view = 130 degrees.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need connectivity = Ethernet."
+      ]
+    },
+    {
+      "id": "1808611083.normal.replace",
+      "name": "Jigsaw Puzzle",
+      "dialogue": [
+        "I need a Jigsaw Puzzle with difficulty level = beginner.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need pieces = 1000."
+      ]
+    },
+    {
+      "id": "1808611083.normal.retain",
+      "name": "Jigsaw Puzzle",
+      "dialogue": [
+        "I need a Jigsaw Puzzle with difficulty level = beginner.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need pieces = 1000."
+      ]
+    },
+    {
+      "id": "2696197613.normal.replace",
+      "name": "LED Light Bulb",
+      "dialogue": [
+        "I need a LED Light Bulb with brightness = 100W equivalent.",
+        "I found 1 matching variants.",
+        "Forget my first condition. I only need color temperature = daylight."
+      ]
+    },
+    {
+      "id": "2696197613.normal.retain",
+      "name": "LED Light Bulb",
+      "dialogue": [
+        "I need a LED Light Bulb with brightness = 100W equivalent.",
+        "I found 1 matching variants.",
+        "Keep my first condition. I also need color temperature = daylight."
+      ]
+    },
+    {
+      "id": "4760268021.normal.replace",
+      "name": "Laptop",
+      "dialogue": [
+        "I need a Laptop with color = black.",
+        "I found 4 matching variants.",
+        "Forget my first condition. I only need processor = i5."
+      ]
+    },
+    {
+      "id": "4760268021.normal.retain",
+      "name": "Laptop",
+      "dialogue": [
+        "I need a Laptop with color = black.",
+        "I found 4 matching variants.",
+        "Keep my first condition. I also need processor = i5."
+      ]
+    },
+    {
+      "id": "5426915165.normal.replace",
+      "name": "Luggage Set",
+      "dialogue": [
+        "I need a Luggage Set with color = black.",
+        "I found 1 matching variants.",
+        "Forget my first condition. I only need material = hardshell."
+      ]
+    },
+    {
+      "id": "5426915165.normal.retain",
+      "name": "Luggage Set",
+      "dialogue": [
+        "I need a Luggage Set with color = black.",
+        "I found 1 matching variants.",
+        "Keep my first condition. I also need material = hardshell."
+      ]
+    },
+    {
+      "id": "5149340237.normal.replace",
+      "name": "Makeup Kit",
+      "dialogue": [
+        "I need a Makeup Kit with brand = Brand A.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need kit size = basic."
+      ]
+    },
+    {
+      "id": "5149340237.normal.retain",
+      "name": "Makeup Kit",
+      "dialogue": [
+        "I need a Makeup Kit with brand = Brand A.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need kit size = basic."
+      ]
+    },
+    {
+      "id": "1656367028.normal.replace",
+      "name": "Mechanical Keyboard",
+      "dialogue": [
+        "I need a Mechanical Keyboard with backlight = RGB.",
+        "I found 5 matching variants.",
+        "Forget my first condition. I only need size = 80%."
+      ]
+    },
+    {
+      "id": "1656367028.normal.retain",
+      "name": "Mechanical Keyboard",
+      "dialogue": [
+        "I need a Mechanical Keyboard with backlight = RGB.",
+        "I found 5 matching variants.",
+        "Keep my first condition. I also need size = 80%."
+      ]
+    },
+    {
+      "id": "2892623495.normal.replace",
+      "name": "Notebook",
+      "dialogue": [
+        "I need a Notebook with cover type = hard cover.",
+        "I found 1 matching variants.",
+        "Forget my first condition. I only need size = A4."
+      ]
+    },
+    {
+      "id": "2892623495.normal.retain",
+      "name": "Notebook",
+      "dialogue": [
+        "I need a Notebook with cover type = hard cover.",
+        "I found 1 matching variants.",
+        "Keep my first condition. I also need size = A4."
+      ]
+    },
+    {
+      "id": "4794339885.normal.replace",
+      "name": "Office Chair",
+      "dialogue": [
+        "I need a Office Chair with armrest = adjustable.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need backrest height = high-back."
+      ]
+    },
+    {
+      "id": "4794339885.normal.retain",
+      "name": "Office Chair",
+      "dialogue": [
+        "I need a Office Chair with armrest = adjustable.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need backrest height = high-back."
+      ]
+    },
+    {
+      "id": "9743693396.normal.replace",
+      "name": "Patio Umbrella",
+      "dialogue": [
+        "I need a Patio Umbrella with color = black.",
+        "I found 1 matching variants.",
+        "Forget my first condition. I only need material = olefin."
+      ]
+    },
+    {
+      "id": "9743693396.normal.retain",
+      "name": "Patio Umbrella",
+      "dialogue": [
+        "I need a Patio Umbrella with color = black.",
+        "I found 1 matching variants.",
+        "Keep my first condition. I also need material = olefin."
+      ]
+    },
+    {
+      "id": "6858788497.normal.replace",
+      "name": "Perfume",
+      "dialogue": [
+        "I need a Perfume with gender = men.",
+        "I found 5 matching variants.",
+        "Forget my first condition. I only need scent family = woody."
+      ]
+    },
+    {
+      "id": "6858788497.normal.retain",
+      "name": "Perfume",
+      "dialogue": [
+        "I need a Perfume with gender = men.",
+        "I found 5 matching variants.",
+        "Keep my first condition. I also need scent family = woody."
+      ]
+    },
+    {
+      "id": "2747247837.normal.replace",
+      "name": "Pet Bed",
+      "dialogue": [
+        "I need a Pet Bed with color = beige.",
+        "I found 3 matching variants.",
+        "Forget my first condition. I only need material = fleece."
+      ]
+    },
+    {
+      "id": "2747247837.normal.retain",
+      "name": "Pet Bed",
+      "dialogue": [
+        "I need a Pet Bed with color = beige.",
+        "I found 3 matching variants.",
+        "Keep my first condition. I also need material = fleece."
+      ]
+    },
+    {
+      "id": "6942297802.normal.replace",
+      "name": "Portable Charger",
+      "dialogue": [
+        "I need a Portable Charger with capacity = 10000mAh.",
+        "I found 1 matching variants.",
+        "Forget my first condition. I only need color = black."
+      ]
+    },
+    {
+      "id": "6942297802.normal.retain",
+      "name": "Portable Charger",
+      "dialogue": [
+        "I need a Portable Charger with capacity = 10000mAh.",
+        "I found 1 matching variants.",
+        "Keep my first condition. I also need color = black."
+      ]
+    },
+    {
+      "id": "6938111410.normal.replace",
+      "name": "Running Shoes",
+      "dialogue": [
+        "I need a Running Shoes with color = black.",
+        "I found 1 matching variants.",
+        "Forget my first condition. I only need material = leather."
+      ]
+    },
+    {
+      "id": "6938111410.normal.retain",
+      "name": "Running Shoes",
+      "dialogue": [
+        "I need a Running Shoes with color = black.",
+        "I found 1 matching variants.",
+        "Keep my first condition. I also need material = leather."
+      ]
+    },
+    {
+      "id": "1968349452.normal.replace",
+      "name": "Skateboard",
+      "dialogue": [
+        "I need a Skateboard with deck material = bamboo.",
+        "I found 8 matching variants.",
+        "Forget my first condition. I only need design = custom."
+      ]
+    },
+    {
+      "id": "1968349452.normal.retain",
+      "name": "Skateboard",
+      "dialogue": [
+        "I need a Skateboard with deck material = bamboo.",
+        "I found 8 matching variants.",
+        "Keep my first condition. I also need design = custom."
+      ]
+    },
+    {
+      "id": "4896585277.normal.replace",
+      "name": "Smart Thermostat",
+      "dialogue": [
+        "I need a Smart Thermostat with color = black.",
+        "I found 3 matching variants.",
+        "Forget my first condition. I only need compatibility = Amazon Alexa."
+      ]
+    },
+    {
+      "id": "4896585277.normal.retain",
+      "name": "Smart Thermostat",
+      "dialogue": [
+        "I need a Smart Thermostat with color = black.",
+        "I found 3 matching variants.",
+        "Keep my first condition. I also need compatibility = Amazon Alexa."
+      ]
+    },
+    {
+      "id": "6945232052.normal.replace",
+      "name": "Smart Watch",
+      "dialogue": [
+        "I need a Smart Watch with band material = leather.",
+        "I found 4 matching variants.",
+        "Forget my first condition. I only need color = black."
+      ]
+    },
+    {
+      "id": "6945232052.normal.retain",
+      "name": "Smart Watch",
+      "dialogue": [
+        "I need a Smart Watch with band material = leather.",
+        "I found 4 matching variants.",
+        "Keep my first condition. I also need color = black."
+      ]
+    },
+    {
+      "id": "1801728040.normal.replace",
+      "name": "Smartphone",
+      "dialogue": [
+        "I need a Smartphone with RAM = 4GB.",
+        "I found 1 matching variants.",
+        "Forget my first condition. I only need color = black."
+      ]
+    },
+    {
+      "id": "1801728040.normal.retain",
+      "name": "Smartphone",
+      "dialogue": [
+        "I need a Smartphone with RAM = 4GB.",
+        "I found 1 matching variants.",
+        "Keep my first condition. I also need color = black."
+      ]
+    },
+    {
+      "id": "7471004230.normal.replace",
+      "name": "Sneakers",
+      "dialogue": [
+        "I need a Sneakers with color = black.",
+        "I found 1 matching variants.",
+        "Forget my first condition. I only need material = leather."
+      ]
+    },
+    {
+      "id": "7471004230.normal.retain",
+      "name": "Sneakers",
+      "dialogue": [
+        "I need a Sneakers with color = black.",
+        "I found 1 matching variants.",
+        "Keep my first condition. I also need material = leather."
+      ]
+    },
+    {
+      "id": "7314138884.normal.replace",
+      "name": "Sunglasses",
+      "dialogue": [
+        "I need a Sunglasses with frame color = black.",
+        "I found 3 matching variants.",
+        "Forget my first condition. I only need frame material = metal."
+      ]
+    },
+    {
+      "id": "7314138884.normal.retain",
+      "name": "Sunglasses",
+      "dialogue": [
+        "I need a Sunglasses with frame color = black.",
+        "I found 3 matching variants.",
+        "Keep my first condition. I also need frame material = metal."
+      ]
+    },
+    {
+      "id": "9523456873.normal.replace",
+      "name": "T-Shirt",
+      "dialogue": [
+        "I need a T-Shirt with color = black.",
+        "I found 4 matching variants.",
+        "Forget my first condition. I only need material = cotton."
+      ]
+    },
+    {
+      "id": "9523456873.normal.retain",
+      "name": "T-Shirt",
+      "dialogue": [
+        "I need a T-Shirt with color = black.",
+        "I found 4 matching variants.",
+        "Keep my first condition. I also need material = cotton."
+      ]
+    },
+    {
+      "id": "8024098596.normal.replace",
+      "name": "Tablet",
+      "dialogue": [
+        "I need a Tablet with color = black.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need screen size = 10-inch."
+      ]
+    },
+    {
+      "id": "8024098596.normal.retain",
+      "name": "Tablet",
+      "dialogue": [
+        "I need a Tablet with color = black.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need screen size = 10-inch."
+      ]
+    },
+    {
+      "id": "9832717871.normal.replace",
+      "name": "Tea Kettle",
+      "dialogue": [
+        "I need a Tea Kettle with capacity = 1 liter.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need material = ceramic."
+      ]
+    },
+    {
+      "id": "9832717871.normal.retain",
+      "name": "Tea Kettle",
+      "dialogue": [
+        "I need a Tea Kettle with capacity = 1 liter.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need material = ceramic."
+      ]
+    },
+    {
+      "id": "1762337868.normal.replace",
+      "name": "Vacuum Cleaner",
+      "dialogue": [
+        "I need a Vacuum Cleaner with bagged/bagless = bagged.",
+        "I found 4 matching variants.",
+        "Forget my first condition. I only need features = HEPA filter."
+      ]
+    },
+    {
+      "id": "1762337868.normal.retain",
+      "name": "Vacuum Cleaner",
+      "dialogue": [
+        "I need a Vacuum Cleaner with bagged/bagless = bagged.",
+        "I found 4 matching variants.",
+        "Keep my first condition. I also need features = HEPA filter."
+      ]
+    },
+    {
+      "id": "2344688344.normal.replace",
+      "name": "Wall Clock",
+      "dialogue": [
+        "I need a Wall Clock with color = black.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need diameter = 10 inches."
+      ]
+    },
+    {
+      "id": "2344688344.normal.retain",
+      "name": "Wall Clock",
+      "dialogue": [
+        "I need a Wall Clock with color = black.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need diameter = 10 inches."
+      ]
+    },
+    {
+      "id": "8310926033.normal.replace",
+      "name": "Water Bottle",
+      "dialogue": [
+        "I need a Water Bottle with capacity = 1000ml.",
+        "I found 2 matching variants.",
+        "Forget my first condition. I only need color = black."
+      ]
+    },
+    {
+      "id": "8310926033.normal.retain",
+      "name": "Water Bottle",
+      "dialogue": [
+        "I need a Water Bottle with capacity = 1000ml.",
+        "I found 2 matching variants.",
+        "Keep my first condition. I also need color = black."
+      ]
+    },
+    {
+      "id": "9924732112.normal.replace",
+      "name": "Wireless Earbuds",
+      "dialogue": [
+        "I need a Wireless Earbuds with battery life = 4 hours.",
+        "I found 4 matching variants.",
+        "Forget my first condition. I only need color = blue."
+      ]
+    },
+    {
+      "id": "9924732112.normal.retain",
+      "name": "Wireless Earbuds",
+      "dialogue": [
+        "I need a Wireless Earbuds with battery life = 4 hours.",
+        "I found 4 matching variants.",
+        "Keep my first condition. I also need color = blue."
+      ]
+    },
+    {
+      "id": "6066914160.normal.replace",
+      "name": "Wristwatch",
+      "dialogue": [
+        "I need a Wristwatch with dial color = black.",
+        "I found 3 matching variants.",
+        "Forget my first condition. I only need strap material = leather."
+      ]
+    },
+    {
+      "id": "6066914160.normal.retain",
+      "name": "Wristwatch",
+      "dialogue": [
+        "I need a Wristwatch with dial color = black.",
+        "I found 3 matching variants.",
+        "Keep my first condition. I also need strap material = leather."
+      ]
+    },
+    {
+      "id": "4635925001.normal.replace",
+      "name": "Yoga Mat",
+      "dialogue": [
+        "I need a Yoga Mat with color = blue.",
+        "I found 1 matching variants.",
+        "Forget my first condition. I only need material = PVC."
+      ]
+    },
+    {
+      "id": "4635925001.normal.retain",
+      "name": "Yoga Mat",
+      "dialogue": [
+        "I need a Yoga Mat with color = blue.",
+        "I found 1 matching variants.",
+        "Keep my first condition. I also need material = PVC."
+      ]
+    }
+  ]
+}

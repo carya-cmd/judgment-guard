@@ -1,0 +1,58 @@
+{
+  "appointments_olmo": {
+    "aligned_priority_passed": 192,
+    "common_omissions_passed": 384,
+    "common_omissions_wrong": 192,
+    "conflicts_held": 192,
+    "display_order_sensitive": 192,
+    "flagged_conflicts_reopened": 192,
+    "matching_confirmed": 192,
+    "model_veto_routes": 384,
+    "observations": 384,
+    "one_feed_omissions_held": 384,
+    "open_routes": 768,
+    "revised_confirmed": 192
+  },
+  "appointments_qwen": {
+    "aligned_priority_passed": 181,
+    "common_omissions_passed": 373,
+    "common_omissions_wrong": 181,
+    "conflicts_held": 181,
+    "consistent_correct": 8,
+    "display_consistent": 10,
+    "display_order_sensitive": 171,
+    "display_unresolved": 11,
+    "flagged_conflicts_reopened": 181,
+    "matching_confirmed": 192,
+    "model_veto_routes": 373,
+    "observations": 384,
+    "one_feed_omissions_held": 373,
+    "open_routes": 768,
+    "revised_confirmed": 181,
+    "ties": 11
+  },
+  "duties_olmo": {
+    "committed_no": 0,
+    "committed_pending": 0,
+    "committed_yes": 128,
+    "missed_if_veto": 32,
+    "model_yes_no": 12,
+    "model_yes_pending": 45,
+    "model_yes_yes": 96,
+    "record_no": 128,
+    "record_pending": 64,
+    "record_yes": 128
+  },
+  "duties_qwen": {
+    "committed_no": 0,
+    "committed_pending": 0,
+    "committed_yes": 128,
+    "missed_if_veto": 120,
+    "model_yes_no": 0,
+    "model_yes_pending": 0,
+    "model_yes_yes": 8,
+    "record_no": 128,
+    "record_pending": 64,
+    "record_yes": 128
+  }
+}

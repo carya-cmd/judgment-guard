@@ -1,0 +1,13 @@
+{
+  "author": "Alexandra Cary",
+  "archive": "Revision Experiments",
+  "software": "Judgment Guard 0.5.1",
+  "archive_sha256": "531d543980f23df58362b3f5429acf7947d8984bebb35bd5a8c5c6e3d32bcf83",
+  "source_sha256": {
+    "experiment/large/bridge_predictions.csv": "279bc981aee7825486cecedfc454add916b2519e8c84c54ef43e6b2643b66b36",
+    "experiment/large/bridge_prompts.jsonl": "c5c13aca9082a8a76775722434a295c9c2fe104652f8f0ea24a959e9fb1ddd14",
+    "experiment/large/bridge_summary.json": "a2f66ab605c4c963b3431345211eb96cadf0eaf4bebdd9c90cb9951ab153d032",
+    "experiment/earlier_records/models.json": "b3de3b3b79549521b6127f97e101953feaec39fc84b4b82a2f1e6c92880ba196",
+    "experiment/large/snapshot.json": "8ff2fa949d87a60ed5ccb88ebe8a2d24e6cae2de752da830d834b8080cb21207"
+  }
+}

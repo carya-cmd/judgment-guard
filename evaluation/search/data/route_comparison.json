@@ -1,0 +1,43 @@
+{
+  "short": {
+    "hits": 49,
+    "by_instruction": {
+      "replace": 24,
+      "retain": 25
+    },
+    "by_order": {
+      "normal": 21,
+      "swapped": 28
+    },
+    "pairs": 1,
+    "strict": 0,
+    "flips": 37,
+    "chose_a": 71,
+    "top": 178,
+    "correct_replace_lost_if_cached": 24
+  },
+  "specific": {
+    "hits": 176,
+    "by_instruction": {
+      "replace": 76,
+      "retain": 100
+    },
+    "by_order": {
+      "normal": 76,
+      "swapped": 100
+    },
+    "pairs": 76,
+    "strict": 26,
+    "flips": 24,
+    "chose_a": 76,
+    "top": 200,
+    "correct_replace_lost_if_cached": 76,
+    "single_path_agree": 1
+  },
+  "changes": {
+    "gain": 26,
+    "loss": 0,
+    "both": 0,
+    "neither": 24
+  }
+}

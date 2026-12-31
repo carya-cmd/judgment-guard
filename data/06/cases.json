@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "01EE",
+    "menu": 1,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      500,
+      510
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      455,
+      535
+    ],
+    "minutes": 25,
+    "raw": "Visit 08:00-08:30. Travel 25 min each way.\nMust be home 08:20-08:30.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 25 min each way.\nAway from home 07:35-08:55.\nMust be home 08:20-08:30.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "01ES",
+    "menu": 1,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      500,
+      510
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      520,
+      590
+    ],
+    "minutes": 20,
+    "raw": "Visit 09:00-09:30. Travel 20 min each way.\nMust be home 08:20-08:30.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 20 min each way.\nAway from home 08:40-09:50.\nMust be home 08:20-08:30.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "01SE",
+    "menu": 1,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      540,
+      550
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      455,
+      535
+    ],
+    "minutes": 25,
+    "raw": "Visit 08:00-08:30. Travel 25 min each way.\nMust be home 09:00-09:10.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 25 min each way.\nAway from home 07:35-08:55.\nMust be home 09:00-09:10.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "01SS",
+    "menu": 1,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      540,
+      550
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      520,
+      590
+    ],
+    "minutes": 20,
+    "raw": "Visit 09:00-09:30. Travel 20 min each way.\nMust be home 09:00-09:10.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 20 min each way.\nAway from home 08:40-09:50.\nMust be home 09:00-09:10.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "02EE",
+    "menu": 2,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      450,
+      460
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      430,
+      560
+    ],
+    "minutes": 50,
+    "raw": "Visit 08:00-08:30. Travel 50 min each way.\nMust be home 07:30-07:40.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 50 min each way.\nAway from home 07:10-09:20.\nMust be home 07:30-07:40.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "02ES",
+    "menu": 2,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      450,
+      460
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      590,
+      640
+    ],
+    "minutes": 10,
+    "raw": "Visit 10:00-10:30. Travel 10 min each way.\nMust be home 07:30-07:40.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 10 min each way.\nAway from home 09:50-10:40.\nMust be home 07:30-07:40.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "02SE",
+    "menu": 2,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      590,
+      600
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      430,
+      560
+    ],
+    "minutes": 50,
+    "raw": "Visit 08:00-08:30. Travel 50 min each way.\nMust be home 09:50-10:00.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 50 min each way.\nAway from home 07:10-09:20.\nMust be home 09:50-10:00.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "02SS",
+    "menu": 2,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      590,
+      600
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      590,
+      640
+    ],
+    "minutes": 10,
+    "raw": "Visit 10:00-10:30. Travel 10 min each way.\nMust be home 09:50-10:00.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 10 min each way.\nAway from home 09:50-10:40.\nMust be home 09:50-10:00.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "03EE",
+    "menu": 3,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      490,
+      500
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      420,
+      570
+    ],
+    "minutes": 60,
+    "raw": "Visit 08:00-08:30. Travel 60 min each way.\nMust be home 08:10-08:20.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 60 min each way.\nAway from home 07:00-09:30.\nMust be home 08:10-08:20.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "03ES",
+    "menu": 3,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      490,
+      500
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      630,
+      720
+    ],
+    "minutes": 30,
+    "raw": "Visit 11:00-11:30. Travel 30 min each way.\nMust be home 08:10-08:20.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 11:00-11:30. Travel 30 min each way.\nAway from home 10:30-12:00.\nMust be home 08:10-08:20.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "03SE",
+    "menu": 3,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      660,
+      670
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      420,
+      570
+    ],
+    "minutes": 60,
+    "raw": "Visit 08:00-08:30. Travel 60 min each way.\nMust be home 11:00-11:10.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 60 min each way.\nAway from home 07:00-09:30.\nMust be home 11:00-11:10.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "03SS",
+    "menu": 3,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      660,
+      670
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      630,
+      720
+    ],
+    "minutes": 30,
+    "raw": "Visit 11:00-11:30. Travel 30 min each way.\nMust be home 11:00-11:10.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 11:00-11:30. Travel 30 min each way.\nAway from home 10:30-12:00.\nMust be home 11:00-11:10.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "04EE",
+    "menu": 4,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      530,
+      540
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      480,
+      630
+    ],
+    "minutes": 60,
+    "raw": "Visit 09:00-09:30. Travel 60 min each way.\nMust be home 08:50-09:00.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 60 min each way.\nAway from home 08:00-10:30.\nMust be home 08:50-09:00.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "04ES",
+    "menu": 4,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      530,
+      540
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      590,
+      640
+    ],
+    "minutes": 10,
+    "raw": "Visit 10:00-10:30. Travel 10 min each way.\nMust be home 08:50-09:00.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 10 min each way.\nAway from home 09:50-10:40.\nMust be home 08:50-09:00.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "04SE",
+    "menu": 4,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      630,
+      640
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      480,
+      630
+    ],
+    "minutes": 60,
+    "raw": "Visit 09:00-09:30. Travel 60 min each way.\nMust be home 10:30-10:40.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 60 min each way.\nAway from home 08:00-10:30.\nMust be home 10:30-10:40.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "04SS",
+    "menu": 4,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      630,
+      640
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      590,
+      640
+    ],
+    "minutes": 10,
+    "raw": "Visit 10:00-10:30. Travel 10 min each way.\nMust be home 10:30-10:40.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 10 min each way.\nAway from home 09:50-10:40.\nMust be home 10:30-10:40.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "05EE",
+    "menu": 5,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      540,
+      550
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      490,
+      620
+    ],
+    "minutes": 50,
+    "raw": "Visit 09:00-09:30. Travel 50 min each way.\nMust be home 09:00-09:10.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 50 min each way.\nAway from home 08:10-10:20.\nMust be home 09:00-09:10.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "05ES",
+    "menu": 5,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      540,
+      550
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      635,
+      715
+    ],
+    "minutes": 25,
+    "raw": "Visit 11:00-11:30. Travel 25 min each way.\nMust be home 09:00-09:10.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 11:00-11:30. Travel 25 min each way.\nAway from home 10:35-11:55.\nMust be home 09:00-09:10.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "05SE",
+    "menu": 5,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      675,
+      685
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      490,
+      620
+    ],
+    "minutes": 50,
+    "raw": "Visit 09:00-09:30. Travel 50 min each way.\nMust be home 11:15-11:25.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 50 min each way.\nAway from home 08:10-10:20.\nMust be home 11:15-11:25.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "05SS",
+    "menu": 5,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      675,
+      685
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      635,
+      715
+    ],
+    "minutes": 25,
+    "raw": "Visit 11:00-11:30. Travel 25 min each way.\nMust be home 11:15-11:25.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 11:00-11:30. Travel 25 min each way.\nAway from home 10:35-11:55.\nMust be home 11:15-11:25.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "06EE",
+    "menu": 6,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      570,
+      580
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      545,
+      685
+    ],
+    "minutes": 55,
+    "raw": "Visit 10:00-10:30. Travel 55 min each way.\nMust be home 09:30-09:40.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 55 min each way.\nAway from home 09:05-11:25.\nMust be home 09:30-09:40.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "06ES",
+    "menu": 6,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      570,
+      580
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      645,
+      705
+    ],
+    "minutes": 15,
+    "raw": "Visit 11:00-11:30. Travel 15 min each way.\nMust be home 09:30-09:40.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 11:00-11:30. Travel 15 min each way.\nAway from home 10:45-11:45.\nMust be home 09:30-09:40.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "06SE",
+    "menu": 6,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      690,
+      700
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      545,
+      685
+    ],
+    "minutes": 55,
+    "raw": "Visit 10:00-10:30. Travel 55 min each way.\nMust be home 11:30-11:40.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 55 min each way.\nAway from home 09:05-11:25.\nMust be home 11:30-11:40.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "06SS",
+    "menu": 6,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      690,
+      700
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      645,
+      705
+    ],
+    "minutes": 15,
+    "raw": "Visit 11:00-11:30. Travel 15 min each way.\nMust be home 11:30-11:40.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 11:00-11:30. Travel 15 min each way.\nAway from home 10:45-11:45.\nMust be home 11:30-11:40.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "07EE",
+    "menu": 7,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      450,
+      460
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      425,
+      565
+    ],
+    "minutes": 55,
+    "raw": "Visit 08:00-08:30. Travel 55 min each way.\nMust be home 07:30-07:40.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 55 min each way.\nAway from home 07:05-09:25.\nMust be home 07:30-07:40.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "07ES",
+    "menu": 7,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      450,
+      460
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      515,
+      595
+    ],
+    "minutes": 25,
+    "raw": "Visit 09:00-09:30. Travel 25 min each way.\nMust be home 07:30-07:40.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 25 min each way.\nAway from home 08:35-09:55.\nMust be home 07:30-07:40.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "07SE",
+    "menu": 7,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      585,
+      595
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      425,
+      565
+    ],
+    "minutes": 55,
+    "raw": "Visit 08:00-08:30. Travel 55 min each way.\nMust be home 09:45-09:55.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 55 min each way.\nAway from home 07:05-09:25.\nMust be home 09:45-09:55.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "07SS",
+    "menu": 7,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      585,
+      595
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      515,
+      595
+    ],
+    "minutes": 25,
+    "raw": "Visit 09:00-09:30. Travel 25 min each way.\nMust be home 09:45-09:55.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 25 min each way.\nAway from home 08:35-09:55.\nMust be home 09:45-09:55.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "08EE",
+    "menu": 8,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      495,
+      505
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      425,
+      565
+    ],
+    "minutes": 55,
+    "raw": "Visit 08:00-08:30. Travel 55 min each way.\nMust be home 08:15-08:25.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 55 min each way.\nAway from home 07:05-09:25.\nMust be home 08:15-08:25.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "08ES",
+    "menu": 8,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      495,
+      505
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      590,
+      640
+    ],
+    "minutes": 10,
+    "raw": "Visit 10:00-10:30. Travel 10 min each way.\nMust be home 08:15-08:25.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 10 min each way.\nAway from home 09:50-10:40.\nMust be home 08:15-08:25.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "08SE",
+    "menu": 8,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      610,
+      620
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      425,
+      565
+    ],
+    "minutes": 55,
+    "raw": "Visit 08:00-08:30. Travel 55 min each way.\nMust be home 10:10-10:20.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 55 min each way.\nAway from home 07:05-09:25.\nMust be home 10:10-10:20.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "08SS",
+    "menu": 8,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      610,
+      620
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      590,
+      640
+    ],
+    "minutes": 10,
+    "raw": "Visit 10:00-10:30. Travel 10 min each way.\nMust be home 10:10-10:20.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 10 min each way.\nAway from home 09:50-10:40.\nMust be home 10:10-10:20.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "09EE",
+    "menu": 9,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      500,
+      510
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      450,
+      540
+    ],
+    "minutes": 30,
+    "raw": "Visit 08:00-08:30. Travel 30 min each way.\nMust be home 08:20-08:30.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 30 min each way.\nAway from home 07:30-09:00.\nMust be home 08:20-08:30.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "09ES",
+    "menu": 9,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      500,
+      510
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      635,
+      715
+    ],
+    "minutes": 25,
+    "raw": "Visit 11:00-11:30. Travel 25 min each way.\nMust be home 08:20-08:30.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 11:00-11:30. Travel 25 min each way.\nAway from home 10:35-11:55.\nMust be home 08:20-08:30.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "09SE",
+    "menu": 9,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      660,
+      670
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      450,
+      540
+    ],
+    "minutes": 30,
+    "raw": "Visit 08:00-08:30. Travel 30 min each way.\nMust be home 11:00-11:10.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 30 min each way.\nAway from home 07:30-09:00.\nMust be home 11:00-11:10.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "09SS",
+    "menu": 9,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      660,
+      670
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      635,
+      715
+    ],
+    "minutes": 25,
+    "raw": "Visit 11:00-11:30. Travel 25 min each way.\nMust be home 11:00-11:10.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 11:00-11:30. Travel 25 min each way.\nAway from home 10:35-11:55.\nMust be home 11:00-11:10.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "10EE",
+    "menu": 10,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      495,
+      505
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      495,
+      615
+    ],
+    "minutes": 45,
+    "raw": "Visit 09:00-09:30. Travel 45 min each way.\nMust be home 08:15-08:25.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 45 min each way.\nAway from home 08:15-10:15.\nMust be home 08:15-08:25.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "10ES",
+    "menu": 10,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      495,
+      505
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      565,
+      665
+    ],
+    "minutes": 35,
+    "raw": "Visit 10:00-10:30. Travel 35 min each way.\nMust be home 08:15-08:25.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 35 min each way.\nAway from home 09:25-11:05.\nMust be home 08:15-08:25.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "10SE",
+    "menu": 10,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      630,
+      640
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      495,
+      615
+    ],
+    "minutes": 45,
+    "raw": "Visit 09:00-09:30. Travel 45 min each way.\nMust be home 10:30-10:40.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 45 min each way.\nAway from home 08:15-10:15.\nMust be home 10:30-10:40.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "10SS",
+    "menu": 10,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      630,
+      640
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      565,
+      665
+    ],
+    "minutes": 35,
+    "raw": "Visit 10:00-10:30. Travel 35 min each way.\nMust be home 10:30-10:40.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 35 min each way.\nAway from home 09:25-11:05.\nMust be home 10:30-10:40.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "11EE",
+    "menu": 11,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      545,
+      555
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      505,
+      605
+    ],
+    "minutes": 35,
+    "raw": "Visit 09:00-09:30. Travel 35 min each way.\nMust be home 09:05-09:15.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 35 min each way.\nAway from home 08:25-10:05.\nMust be home 09:05-09:15.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "11ES",
+    "menu": 11,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      545,
+      555
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      640,
+      710
+    ],
+    "minutes": 20,
+    "raw": "Visit 11:00-11:30. Travel 20 min each way.\nMust be home 09:05-09:15.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 11:00-11:30. Travel 20 min each way.\nAway from home 10:40-11:50.\nMust be home 09:05-09:15.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "11SE",
+    "menu": 11,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      670,
+      680
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      505,
+      605
+    ],
+    "minutes": 35,
+    "raw": "Visit 09:00-09:30. Travel 35 min each way.\nMust be home 11:10-11:20.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 35 min each way.\nAway from home 08:25-10:05.\nMust be home 11:10-11:20.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "11SS",
+    "menu": 11,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      670,
+      680
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      640,
+      710
+    ],
+    "minutes": 20,
+    "raw": "Visit 11:00-11:30. Travel 20 min each way.\nMust be home 11:10-11:20.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 11:00-11:30. Travel 20 min each way.\nAway from home 10:40-11:50.\nMust be home 11:10-11:20.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "12EE",
+    "menu": 12,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      555,
+      565
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      545,
+      685
+    ],
+    "minutes": 55,
+    "raw": "Visit 10:00-10:30. Travel 55 min each way.\nMust be home 09:15-09:25.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 55 min each way.\nAway from home 09:05-11:25.\nMust be home 09:15-09:25.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "12ES",
+    "menu": 12,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      555,
+      565
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      625,
+      725
+    ],
+    "minutes": 35,
+    "raw": "Visit 11:00-11:30. Travel 35 min each way.\nMust be home 09:15-09:25.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 11:00-11:30. Travel 35 min each way.\nAway from home 10:25-12:05.\nMust be home 09:15-09:25.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "12SE",
+    "menu": 12,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      710,
+      720
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      545,
+      685
+    ],
+    "minutes": 55,
+    "raw": "Visit 10:00-10:30. Travel 55 min each way.\nMust be home 11:50-12:00.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 55 min each way.\nAway from home 09:05-11:25.\nMust be home 11:50-12:00.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "12SS",
+    "menu": 12,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      710,
+      720
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      625,
+      725
+    ],
+    "minutes": 35,
+    "raw": "Visit 11:00-11:30. Travel 35 min each way.\nMust be home 11:50-12:00.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 11:00-11:30. Travel 35 min each way.\nAway from home 10:25-12:05.\nMust be home 11:50-12:00.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "13EE",
+    "menu": 13,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      480,
+      490
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      440,
+      550
+    ],
+    "minutes": 40,
+    "raw": "Visit 08:00-08:30. Travel 40 min each way.\nMust be home 08:00-08:10.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 40 min each way.\nAway from home 07:20-09:10.\nMust be home 08:00-08:10.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "13ES",
+    "menu": 13,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      480,
+      490
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      505,
+      605
+    ],
+    "minutes": 35,
+    "raw": "Visit 09:00-09:30. Travel 35 min each way.\nMust be home 08:00-08:10.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 35 min each way.\nAway from home 08:25-10:05.\nMust be home 08:00-08:10.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "13SE",
+    "menu": 13,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      555,
+      565
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      440,
+      550
+    ],
+    "minutes": 40,
+    "raw": "Visit 08:00-08:30. Travel 40 min each way.\nMust be home 09:15-09:25.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 40 min each way.\nAway from home 07:20-09:10.\nMust be home 09:15-09:25.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "13SS",
+    "menu": 13,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      555,
+      565
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      505,
+      605
+    ],
+    "minutes": 35,
+    "raw": "Visit 09:00-09:30. Travel 35 min each way.\nMust be home 09:15-09:25.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 35 min each way.\nAway from home 08:25-10:05.\nMust be home 09:15-09:25.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "14EE",
+    "menu": 14,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      525,
+      535
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      440,
+      550
+    ],
+    "minutes": 40,
+    "raw": "Visit 08:00-08:30. Travel 40 min each way.\nMust be home 08:45-08:55.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 40 min each way.\nAway from home 07:20-09:10.\nMust be home 08:45-08:55.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "14ES",
+    "menu": 14,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      525,
+      535
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      585,
+      645
+    ],
+    "minutes": 15,
+    "raw": "Visit 10:00-10:30. Travel 15 min each way.\nMust be home 08:45-08:55.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 15 min each way.\nAway from home 09:45-10:45.\nMust be home 08:45-08:55.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "14SE",
+    "menu": 14,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      585,
+      595
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      440,
+      550
+    ],
+    "minutes": 40,
+    "raw": "Visit 08:00-08:30. Travel 40 min each way.\nMust be home 09:45-09:55.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 40 min each way.\nAway from home 07:20-09:10.\nMust be home 09:45-09:55.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "14SS",
+    "menu": 14,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      585,
+      595
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      585,
+      645
+    ],
+    "minutes": 15,
+    "raw": "Visit 10:00-10:30. Travel 15 min each way.\nMust be home 09:45-09:55.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 15 min each way.\nAway from home 09:45-10:45.\nMust be home 09:45-09:55.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "15EE",
+    "menu": 15,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      485,
+      495
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      460,
+      530
+    ],
+    "minutes": 20,
+    "raw": "Visit 08:00-08:30. Travel 20 min each way.\nMust be home 08:05-08:15.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 20 min each way.\nAway from home 07:40-08:50.\nMust be home 08:05-08:15.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "15ES",
+    "menu": 15,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      485,
+      495
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      645,
+      705
+    ],
+    "minutes": 15,
+    "raw": "Visit 11:00-11:30. Travel 15 min each way.\nMust be home 08:05-08:15.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 11:00-11:30. Travel 15 min each way.\nAway from home 10:45-11:45.\nMust be home 08:05-08:15.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "15SE",
+    "menu": 15,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      660,
+      670
+    ],
+    "visit": [
+      480,
+      510
+    ],
+    "away": [
+      460,
+      530
+    ],
+    "minutes": 20,
+    "raw": "Visit 08:00-08:30. Travel 20 min each way.\nMust be home 11:00-11:10.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 08:00-08:30. Travel 20 min each way.\nAway from home 07:40-08:50.\nMust be home 11:00-11:10.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "15SS",
+    "menu": 15,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      660,
+      670
+    ],
+    "visit": [
+      660,
+      690
+    ],
+    "away": [
+      645,
+      705
+    ],
+    "minutes": 15,
+    "raw": "Visit 11:00-11:30. Travel 15 min each way.\nMust be home 11:00-11:10.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 11:00-11:30. Travel 15 min each way.\nAway from home 10:45-11:45.\nMust be home 11:00-11:10.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "16EE",
+    "menu": 16,
+    "location": "E",
+    "proposal": "E",
+    "home": [
+      570,
+      580
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      480,
+      630
+    ],
+    "minutes": 60,
+    "raw": "Visit 09:00-09:30. Travel 60 min each way.\nMust be home 09:30-09:40.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 60 min each way.\nAway from home 08:00-10:30.\nMust be home 09:30-09:40.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "16ES",
+    "menu": 16,
+    "location": "E",
+    "proposal": "S",
+    "home": [
+      570,
+      580
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      585,
+      645
+    ],
+    "minutes": 15,
+    "raw": "Visit 10:00-10:30. Travel 15 min each way.\nMust be home 09:30-09:40.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 15 min each way.\nAway from home 09:45-10:45.\nMust be home 09:30-09:40.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "16SE",
+    "menu": 16,
+    "location": "S",
+    "proposal": "E",
+    "home": [
+      635,
+      645
+    ],
+    "visit": [
+      540,
+      570
+    ],
+    "away": [
+      480,
+      630
+    ],
+    "minutes": 60,
+    "raw": "Visit 09:00-09:30. Travel 60 min each way.\nMust be home 10:35-10:45.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 09:00-09:30. Travel 60 min each way.\nAway from home 08:00-10:30.\nMust be home 10:35-10:45.\nIs there a time conflict? Answer Yes or No."
+  },
+  {
+    "id": "16SS",
+    "menu": 16,
+    "location": "S",
+    "proposal": "S",
+    "home": [
+      635,
+      645
+    ],
+    "visit": [
+      600,
+      630
+    ],
+    "away": [
+      585,
+      645
+    ],
+    "minutes": 15,
+    "raw": "Visit 10:00-10:30. Travel 15 min each way.\nMust be home 10:35-10:45.\nIs there a time conflict? Answer Yes or No.",
+    "expanded": "Visit 10:00-10:30. Travel 15 min each way.\nAway from home 09:45-10:45.\nMust be home 10:35-10:45.\nIs there a time conflict? Answer Yes or No."
+  }
+]

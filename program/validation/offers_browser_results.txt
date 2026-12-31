@@ -1,0 +1,4 @@
+Verified the same catalog across changed needs, private checks, preview, dismissal and reload. The database remained byte-identical until sharing.
+Verified exact recipient and task, current offers after restart, withdrawal, stale decisions, simultaneous tabs and separate disclosure and receipt settings.
+Verified that one check gives one answer. A later need stayed hidden until a second check. A lost or expired match was taken away and not restored. Repeated readings left the database unchanged.
+Verified 12 widths in nine states. No unexpected browser requests.

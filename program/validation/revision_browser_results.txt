@@ -1,0 +1,2 @@
+Revision guide matched the SDK on all 1250 previews. Both rules, adoption, withdrawal, disputes, resolution, undo, new questions and reload passed.
+Verified 12 widths in five states, keyboard, touch, offline export and fonts. No unexpected browser requests.

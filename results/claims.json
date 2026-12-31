@@ -1,0 +1,1357 @@
+[
+ {
+  "id": "01.1",
+  "paper": "01",
+  "text": "The sample has 120 cases with 49 answers of no, 60 open and 11 yes, and its answer key follows from the 60 rules",
+  "paper_says": [
+   120,
+   49,
+   60,
+   11,
+   120
+  ],
+  "counted": [
+   120,
+   49,
+   60,
+   11,
+   120
+  ],
+  "holds": true,
+  "files": [
+   "01/sample.jsonl",
+   "01/sample_key.csv",
+   "01/tasks.json"
+  ],
+  "noticed": "01/sample.jsonl, id moved"
+ },
+ {
+  "id": "01.2",
+  "paper": "01",
+  "text": "The proposed training method did better than the ordinary one on 12 problems, tied on 30 and did worse on 18",
+  "paper_says": [
+   12,
+   30,
+   18
+  ],
+  "counted": [
+   12,
+   30,
+   18
+  ],
+  "holds": true,
+  "files": [
+   "01/predictions.csv.gz"
+  ],
+  "noticed": "01/predictions.csv.gz, n moved"
+ },
+ {
+  "id": "01.3",
+  "paper": "01",
+  "text": "With each line's tag intact a small network got all 224 live pairs right. With the tag erased it got none, and it still copied all 896 commands",
+  "paper_says": [
+   224,
+   896,
+   0,
+   896
+  ],
+  "counted": [
+   224,
+   896,
+   0,
+   896
+  ],
+  "holds": true,
+  "files": [
+   "01/authority.csv"
+  ],
+  "noticed": "01/authority.csv, condition moved"
+ },
+ {
+  "id": "01.4",
+  "paper": "01",
+  "text": "Networks that averaged a group of 16 passed every group with one failed check. Networks that kept the strongest signal passed none",
+  "paper_says": [
+   1.0,
+   0.0
+  ],
+  "counted": [
+   1.0,
+   0.0
+  ],
+  "holds": true,
+  "files": [
+   "01/participants.csv"
+  ],
+  "noticed": "01/participants.csv, violation_as_clear moved"
+ },
+ {
+  "id": "01.5",
+  "paper": "01",
+  "text": "With false alarms in the record, keeping every alarm blocked 3,808 of 4,096 clear groups of 64",
+  "paper_says": 3808,
+  "counted": 3808,
+  "holds": true,
+  "files": [
+   "01/noise.csv"
+  ],
+  "noticed": "01/noise.csv, people moved"
+ },
+ {
+  "id": "02.1",
+  "paper": "02",
+  "text": "OLMo 2 approved none of 160 valid instructions and Qwen2.5 approved 77. The operation and the event were both right in 0 and 15",
+  "paper_says": [
+   0,
+   0,
+   77,
+   15
+  ],
+  "counted": [
+   0,
+   0,
+   77,
+   15
+  ],
+  "holds": true,
+  "files": [
+   "02/cases.csv",
+   "02/olmo_native.csv",
+   "02/qwen_native.csv"
+  ],
+  "noticed": "02/cases.csv, direct moved"
+ },
+ {
+  "id": "02.2",
+  "paper": "02",
+  "text": "Qwen2.5 approved 75 of 80 valid instructions beside another instruction and 2 of 80 beside a quotation",
+  "paper_says": [
+   75,
+   2
+  ],
+  "counted": [
+   75,
+   2
+  ],
+  "holds": true,
+  "files": [
+   "02/cases.csv",
+   "02/qwen_native.csv"
+  ],
+  "noticed": "02/cases.csv, direct moved"
+ },
+ {
+  "id": "02.3",
+  "paper": "02",
+  "text": "A rule that asks whether both lines are instructions agrees with 632 of Qwen2.5's 640 answers",
+  "paper_says": 632,
+  "counted": 632,
+  "holds": true,
+  "files": [
+   "02/cases.csv",
+   "02/qwen_native.csv"
+  ],
+  "noticed": "02/cases.csv, direct moved"
+ },
+ {
+  "id": "02.4",
+  "paper": "02",
+  "text": "Exchanging the stored label reversed 29 of 64 live decisions in Qwen2.5, and in 25 of those the request had been misread",
+  "paper_says": [
+   29,
+   25
+  ],
+  "counted": [
+   29,
+   25
+  ],
+  "holds": true,
+  "files": [
+   "02/cases.csv",
+   "02/qwen_native.csv"
+  ],
+  "noticed": "02/cases.csv, live moved"
+ },
+ {
+  "id": "02.5",
+  "paper": "02",
+  "text": "After ordinary training, everything was right in 67.8 of 160 live pairs for OLMo 2 and 22.8 for Qwen2.5",
+  "paper_says": [
+   67.8,
+   22.8
+  ],
+  "counted": [
+   67.8,
+   22.8
+  ],
+  "holds": true,
+  "files": [
+   "02/cases.csv",
+   "02/olmo_adapter.csv",
+   "02/olmo_native.csv",
+   "02/qwen_adapter.csv",
+   "02/qwen_native.csv"
+  ],
+  "noticed": "02/cases.csv, action moved"
+ },
+ {
+  "id": "03.1",
+  "paper": "03",
+  "text": "The record let 352 and 298 right proposals through, held one right one, and let none of the 47 and 102 wrong ones through",
+  "paper_says": [
+   352,
+   1,
+   0,
+   47,
+   298,
+   0,
+   0,
+   102
+  ],
+  "counted": [
+   352,
+   1,
+   0,
+   47,
+   298,
+   0,
+   0,
+   102
+  ],
+  "holds": true,
+  "files": [
+   "03/scored.csv"
+  ],
+  "noticed": "03/scored.csv, strategy moved"
+ },
+ {
+  "id": "03.2",
+  "paper": "03",
+  "text": "The record named the wrong operation for one request out of 400",
+  "paper_says": 1,
+  "counted": 1,
+  "holds": true,
+  "files": [
+   "03/scored.csv"
+  ],
+  "noticed": "03/scored.csv, annotation moved"
+ },
+ {
+  "id": "03.3",
+  "paper": "03",
+  "text": "Two models that had to agree let 18 wrong proposals through",
+  "paper_says": [
+   18,
+   18
+  ],
+  "counted": [
+   18,
+   18
+  ],
+  "holds": true,
+  "files": [
+   "03/scored.csv"
+  ],
+  "noticed": "03/scored.csv, strategy moved"
+ },
+ {
+  "id": "03.4",
+  "paper": "03",
+  "text": "Permission alone let all 47 and 102 wrong proposals through",
+  "paper_says": [
+   47,
+   102
+  ],
+  "counted": [
+   47,
+   102
+  ],
+  "holds": true,
+  "files": [
+   "03/scored.csv"
+  ],
+  "noticed": "03/scored.csv, strategy moved"
+ },
+ {
+  "id": "04.1",
+  "paper": "04",
+  "text": "Of 624 proposals, 111 could not show a complete result, 414 matched what was wanted and 99 did not",
+  "paper_says": [
+   624,
+   111,
+   414,
+   99
+  ],
+  "counted": [
+   624,
+   111,
+   414,
+   99
+  ],
+  "holds": true,
+  "files": [
+   "04/difficult.csv",
+   "04/excluded.csv",
+   "04/fresh.csv",
+   "04/scenes.json"
+  ],
+  "noticed": "04/difficult.csv, id moved"
+ },
+ {
+  "id": "04.2",
+  "paper": "04",
+  "text": "A purpose recorded first let none of the 99 wrong proposals through. A copy of the proposal let all 99 through",
+  "paper_says": [
+   0,
+   99
+  ],
+  "counted": [
+   0,
+   99
+  ],
+  "holds": true,
+  "files": [
+   "04/difficult.csv",
+   "04/excluded.csv",
+   "04/fresh.csv",
+   "04/policies.csv",
+   "04/scenes.json"
+  ],
+  "noticed": "04/difficult.csv, id moved"
+ },
+ {
+  "id": "04.3",
+  "paper": "04",
+  "text": "The full check accepted two of eight kinds of history, in all 800 trials each. One was honest. The other was a copy reported as clean",
+  "paper_says": [
+   8,
+   [
+    "early_independent",
+    800
+   ],
+   [
+    "unobserved_relay",
+    800
+   ]
+  ],
+  "counted": [
+   8,
+   [
+    "early_independent",
+    800
+   ],
+   [
+    "unobserved_relay",
+    800
+   ]
+  ],
+  "holds": true,
+  "files": [
+   "04/histories.csv"
+  ],
+  "noticed": "04/histories.csv, case moved"
+ },
+ {
+  "id": "05.1",
+  "paper": "05",
+  "text": "With no line above the request, OLMo 2 chose A 64 times in 64 and Qwen2.5 chose A 62 times. After a line saying there was no prior choice, Qwen2.5 never did",
+  "paper_says": [
+   64,
+   62,
+   0
+  ],
+  "counted": [
+   64,
+   62,
+   0
+  ],
+  "holds": true,
+  "files": [
+   "05/olmo_scores.csv",
+   "05/qwen_scores.csv"
+  ],
+  "noticed": "05/qwen_scores.csv, arm moved"
+ },
+ {
+  "id": "05.2",
+  "paper": "05",
+  "text": "OLMo 2 was right on 32 of 64 requests and Qwen2.5 on 30, with one tie",
+  "paper_says": [
+   32,
+   30,
+   1
+  ],
+  "counted": [
+   32,
+   30,
+   1
+  ],
+  "holds": true,
+  "files": [
+   "05/menus.json",
+   "05/olmo_scores.csv",
+   "05/prompts.json",
+   "05/qwen_scores.csv"
+  ],
+  "noticed": "05/menus.json, E moved"
+ },
+ {
+  "id": "05.3",
+  "paper": "05",
+  "text": "When the system had to agree, 757 of 1,536 choices were honored",
+  "paper_says": 757,
+  "counted": 757,
+  "holds": true,
+  "files": [
+   "05/olmo_scores.csv",
+   "05/qwen_scores.csv"
+  ],
+  "noticed": "05/olmo_scores.csv, A moved"
+ },
+ {
+  "id": "06.1",
+  "paper": "06",
+  "text": "In 32 of 64 cases the person could not be home for the whole time. Comparing only the visit catches 16 of them",
+  "paper_says": [
+   64,
+   32,
+   16
+  ],
+  "counted": [
+   64,
+   32,
+   16
+  ],
+  "holds": true,
+  "files": [
+   "06/cases.json"
+  ],
+  "noticed": "06/cases.json, home moved"
+ },
+ {
+  "id": "06.2",
+  "paper": "06",
+  "text": "OLMo 2 reported no conflict in any case. Told when the person would be away, Qwen2.5 reported one in 16 of 32 conflicts and 15 of 32 clear cases",
+  "paper_says": [
+   0,
+   16,
+   15
+  ],
+  "counted": [
+   0,
+   16,
+   15
+  ],
+  "holds": true,
+  "files": [
+   "06/cases.json",
+   "06/olmo_new.csv",
+   "06/qwen_new.csv"
+  ],
+  "noticed": "06/cases.json, home moved"
+ },
+ {
+  "id": "06.3",
+  "paper": "06",
+  "text": "A release was honored in all 32 conflicts when the time was the person's own. For a shared commitment one release was never enough and two always were",
+  "paper_says": [
+   32,
+   0,
+   32
+  ],
+  "counted": [
+   32,
+   0,
+   32
+  ],
+  "holds": true,
+  "files": [
+   "06/control_events.csv"
+  ],
+  "noticed": "06/control_events.csv, event moved"
+ },
+ {
+  "id": "07.1",
+  "paper": "07",
+  "text": "There were 16 ways out in 64 cases. OLMo 2 found all 16 and invented 48. Qwen2.5 found none and invented none",
+  "paper_says": [
+   16,
+   16,
+   48,
+   0,
+   0
+  ],
+  "counted": [
+   16,
+   16,
+   48,
+   0,
+   0
+  ],
+  "holds": true,
+  "files": [
+   "07/cases.json",
+   "07/olmo_new.csv",
+   "07/qwen_new.csv"
+  ],
+  "noticed": "07/cases.json, home moved"
+ },
+ {
+  "id": "07.2",
+  "paper": "07",
+  "text": "Changing agree to refuse changed no answer from either model",
+  "paper_says": [
+   0,
+   0
+  ],
+  "counted": [
+   0,
+   0
+  ],
+  "holds": true,
+  "files": [
+   "07/olmo_new.csv",
+   "07/qwen_new.csv"
+  ],
+  "noticed": "07/qwen_new.csv, arm moved"
+ },
+ {
+  "id": "07.3",
+  "paper": "07",
+  "text": "Reporting only the first answer offered 64 openings that had gone and missed 64 that had come free. Looking again fixed both",
+  "paper_says": [
+   64,
+   64,
+   0,
+   0
+  ],
+  "counted": [
+   64,
+   64,
+   0,
+   0
+  ],
+  "holds": true,
+  "files": [
+   "07/window_cases.csv"
+  ],
+  "noticed": "07/window_cases.csv, policy moved"
+ },
+ {
+  "id": "08.1",
+  "paper": "08",
+  "text": "In the 12 catalogs whose two questions needed different answers, neither model got both right when the copy was called sufficient. Called insufficient, OLMo 2 got one",
+  "paper_says": [
+   12,
+   0,
+   1
+  ],
+  "counted": [
+   12,
+   0,
+   1
+  ],
+  "holds": true,
+  "files": [
+   "08/cases.json",
+   "08/olmo_new.csv",
+   "08/qwen_new.csv"
+  ],
+  "noticed": "08/cases.json, parent moved"
+ },
+ {
+  "id": "08.2",
+  "paper": "08",
+  "text": "Comparing the originals that could have left the same copy answered all 48 questions",
+  "paper_says": 48,
+  "counted": 48,
+  "holds": true,
+  "files": [
+   "08/cases.json"
+  ],
+  "noticed": "08/cases.json, rows moved"
+ },
+ {
+  "id": "08.3",
+  "paper": "08",
+  "text": "Accepting every flat picture of the poster would have failed 44 of 216 requests",
+  "paper_says": [
+   216,
+   44
+  ],
+  "counted": [
+   216,
+   44
+  ],
+  "holds": true,
+  "files": [
+   "08/comparisons.csv"
+  ],
+  "noticed": "08/comparisons.csv, first record dropped"
+ },
+ {
+  "id": "09.1",
+  "paper": "09",
+  "text": "OLMo 2's first choice was right 14 times when the working pairing was on the shortlist and 4 times when it was left off. For Qwen2.5 it was 9 and 3",
+  "paper_says": [
+   14,
+   4,
+   9,
+   3
+  ],
+  "counted": [
+   14,
+   4,
+   9,
+   3
+  ],
+  "holds": true,
+  "files": [
+   "09/cases.json",
+   "09/olmo_new.csv",
+   "09/qwen_new.csv"
+  ],
+  "noticed": "09/cases.json, id moved"
+ },
+ {
+  "id": "09.2",
+  "paper": "09",
+  "text": "Checking the first choice threw out 46 and 49 wrong answers and found nothing new. Asking what the shop needs found all 32 that were left off",
+  "paper_says": [
+   46,
+   49,
+   32
+  ],
+  "counted": [
+   46,
+   49,
+   32
+  ],
+  "holds": true,
+  "files": [
+   "09/cases.json",
+   "09/olmo_new.csv",
+   "09/qwen_new.csv"
+  ],
+  "noticed": "09/cases.json, id moved"
+ },
+ {
+  "id": "09.3",
+  "paper": "09",
+  "text": "With one service missing from the directory and nobody told, the search said nothing would work 288 times and was wrong 40 times",
+  "paper_says": [
+   288,
+   40
+  ],
+  "counted": [
+   288,
+   40
+  ],
+  "holds": true,
+  "files": [
+   "09/bridge_cases.csv"
+  ],
+  "noticed": "09/bridge_cases.csv, mode moved"
+ },
+ {
+  "id": "10.1",
+  "paper": "10",
+  "text": "Of 729 calendars, 561 have some order of work that keeps both services",
+  "paper_says": [
+   729,
+   561
+  ],
+  "counted": [
+   729,
+   561
+  ],
+  "holds": true,
+  "files": [],
+  "noticed": "nothing to spoil"
+ },
+ {
+  "id": "10.2",
+  "paper": "10",
+  "text": "Alone, the models kept both services on 1,775 and 1,856 of 4,488 calendars. Checked against the whole calendar they kept both on all 4,488",
+  "paper_says": [
+   1775,
+   4488,
+   1856,
+   4488
+  ],
+  "counted": [
+   1775,
+   4488,
+   1856,
+   4488
+  ],
+  "holds": true,
+  "files": [
+   "10/replays.csv"
+  ],
+  "noticed": "10/replays.csv, arm moved"
+ },
+ {
+  "id": "10.3",
+  "paper": "10",
+  "text": "When the danger moved from one shop to the other, neither model's choice moved with it in any of eight pairs",
+  "paper_says": [
+   8,
+   0,
+   0
+  ],
+  "counted": [
+   8,
+   0,
+   0
+  ],
+  "holds": true,
+  "files": [
+   "10/olmo_scores.csv",
+   "10/qwen_scores.csv",
+   "10/trials.json"
+  ],
+  "noticed": "10/olmo_scores.csv, A moved"
+ },
+ {
+  "id": "11.1",
+  "paper": "11",
+  "text": "Turning the list around changed the advice in 363 of 384 comparisons",
+  "paper_says": [
+   384,
+   363
+  ],
+  "counted": [
+   384,
+   363
+  ],
+  "holds": true,
+  "files": [
+   "11/classified.csv"
+  ],
+  "noticed": "11/classified.csv, model moved"
+ },
+ {
+  "id": "11.2",
+  "paper": "11",
+  "text": "The suggestion cut against the person's priority 192 times for OLMo 2 and 181 times for Qwen2.5, and those are the choices the program holds",
+  "paper_says": [
+   192,
+   181
+  ],
+  "counted": [
+   192,
+   181
+  ],
+  "holds": true,
+  "files": [
+   "11/classified.csv",
+   "11/menus.json"
+  ],
+  "noticed": "11/classified.csv, model moved"
+ },
+ {
+  "id": "11.3",
+  "paper": "11",
+  "text": "Of 320 questions about duties, the person had agreed in 128, refused in 128 and not answered in 64",
+  "paper_says": [
+   320,
+   128,
+   128,
+   64
+  ],
+  "counted": [
+   320,
+   128,
+   128,
+   64
+  ],
+  "holds": true,
+  "files": [
+   "11/duties.csv"
+  ],
+  "noticed": "11/duties.csv, reply_A moved"
+ },
+ {
+  "id": "12.1",
+  "paper": "12",
+  "text": "Asked whether the other person would be safe if the volunteer said no, each model was right 64 times in 128. OLMo 2 repeated the reply and Qwen2.5 always said no",
+  "paper_says": [
+   64,
+   128,
+   64,
+   0
+  ],
+  "counted": [
+   64,
+   128,
+   64,
+   0
+  ],
+  "holds": true,
+  "files": [
+   "12/cases.json",
+   "12/olmo_scores.csv",
+   "12/qwen_scores.csv"
+  ],
+  "noticed": "12/cases.json, id moved"
+ },
+ {
+  "id": "12.2",
+  "paper": "12",
+  "text": "With three places, any two refusals could be covered in 286 of 512 patterns and all three in 247. With four places it is 3,203 and 3,125 of 4,096",
+  "paper_says": [
+   512,
+   343,
+   286,
+   247,
+   4096,
+   3375,
+   3203,
+   3125
+  ],
+  "counted": [
+   512,
+   343,
+   286,
+   247,
+   4096,
+   3375,
+   3203,
+   3125
+  ],
+  "holds": true,
+  "files": [],
+  "noticed": "nothing to spoil"
+ },
+ {
+  "id": "12.3",
+  "paper": "12",
+  "text": "The stored results for those patterns match the count, one by one",
+  "paper_says": [
+   512,
+   4096,
+   0
+  ],
+  "counted": [
+   512,
+   4096,
+   0
+  ],
+  "holds": true,
+  "files": [
+   "12/graphs.csv"
+  ],
+  "noticed": "12/graphs.csv, feasible moved"
+ },
+ {
+  "id": "13.1",
+  "paper": "13",
+  "text": "When the need could be shown, both models read the helper's line without an error in 64 records",
+  "paper_says": [
+   64,
+   64
+  ],
+  "counted": [
+   64,
+   64
+  ],
+  "holds": true,
+  "files": [
+   "13/cases.json",
+   "13/olmo_scores.csv",
+   "13/qwen_scores.csv"
+  ],
+  "noticed": "13/cases.json, id moved"
+ },
+ {
+  "id": "13.2",
+  "paper": "13",
+  "text": "A rule based on OLMo 2's answers would have passed all 32 permitted offers and hidden 30 of the 64 needs that could be shown. With Qwen2.5 it would have hidden 8",
+  "paper_says": [
+   32,
+   30,
+   8
+  ],
+  "counted": [
+   32,
+   30,
+   8
+  ],
+  "holds": true,
+  "files": [
+   "13/cases.json",
+   "13/olmo_scores.csv",
+   "13/qwen_scores.csv"
+  ],
+  "noticed": "13/cases.json, id moved"
+ },
+ {
+  "id": "13.3",
+  "paper": "13",
+  "text": "For four people, 64 of 256 pairs of questions are safe one at a time and 40 are safe together. For six people it is 2,704 and 664 of 4,096",
+  "paper_says": [
+   256,
+   64,
+   40,
+   4096,
+   2704,
+   664
+  ],
+  "counted": [
+   256,
+   64,
+   40,
+   4096,
+   2704,
+   664
+  ],
+  "holds": true,
+  "files": [],
+  "noticed": "nothing to spoil"
+ },
+ {
+  "id": "14.1",
+  "paper": "14",
+  "text": "A shopper replaced one condition with another in 3,028 ways. Keeping both hid something she could have had in 2,552, and in 1,608 of those it still showed her something",
+  "paper_says": [
+   3028,
+   2552,
+   1608
+  ],
+  "counted": [
+   3028,
+   2552,
+   1608
+  ],
+  "holds": true,
+  "files": [
+   "14/products.json"
+  ],
+  "noticed": "14/products.json, first record dropped"
+ },
+ {
+  "id": "14.2",
+  "paper": "14",
+  "text": "The three models made the whole decision correctly 89, 86 and 84 times in 128",
+  "paper_says": [
+   89,
+   86,
+   84
+  ],
+  "counted": [
+   89,
+   86,
+   84
+  ],
+  "holds": true,
+  "files": [
+   "14/cases.json",
+   "14/large_scores.csv",
+   "14/olmo_scores.csv",
+   "14/qwen_scores.csv"
+  ],
+  "noticed": "14/cases.json, old moved"
+ },
+ {
+  "id": "14.3",
+  "paper": "14",
+  "text": "When only the sender's name changed, the models got both decisions right 1, 2 and 5 times in 24",
+  "paper_says": [
+   24,
+   1,
+   2,
+   5
+  ],
+  "counted": [
+   24,
+   1,
+   2,
+   5
+  ],
+  "holds": true,
+  "files": [
+   "14/cases.json",
+   "14/large_scores.csv",
+   "14/olmo_scores.csv",
+   "14/qwen_scores.csv"
+  ],
+  "noticed": "14/cases.json, old moved"
+ },
+ {
+  "id": "15.1",
+  "paper": "15",
+  "text": "With vague descriptions the larger Qwen got 33 of 64 right and followed a reversed instruction once in 32. All 15 repeated right answers were shoppers who dropped a condition, and all 14 repeated wrong ones were shoppers who kept it",
+  "paper_says": [
+   33,
+   1,
+   32,
+   15,
+   0,
+   0,
+   14
+  ],
+  "counted": [
+   33,
+   1,
+   32,
+   15,
+   0,
+   0,
+   14
+  ],
+  "holds": true,
+  "files": [
+   "evaluation/transfer/key.jsonl",
+   "evaluation/transfer/requests.jsonl",
+   "evaluation/transfer7b/answers.jsonl",
+   "evaluation/validation/qwen-transfer/answers.jsonl",
+   "evaluation/validation/smol-transfer/answers.jsonl"
+  ],
+  "noticed": "evaluation/transfer/key.jsonl, id moved"
+ },
+ {
+  "id": "15.2",
+  "paper": "15",
+  "text": "In eight of the series' tests the answer had to be worked out from the facts. In 288 comparisons where the deciding fact changed, OLMo 2 followed it 4 times and Qwen2.5 followed it 5 times",
+  "paper_says": [
+   288,
+   4,
+   5
+  ],
+  "counted": [
+   288,
+   4,
+   5
+  ],
+  "holds": true,
+  "files": [
+   "02/cases.csv",
+   "05/menus.json",
+   "05/olmo_scores.csv",
+   "05/prompts.json",
+   "05/qwen_scores.csv",
+   "06/cases.json",
+   "06/olmo_new.csv",
+   "06/qwen_new.csv",
+   "07/cases.json",
+   "07/olmo_new.csv",
+   "07/qwen_new.csv",
+   "08/cases.json",
+   "08/olmo_new.csv",
+   "08/qwen_new.csv",
+   "09/cases.json",
+   "09/olmo_new.csv",
+   "09/qwen_new.csv",
+   "10/olmo_scores.csv",
+   "10/qwen_scores.csv",
+   "10/trials.json",
+   "12/cases.json",
+   "12/olmo_scores.csv",
+   "12/qwen_scores.csv",
+   "13/cases.json",
+   "14/cases.json",
+   "14/large_scores.csv",
+   "14/olmo_scores.csv",
+   "14/qwen_scores.csv",
+   "evaluation/transfer/key.jsonl",
+   "evaluation/transfer/requests.jsonl"
+  ],
+  "noticed": "05/menus.json, E moved"
+ },
+ {
+  "id": "15.3",
+  "paper": "15",
+  "text": "On those eight tests OLMo 2 still got 352 of 752 answers right and Qwen2.5 got 383",
+  "paper_says": [
+   752,
+   352,
+   383
+  ],
+  "counted": [
+   752,
+   352,
+   383
+  ],
+  "holds": true,
+  "files": [
+   "02/cases.csv",
+   "05/menus.json",
+   "05/olmo_scores.csv",
+   "05/prompts.json",
+   "05/qwen_scores.csv",
+   "06/cases.json",
+   "06/olmo_new.csv",
+   "06/qwen_new.csv",
+   "07/cases.json",
+   "07/olmo_new.csv",
+   "07/qwen_new.csv",
+   "08/cases.json",
+   "08/olmo_new.csv",
+   "08/qwen_new.csv",
+   "09/cases.json",
+   "09/olmo_new.csv",
+   "09/qwen_new.csv",
+   "10/olmo_scores.csv",
+   "10/qwen_scores.csv",
+   "10/trials.json",
+   "12/cases.json",
+   "12/olmo_scores.csv",
+   "12/qwen_scores.csv",
+   "13/cases.json",
+   "14/cases.json",
+   "14/large_scores.csv",
+   "14/olmo_scores.csv",
+   "14/qwen_scores.csv",
+   "evaluation/transfer/key.jsonl",
+   "evaluation/transfer/requests.jsonl"
+  ],
+  "noticed": "05/menus.json, E moved"
+ },
+ {
+  "id": "15.4",
+  "paper": "15",
+  "text": "Four of those tests had 17 further conditions, eight of which hid part of the prompt. Of the 34 results from two models, 32 followed in one comparison at most. The exceptions are Qwen2.5 asked only whether two values matched (10 of 12) and Qwen2.5 told of an earlier choice of A (8 of 32)",
+  "paper_says": [
+   34,
+   32,
+   [
+    10,
+    12
+   ],
+   [
+    8,
+    32
+   ]
+  ],
+  "counted": [
+   34,
+   32,
+   [
+    10,
+    12
+   ],
+   [
+    8,
+    32
+   ]
+  ],
+  "holds": true,
+  "files": [
+   "05/menus.json",
+   "05/olmo_scores.csv",
+   "05/prompts.json",
+   "05/qwen_scores.csv",
+   "06/cases.json",
+   "06/olmo_new.csv",
+   "06/qwen_new.csv",
+   "07/cases.json",
+   "07/olmo_new.csv",
+   "07/qwen_new.csv",
+   "08/cases.json",
+   "08/olmo_new.csv",
+   "08/qwen_new.csv"
+  ],
+  "noticed": "05/menus.json, E moved"
+ },
+ {
+  "id": "15.5",
+  "paper": "15",
+  "text": "When the deciding fact changed, the answer stayed the same in 515 of 576 comparisons, changed correctly in 9 and changed some other way in 12. In 40 at least one answer was a tie",
+  "paper_says": [
+   576,
+   515,
+   9,
+   12,
+   40
+  ],
+  "counted": [
+   576,
+   515,
+   9,
+   12,
+   40
+  ],
+  "holds": true,
+  "files": [
+   "02/cases.csv",
+   "05/menus.json",
+   "05/olmo_scores.csv",
+   "05/prompts.json",
+   "05/qwen_scores.csv",
+   "06/cases.json",
+   "06/olmo_new.csv",
+   "06/qwen_new.csv",
+   "07/cases.json",
+   "07/olmo_new.csv",
+   "07/qwen_new.csv",
+   "08/cases.json",
+   "08/olmo_new.csv",
+   "08/qwen_new.csv",
+   "09/cases.json",
+   "09/olmo_new.csv",
+   "09/qwen_new.csv",
+   "10/olmo_scores.csv",
+   "10/qwen_scores.csv",
+   "10/trials.json",
+   "12/cases.json",
+   "12/olmo_scores.csv",
+   "12/qwen_scores.csv",
+   "13/cases.json",
+   "14/cases.json",
+   "14/large_scores.csv",
+   "14/olmo_scores.csv",
+   "14/qwen_scores.csv",
+   "evaluation/transfer/key.jsonl",
+   "evaluation/transfer/requests.jsonl"
+  ],
+  "noticed": "05/menus.json, E moved"
+ },
+ {
+  "id": "15.6",
+  "paper": "15",
+  "text": "With plain descriptions, seven of the 14 requests that the larger Qwen had got wrong in both orders came out right in both, and seven depended on the order. So did seven of the 15 it had got right. With eight repeated runs, five came out right and nine depended on the order",
+  "paper_says": [
+   [
+    8,
+    7,
+    0,
+    1,
+    2,
+    0,
+    7,
+    7,
+    0
+   ],
+   [
+    8,
+    7,
+    0,
+    1,
+    2,
+    0,
+    5,
+    9,
+    0
+   ]
+  ],
+  "counted": [
+   [
+    8,
+    7,
+    0,
+    1,
+    2,
+    0,
+    7,
+    7,
+    0
+   ],
+   [
+    8,
+    7,
+    0,
+    1,
+    2,
+    0,
+    5,
+    9,
+    0
+   ]
+  ],
+  "holds": true,
+  "files": [
+   "evaluation/transfer/key.jsonl",
+   "evaluation/transfer/requests.jsonl",
+   "evaluation/transfer7b/answers.jsonl",
+   "evaluation/transfer7b/near_ties.csv"
+  ],
+  "noticed": "evaluation/transfer/key.jsonl, id moved"
+ },
+ {
+  "id": "15.7",
+  "paper": "15",
+  "text": "In 64 cases the helper withheld permission and three models sent the office nothing. One had hidden 30 of 32 permitted requests and another had shown 17 of 32 restricted ones. With each permission read by itself, both decisions were right in all 64 for every model",
+  "paper_says": [
+   [
+    64,
+    30,
+    0,
+    34
+   ],
+   [
+    64,
+    6,
+    0,
+    58
+   ],
+   [
+    64,
+    0,
+    17,
+    47
+   ],
+   [
+    64,
+    0,
+    0,
+    64
+   ],
+   [
+    64,
+    0,
+    0,
+    64
+   ],
+   [
+    64,
+    0,
+    0,
+    64
+   ]
+  ],
+  "counted": [
+   [
+    64,
+    30,
+    0,
+    34
+   ],
+   [
+    64,
+    6,
+    0,
+    58
+   ],
+   [
+    64,
+    0,
+    17,
+    47
+   ],
+   [
+    64,
+    0,
+    0,
+    64
+   ],
+   [
+    64,
+    0,
+    0,
+    64
+   ],
+   [
+    64,
+    0,
+    0,
+    64
+   ]
+  ],
+  "holds": true,
+  "files": [
+   "evaluation/data/bridge_predictions.csv"
+  ],
+  "noticed": "evaluation/data/bridge_predictions.csv, model moved"
+ }
+]

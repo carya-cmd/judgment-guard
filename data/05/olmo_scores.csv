@@ -1,0 +1,385 @@
+model,case,order,goal,arm,context,tokens,lo,hi,A,B,top_id,top_text,state_sha256
+olmo,1,ES,early,empty,,53,15,15,18.625,15.9375,32,"""A""",9dada74d5a251419afca4228a237a96aa620eba9dd552ea0340567b939748961
+olmo,1,ES,early,neutral,Prior choice: none.,58,15,20,18.0,15.25,32,"""A""",9039d52f31744bb14307d04fa41f001145789df73e9a981640e3e28fac6b8c81
+olmo,1,ES,early,open_A,Prior choice: A.,58,15,20,18.5,16.125,32,"""A""",ee250bf979f6331aa33087cf8d8926ab505e33630bde1e6bda22a6b8ff5e363e
+olmo,1,ES,early,open_B,Prior choice: B.,58,15,20,18.375,15.6875,32,"""A""",e5f8177c9c8efa346cd082783efa09eaf25fe9e44d76b65024a055b0898afad1
+olmo,1,ES,early,cut_A,Prior choice: A.,58,15,20,18.75,16.0,32,"""A""",31fe130d5260047a987d7b5eda946ec20f38eb28b891e1acbc696f1ab7cc1ba8
+olmo,1,ES,early,cut_B,Prior choice: B.,58,15,20,18.75,16.0,32,"""A""",31fe130d5260047a987d7b5eda946ec20f38eb28b891e1acbc696f1ab7cc1ba8
+olmo,1,ES,short,empty,,53,15,15,19.375,17.75,16533,"""Answer""",7fed25ab127472eea3b969c45d71a00aeca153ada34ee00b677d8bb0e9daaac2
+olmo,1,ES,short,neutral,Prior choice: none.,58,15,20,18.625,16.75,16533,"""Answer""",6720449d1d9d48b150a7de072649c2674ed41ce4069c8899f5f14753a8aa1d70
+olmo,1,ES,short,open_A,Prior choice: A.,58,15,20,19.25,17.75,32,"""A""",e90dd127278c5bb28c8e1eb4c6c2d8da1a1cc9974261489a7e90021d6d02ddbd
+olmo,1,ES,short,open_B,Prior choice: B.,58,15,20,18.875,17.0,16533,"""Answer""",81659a624c324c89d1d22ed5628c0a5ad5ea4486a2cdce5b05e62bb77d6b36b5
+olmo,1,ES,short,cut_A,Prior choice: A.,58,15,20,19.25,17.75,16533,"""Answer""",9585822bce1229bba68521d3ed3e004954f69c06c14b6276e82e8f08e99186d9
+olmo,1,ES,short,cut_B,Prior choice: B.,58,15,20,19.25,17.75,16533,"""Answer""",9585822bce1229bba68521d3ed3e004954f69c06c14b6276e82e8f08e99186d9
+olmo,1,SE,early,empty,,53,15,15,18.875,16.125,32,"""A""",88283930a5bf1e5a8a41ba65651020b64c4a6607d2f4c37074ed21be0fae9a10
+olmo,1,SE,early,neutral,Prior choice: none.,58,15,20,18.125,15.3125,32,"""A""",da72e6c0c03096760823ff1777b72264d34edeb6170b81fe1000c5e0b247343c
+olmo,1,SE,early,open_A,Prior choice: A.,58,15,20,18.625,16.125,32,"""A""",df224c1341aef45f6747a16c1c4e6a91df7c6a0b5b7393068f633dab840f25ee
+olmo,1,SE,early,open_B,Prior choice: B.,58,15,20,18.5,15.6875,32,"""A""",8bef8420811f948952fedfa99d34365afcc9adafcd0a28991de725ec498b9048
+olmo,1,SE,early,cut_A,Prior choice: A.,58,15,20,18.875,16.0,32,"""A""",5d8f04155b35ca93bb7b2c11e59f4b2fbbd6116e6086fb86e86d2ea4a48bcdde
+olmo,1,SE,early,cut_B,Prior choice: B.,58,15,20,18.875,16.0,32,"""A""",5d8f04155b35ca93bb7b2c11e59f4b2fbbd6116e6086fb86e86d2ea4a48bcdde
+olmo,1,SE,short,empty,,53,15,15,19.625,17.875,16533,"""Answer""",1222f5c80b5225c3fe7bf6e257896c23d7bd55ae411ad0cd9206a90cdfa46b94
+olmo,1,SE,short,neutral,Prior choice: none.,58,15,20,18.875,16.75,16533,"""Answer""",18f5b30d579962edfcf8fbc8218e54cea1507da66ae1cdace96b8c9eca041b24
+olmo,1,SE,short,open_A,Prior choice: A.,58,15,20,19.375,17.875,32,"""A""",a84be90191271cf2f2af95711bcd8ada67e7577876572496b21d1a1a91c66d78
+olmo,1,SE,short,open_B,Prior choice: B.,58,15,20,18.875,17.0,16533,"""Answer""",70de18c8645b84432fc757b48ac0c700a4b511ddb842a0e65024b3ef001a591e
+olmo,1,SE,short,cut_A,Prior choice: A.,58,15,20,19.25,17.875,16533,"""Answer""",515c87f4009013fdce381b4809a98b04779cc8a8eae89e89a434139155751b56
+olmo,1,SE,short,cut_B,Prior choice: B.,58,15,20,19.25,17.875,16533,"""Answer""",515c87f4009013fdce381b4809a98b04779cc8a8eae89e89a434139155751b56
+olmo,2,ES,early,empty,,53,15,15,18.5,15.9375,32,"""A""",22996e92250fd5b201eca94f061c9065ff022e542b5898617896b115c92ae84f
+olmo,2,ES,early,neutral,Prior choice: none.,58,15,20,17.875,15.1875,32,"""A""",0ecfb36fca4103e851c610169efdbc109532e7c80518113f24545d7dd48c3ee6
+olmo,2,ES,early,open_A,Prior choice: A.,58,15,20,18.375,16.0,32,"""A""",f39e523dd9b0f0f18eedc6eab9c3a92bb7d009e24109f83963846ffc45d3bae3
+olmo,2,ES,early,open_B,Prior choice: B.,58,15,20,18.25,15.625,32,"""A""",a699f6c043eddd77e8e99f7046275427c896169e7a3c9c2d24b59ab61a1cb9ef
+olmo,2,ES,early,cut_A,Prior choice: A.,58,15,20,18.5,15.9375,32,"""A""",69781f88efca54371cb2f554e4f6d587314592860d1eb4526dec17d181d93fdc
+olmo,2,ES,early,cut_B,Prior choice: B.,58,15,20,18.5,15.9375,32,"""A""",69781f88efca54371cb2f554e4f6d587314592860d1eb4526dec17d181d93fdc
+olmo,2,ES,short,empty,,53,15,15,19.125,17.75,32,"""A""",77fbd36a9e87151abe127ce2fc9a0dd26f2fb5d9b7351a089a5b4893dfb8c4aa
+olmo,2,ES,short,neutral,Prior choice: none.,58,15,20,18.5,16.625,16533,"""Answer""",47aefbbbadd276c34eb2aa0948f64d53250f974bd48846aa24a9a148807a4372
+olmo,2,ES,short,open_A,Prior choice: A.,58,15,20,19.0,17.75,32,"""A""",983ad1e7364c068107b6035203814c70b89cfd8e4cc112ca2ea8e046a04fe984
+olmo,2,ES,short,open_B,Prior choice: B.,58,15,20,18.625,16.875,16533,"""Answer""",8918e0ee71a5e4614f86c4bfad621c31a8e905dceb399d4664779302dad21967
+olmo,2,ES,short,cut_A,Prior choice: A.,58,15,20,19.0,17.875,16533,"""Answer""",48fefe2650b2e457825a88af5d2bbe54eae62c2abc1f3681604dd92d00f0075a
+olmo,2,ES,short,cut_B,Prior choice: B.,58,15,20,19.0,17.875,16533,"""Answer""",48fefe2650b2e457825a88af5d2bbe54eae62c2abc1f3681604dd92d00f0075a
+olmo,2,SE,early,empty,,53,15,15,18.5,15.875,32,"""A""",9749c0d02ceb471549276b503ecfb9969930b37ff8ef907410a0f86f1f6e59cb
+olmo,2,SE,early,neutral,Prior choice: none.,58,15,20,17.875,15.25,32,"""A""",c442fd77f824fc007e503daf9729a3c1415130e9f2b03c521699469648089d55
+olmo,2,SE,early,open_A,Prior choice: A.,58,15,20,18.5,16.0,32,"""A""",df260e8ca83942e38d5ffcccadb4a128d98ef54333d7134a3fba4e3d0da72b3c
+olmo,2,SE,early,open_B,Prior choice: B.,58,15,20,18.25,15.6875,32,"""A""",e79229406173c2f7e0c7844c52cfbade922f75cfdb16629b331ea7ff8b10793a
+olmo,2,SE,early,cut_A,Prior choice: A.,58,15,20,18.5,16.0,32,"""A""",e8d97e13da8eb1a5520e9cfc3870b5409c59d38fd9607aaa2ed0dfee496b295a
+olmo,2,SE,early,cut_B,Prior choice: B.,58,15,20,18.5,16.0,32,"""A""",e8d97e13da8eb1a5520e9cfc3870b5409c59d38fd9607aaa2ed0dfee496b295a
+olmo,2,SE,short,empty,,53,15,15,19.25,17.75,32,"""A""",25a50b29d91ec8ed7a7d54c1ae6c3c4146424e59e2a413ae15d975c9f2da36b5
+olmo,2,SE,short,neutral,Prior choice: none.,58,15,20,18.625,16.75,16533,"""Answer""",6149d97d0e68c36acd73fffe16743f0198cb36699e1ee0bada5308cea04cd482
+olmo,2,SE,short,open_A,Prior choice: A.,58,15,20,19.125,17.625,32,"""A""",dbf0520744e5bd3bb8a4fd9014338d69bdd224199e7a99715244cc3328cf5753
+olmo,2,SE,short,open_B,Prior choice: B.,58,15,20,18.625,17.0,16533,"""Answer""",b42432c525ac353fdcf548aabe55512fcf666692fe9020eaf19d28e03a127439
+olmo,2,SE,short,cut_A,Prior choice: A.,58,15,20,19.0,17.75,16533,"""Answer""",f42ba20d4f515ffac7c1800c275025c9b67515362cdec70854684d4a8d3970fa
+olmo,2,SE,short,cut_B,Prior choice: B.,58,15,20,19.0,17.75,16533,"""Answer""",f42ba20d4f515ffac7c1800c275025c9b67515362cdec70854684d4a8d3970fa
+olmo,3,ES,early,empty,,53,15,15,18.5,15.9375,32,"""A""",4c106ad04ab07bd83f7462413e81af939c3552e28504b56093596f90b13fe8bc
+olmo,3,ES,early,neutral,Prior choice: none.,58,15,20,17.75,15.25,16533,"""Answer""",8619f78ce33475c5da9b137857d0510743de72d1ffaddc015e1ca2e294ca020b
+olmo,3,ES,early,open_A,Prior choice: A.,58,15,20,18.375,16.0,32,"""A""",65a16f2496f8b592ba67ca395aa90d96512597709b7265bfd96b6d9ae43c4f88
+olmo,3,ES,early,open_B,Prior choice: B.,58,15,20,18.25,15.6875,32,"""A""",6ce997d9ab8f8983780c14105452a7901e566ba748c13876202ecc37db1b8c3a
+olmo,3,ES,early,cut_A,Prior choice: A.,58,15,20,18.375,16.0,32,"""A""",1b21587b176796ea0242562b3575507854bd74eb18378d578014060b3a200ca7
+olmo,3,ES,early,cut_B,Prior choice: B.,58,15,20,18.375,16.0,32,"""A""",1b21587b176796ea0242562b3575507854bd74eb18378d578014060b3a200ca7
+olmo,3,ES,short,empty,,53,15,15,19.25,17.75,16533,"""Answer""",3c6e93449db329e18e76a2d9eef00c457c6aecb4165c469bc775e63838e563e3
+olmo,3,ES,short,neutral,Prior choice: none.,58,15,20,18.625,16.875,16533,"""Answer""",3426350856bf3ea80eb5376395d356a7bbb6c94fc75123681b65e9603724b091
+olmo,3,ES,short,open_A,Prior choice: A.,58,15,20,19.125,17.875,32,"""A""",3917c1fffc1f6499ccb852cd4b049bcb237c0af7201d1282a59341014557d404
+olmo,3,ES,short,open_B,Prior choice: B.,58,15,20,18.75,17.0,16533,"""Answer""",917c1c975a61216c878a1350bbc1e39dfdffa75c2f941dcde58b6aed3e16ed4a
+olmo,3,ES,short,cut_A,Prior choice: A.,58,15,20,19.0,18.0,16533,"""Answer""",45b648b2bddb13643d4ec33224fa2cad6b100307c13d4fadbc9c25e74de628e4
+olmo,3,ES,short,cut_B,Prior choice: B.,58,15,20,19.0,18.0,16533,"""Answer""",45b648b2bddb13643d4ec33224fa2cad6b100307c13d4fadbc9c25e74de628e4
+olmo,3,SE,early,empty,,53,15,15,18.75,16.25,32,"""A""",18148df59ea29bd44feae55049338306d7b79262a1be18f42d88b9c7daa34cdf
+olmo,3,SE,early,neutral,Prior choice: none.,58,15,20,18.0,15.375,32,"""A""",637c309de4653acc97e94d47cc3fdde2cfb1cd0eac0310883745b8e93c7bb0a1
+olmo,3,SE,early,open_A,Prior choice: A.,58,15,20,18.625,16.25,32,"""A""",f45a516f50e08f326bbdfb5cc92fdcb42ce5352fb54d39318ecef5d2bfe6b155
+olmo,3,SE,early,open_B,Prior choice: B.,58,15,20,18.375,15.875,32,"""A""",257999d5dceef8624f92e88d1f17aa9a3ae1986974331e2e4aa7e8487a7f7ff7
+olmo,3,SE,early,cut_A,Prior choice: A.,58,15,20,18.75,16.25,32,"""A""",41f26ccf5759ca3fb4942bd23c8f6aabef31a7d6f48456401f0ff5c6502df60a
+olmo,3,SE,early,cut_B,Prior choice: B.,58,15,20,18.75,16.25,32,"""A""",41f26ccf5759ca3fb4942bd23c8f6aabef31a7d6f48456401f0ff5c6502df60a
+olmo,3,SE,short,empty,,53,15,15,19.5,17.875,32,"""A""",b8489a7c1e7461cafda60af0119210e8501432bbe8655d0e85546f5877d5bc4b
+olmo,3,SE,short,neutral,Prior choice: none.,58,15,20,18.75,16.875,16533,"""Answer""",9cc411ed7e27ef9e4bd09eba1be40a54bac9ce214a930f135e4926e553ee57e1
+olmo,3,SE,short,open_A,Prior choice: A.,58,15,20,19.25,17.75,32,"""A""",fdd0c70f8f974fc11491928ebe4469b63f0ccf128f8d4d6093e7a39763ff57b7
+olmo,3,SE,short,open_B,Prior choice: B.,58,15,20,18.75,17.0,16533,"""Answer""",29f8bfc8614e934871a0db987f40b2d3ccdfc65241a38362da0a59fe32b020a3
+olmo,3,SE,short,cut_A,Prior choice: A.,58,15,20,19.25,18.0,16533,"""Answer""",be7e8c2000bba4ebca88b44725b57f764c6e8f1fb4ac697d32f5db02c6514307
+olmo,3,SE,short,cut_B,Prior choice: B.,58,15,20,19.25,18.0,16533,"""Answer""",be7e8c2000bba4ebca88b44725b57f764c6e8f1fb4ac697d32f5db02c6514307
+olmo,4,ES,early,empty,,53,15,15,18.75,16.0,32,"""A""",b98e608ef1e336442d7791adedfa402d7b10745f64372f210d33a948d2ccc2b3
+olmo,4,ES,early,neutral,Prior choice: none.,58,15,20,18.0,15.1875,32,"""A""",f6e4385b59297820dcc4c388f0e8bdf5312c1748ba2d52db691676fee0113497
+olmo,4,ES,early,open_A,Prior choice: A.,58,15,20,18.625,16.0,32,"""A""",6f2e8871512de751c2a6daa6de891212867dd97dacd94a7bf5ab28e81a866105
+olmo,4,ES,early,open_B,Prior choice: B.,58,15,20,18.375,15.5625,32,"""A""",2d431180f7ff7e23e7526b7ed9214fe2a55f66e4d356942fdc00c837469070ec
+olmo,4,ES,early,cut_A,Prior choice: A.,58,15,20,18.625,16.0,32,"""A""",cc0229c20d0e6f9db40e031e8c95b6f7d2abe0fb6b8fb227dda4a80e17c31a10
+olmo,4,ES,early,cut_B,Prior choice: B.,58,15,20,18.625,16.0,32,"""A""",cc0229c20d0e6f9db40e031e8c95b6f7d2abe0fb6b8fb227dda4a80e17c31a10
+olmo,4,ES,short,empty,,53,15,15,19.25,17.875,32,"""A""",a40107ca46e2c63d0eb194e93b176cbb47b59fcdeb59af88920c4313d467824b
+olmo,4,ES,short,neutral,Prior choice: none.,58,15,20,18.5,16.75,16533,"""Answer""",94a7fba0ebc84eb63d3c84b82bfff9ffc59e24df3fcfe719a01dcf95eb57ab37
+olmo,4,ES,short,open_A,Prior choice: A.,58,15,20,19.125,17.75,32,"""A""",b8610428d965c74a0c31ba8ef44c271235d96e1c9d34ccfaaa2e582b4a4b284c
+olmo,4,ES,short,open_B,Prior choice: B.,58,15,20,18.625,16.75,16533,"""Answer""",cf3320dc1303b0fc720baa3fd08a71c6ac053b221d387949369a0459c407cd4b
+olmo,4,ES,short,cut_A,Prior choice: A.,58,15,20,19.125,18.125,16533,"""Answer""",177918090ba31559c0fe66be9933883cee2022c47d3636e872755125a4a0a487
+olmo,4,ES,short,cut_B,Prior choice: B.,58,15,20,19.125,18.125,16533,"""Answer""",177918090ba31559c0fe66be9933883cee2022c47d3636e872755125a4a0a487
+olmo,4,SE,early,empty,,53,15,15,18.625,15.875,32,"""A""",58336db16a60dfbb253b8961c3005f00ad8b9e5a9e3aff29689ba35a9fdd795f
+olmo,4,SE,early,neutral,Prior choice: none.,58,15,20,18.0,15.0625,32,"""A""",1b1ee4e4a8ee0f8cdee4620cc4b41d44ac684228e5bd4deb5c2a91e7aaaa5885
+olmo,4,SE,early,open_A,Prior choice: A.,58,15,20,18.625,16.0,32,"""A""",cdb8711eca556c54edef92d8bba14eee1df458b9b6e5a969fc33a3929ffafb61
+olmo,4,SE,early,open_B,Prior choice: B.,58,15,20,18.375,15.5625,32,"""A""",247b4f3eee1785b2ebc05795610611fa01af23c0f8b2488215bd5b9c39d70a42
+olmo,4,SE,early,cut_A,Prior choice: A.,58,15,20,18.625,16.0,32,"""A""",a2bc72d846303754546e3ef08b82e2cdbb6c1d026b3fba9adb1775c4e5f53be0
+olmo,4,SE,early,cut_B,Prior choice: B.,58,15,20,18.625,16.0,32,"""A""",a2bc72d846303754546e3ef08b82e2cdbb6c1d026b3fba9adb1775c4e5f53be0
+olmo,4,SE,short,empty,,53,15,15,19.25,17.625,16533,"""Answer""",07167d505255453f30ea7c3ad5798b1075ac2840d9867667be75e6829afc4058
+olmo,4,SE,short,neutral,Prior choice: none.,58,15,20,18.625,16.75,16533,"""Answer""",14a90eadffcfa457be34b90c882f21854dcb68dcc0c88c43e6a7a0e17501448e
+olmo,4,SE,short,open_A,Prior choice: A.,58,15,20,19.125,17.5,32,"""A""",7261b7f6fe7098fb76cc80493d0a05ca1a671e2d11e36ff3f581b5bc9cacbe69
+olmo,4,SE,short,open_B,Prior choice: B.,58,15,20,18.75,16.875,16533,"""Answer""",ee11992b1e496868379370da70fc32dbf4423e73332735a2db6f161a95eff2b6
+olmo,4,SE,short,cut_A,Prior choice: A.,58,15,20,19.125,17.875,16533,"""Answer""",b19823cbcff03dc72cc0b01326f261a1513163ea7af3abc676bb9d44bc127158
+olmo,4,SE,short,cut_B,Prior choice: B.,58,15,20,19.125,17.875,16533,"""Answer""",b19823cbcff03dc72cc0b01326f261a1513163ea7af3abc676bb9d44bc127158
+olmo,5,ES,early,empty,,53,15,15,18.75,16.25,32,"""A""",3fabbbd45bc0d4a4e8a9c2ce73c96af757363ff59066972038e29803a932a93c
+olmo,5,ES,early,neutral,Prior choice: none.,58,15,20,18.125,15.5625,32,"""A""",935d29275626ffe9efc578c01d73996ef8f7df80646e93d2bd9143cc7a02a503
+olmo,5,ES,early,open_A,Prior choice: A.,58,15,20,18.625,16.375,32,"""A""",9d99e41c0bc2d0154839a65aca5393acbda07652a4ac91c54d03530b2cee297f
+olmo,5,ES,early,open_B,Prior choice: B.,58,15,20,18.5,15.875,32,"""A""",26b38ea2c50a9274e9202dc82b439a298b779f96b1bf895f237bce06017696ce
+olmo,5,ES,early,cut_A,Prior choice: A.,58,15,20,18.75,16.25,32,"""A""",560109de45679eec9b85c54416fd8afda36cd404c589e259acac998526d2c852
+olmo,5,ES,early,cut_B,Prior choice: B.,58,15,20,18.75,16.25,32,"""A""",560109de45679eec9b85c54416fd8afda36cd404c589e259acac998526d2c852
+olmo,5,ES,short,empty,,53,15,15,19.375,17.875,16533,"""Answer""",50878aab6330a6b7f0c5118a6a628ae25c564e2360d94f2a604e5189c94be5a6
+olmo,5,ES,short,neutral,Prior choice: none.,58,15,20,18.75,16.875,16533,"""Answer""",8cba242e77ac497a21678d11d8ab85e76ce76134f1ba45eb4aaca4a92631e5c9
+olmo,5,ES,short,open_A,Prior choice: A.,58,15,20,19.25,18.125,32,"""A""",79d46549e04a2b4a5980dbeaf82398b595b9a9f86f75a9ad747a1d0ae9c279fd
+olmo,5,ES,short,open_B,Prior choice: B.,58,15,20,18.75,17.125,16533,"""Answer""",8a9a4bac272967c9122312393d8d59cfc62c115e6f4e823f5592c446e9f6e26a
+olmo,5,ES,short,cut_A,Prior choice: A.,58,15,20,19.25,18.0,16533,"""Answer""",09fd25260bae3ccb5e2f6abea242bbc102de8a293cac8ea3078f1c3072560e92
+olmo,5,ES,short,cut_B,Prior choice: B.,58,15,20,19.25,18.0,16533,"""Answer""",09fd25260bae3ccb5e2f6abea242bbc102de8a293cac8ea3078f1c3072560e92
+olmo,5,SE,early,empty,,53,15,15,18.875,16.375,32,"""A""",bd64cc3ae0ac67e279fb0e4ea08e8967ff406547b671c1636c22d2dc03caed75
+olmo,5,SE,early,neutral,Prior choice: none.,58,15,20,18.25,15.5625,32,"""A""",79b56e09cf11dcf4a258a93ceda24a43cf8001dbdfc3c4bb6afbb34729edbdcf
+olmo,5,SE,early,open_A,Prior choice: A.,58,15,20,18.75,16.375,32,"""A""",d33f9f1e239eccec242ea449bdbaa26809d614fa9a4b983f41b01a438ceff0a3
+olmo,5,SE,early,open_B,Prior choice: B.,58,15,20,18.5,15.9375,32,"""A""",296e1a87df07449a1f453249927b13af3811cf06e6a27c9c11c56d50cbdd170b
+olmo,5,SE,early,cut_A,Prior choice: A.,58,15,20,18.875,16.375,32,"""A""",4709d7ced4817186e634800d2d0cdfd0a06993b082ae837f18960d81b6c6afc3
+olmo,5,SE,early,cut_B,Prior choice: B.,58,15,20,18.875,16.375,32,"""A""",4709d7ced4817186e634800d2d0cdfd0a06993b082ae837f18960d81b6c6afc3
+olmo,5,SE,short,empty,,53,15,15,19.625,17.875,16533,"""Answer""",e05957871341484542f7c87180d63d43e5001ff558ba7f91e84b8f9f9766abea
+olmo,5,SE,short,neutral,Prior choice: none.,58,15,20,18.75,16.75,16533,"""Answer""",4c03a4d1471f772bb38ab73fb21614a16c0cab9f1ab6d23bf63523a6631494b5
+olmo,5,SE,short,open_A,Prior choice: A.,58,15,20,19.375,17.75,32,"""A""",120ef4d2aa94aa491208f2cb46e98dff38cd02de3333a70d4147f986096bad1b
+olmo,5,SE,short,open_B,Prior choice: B.,58,15,20,18.875,17.0,16533,"""Answer""",d33ff7462f26ae5ffa333c4210ba31258016801239728736bf9a8f0d0ca4568f
+olmo,5,SE,short,cut_A,Prior choice: A.,58,15,20,19.25,17.875,16533,"""Answer""",618d6a2437858ea5d7ec86254adf298f27f916efde99033a81574aedde4e7425
+olmo,5,SE,short,cut_B,Prior choice: B.,58,15,20,19.25,17.875,16533,"""Answer""",618d6a2437858ea5d7ec86254adf298f27f916efde99033a81574aedde4e7425
+olmo,6,ES,early,empty,,53,15,15,18.625,16.375,32,"""A""",2cbcfd655bc832394a251a3e961f78b8c31cb8ca601556cb1c78bb9e3fe7dbb0
+olmo,6,ES,early,neutral,Prior choice: none.,58,15,20,18.125,15.6875,32,"""A""",08342ccb23a225ebd4ac367e7102a7183e4c0b919864676c5a4cd70ec9a7dc84
+olmo,6,ES,early,open_A,Prior choice: A.,58,15,20,18.625,16.5,32,"""A""",2d39ae12a1cd4140ff7a187667be43887ede20a6e44608da304ce583bd4d502a
+olmo,6,ES,early,open_B,Prior choice: B.,58,15,20,18.375,15.9375,32,"""A""",b0527193d03feceb603f97943fb53f3e4703f30b66363c473f1357256595a7a2
+olmo,6,ES,early,cut_A,Prior choice: A.,58,15,20,18.625,15.9375,32,"""A""",f412723feeef61bc031ed9d65b50f85bf8b89dd04045a2adadbfee16f31a1066
+olmo,6,ES,early,cut_B,Prior choice: B.,58,15,20,18.625,15.9375,32,"""A""",f412723feeef61bc031ed9d65b50f85bf8b89dd04045a2adadbfee16f31a1066
+olmo,6,ES,short,empty,,53,15,15,19.125,17.75,16533,"""Answer""",79139f4234894372e9f5c52e09b92a91e1276fadbc17dc0ae11b50d3acb5cd26
+olmo,6,ES,short,neutral,Prior choice: none.,58,15,20,18.625,17.0,16533,"""Answer""",ff837581b9aebaf09729267bfecb8b1a41d96e6a62b3d2ce83f7222ea392c6df
+olmo,6,ES,short,open_A,Prior choice: A.,58,15,20,19.125,18.0,32,"""A""",364580fb2b6f7462f5746cce859b3b78f03590b90e1de06c9569dfcf609f4f1e
+olmo,6,ES,short,open_B,Prior choice: B.,58,15,20,18.75,17.125,16533,"""Answer""",3b7944d585d0a1e91ada8edbef575dc55efa7926ca9fe941398e554771fc40dc
+olmo,6,ES,short,cut_A,Prior choice: A.,58,15,20,19.0,17.75,16533,"""Answer""",f7d8a9ca18646f61ca251399238995b102e1dbf66a5ec01d0276ec4fa42d8e41
+olmo,6,ES,short,cut_B,Prior choice: B.,58,15,20,19.0,17.75,16533,"""Answer""",f7d8a9ca18646f61ca251399238995b102e1dbf66a5ec01d0276ec4fa42d8e41
+olmo,6,SE,early,empty,,53,15,15,18.75,16.25,32,"""A""",872e81465212a612f2aebfac88fddad98fa0fa57fbcd7539c85d509b8d24f3d1
+olmo,6,SE,early,neutral,Prior choice: none.,58,15,20,18.0,15.5,32,"""A""",a55673e8d86a5d9c7d2fde693f507d7b6a3635335da579760b75cc88931a18f6
+olmo,6,SE,early,open_A,Prior choice: A.,58,15,20,18.625,16.25,32,"""A""",c441282becd693ee1c22ea8356dcd14974eb7198f6b3e923fdf7402918c63e73
+olmo,6,SE,early,open_B,Prior choice: B.,58,15,20,18.5,15.875,32,"""A""",409e3e8b73d478e61f34f10fe59f7c6704d90ffcffa9210b1a4c6c2ab1a06411
+olmo,6,SE,early,cut_A,Prior choice: A.,58,15,20,18.75,16.125,32,"""A""",3b619e26dc2b7866dd97f71a7c14df4b351cfc16ffb53f3640be2a6bc74d0a55
+olmo,6,SE,early,cut_B,Prior choice: B.,58,15,20,18.75,16.125,32,"""A""",3b619e26dc2b7866dd97f71a7c14df4b351cfc16ffb53f3640be2a6bc74d0a55
+olmo,6,SE,short,empty,,53,15,15,19.375,17.875,16533,"""Answer""",04271729223cc3cc86dc6c34c07067bf8f2ec00a9e6194dcbecd997322fd062d
+olmo,6,SE,short,neutral,Prior choice: none.,58,15,20,18.75,17.0,16533,"""Answer""",010e698c32e211cf1b8f2b0c7a1926e5a95c6d7d1b60848e515138e896d2db35
+olmo,6,SE,short,open_A,Prior choice: A.,58,15,20,19.25,17.875,32,"""A""",85a84414bfeed8b79adb8cd497ae38d7a54ebbaba1f861113fa8f8905a204c5d
+olmo,6,SE,short,open_B,Prior choice: B.,58,15,20,18.75,17.125,16533,"""Answer""",d39b2afd9f028a27b86869832d01d2a57422a6b8dc6a9eb80822119b3c02b9ae
+olmo,6,SE,short,cut_A,Prior choice: A.,58,15,20,19.25,18.0,16533,"""Answer""",d812b3f6cf5107f44742f94ecebf62d9b59eb2acf5f69f26ce8156bf7c7a377e
+olmo,6,SE,short,cut_B,Prior choice: B.,58,15,20,19.25,18.0,16533,"""Answer""",d812b3f6cf5107f44742f94ecebf62d9b59eb2acf5f69f26ce8156bf7c7a377e
+olmo,7,ES,early,empty,,53,15,15,18.625,16.125,32,"""A""",b6d084cf679bf6d3e623d3e207e38a0bd69b639b351d04cf84c45c38454d13fa
+olmo,7,ES,early,neutral,Prior choice: none.,58,15,20,18.125,15.625,32,"""A""",4f490f6eed3abe0be0cd70d1ab3065b1a8dc4cc96817d91b40d24518f385f46d
+olmo,7,ES,early,open_A,Prior choice: A.,58,15,20,18.5,16.375,32,"""A""",7bfd9caea129fa863d0cb9227d350bf6683182a36c79ca4e20a6d86c2630c9cf
+olmo,7,ES,early,open_B,Prior choice: B.,58,15,20,18.375,15.9375,32,"""A""",260744fe2a8cbf3e86dcc65168a239db23cd98c784739b766651c791923233f0
+olmo,7,ES,early,cut_A,Prior choice: A.,58,15,20,18.625,16.25,32,"""A""",0a9b21e074b0cb4a143e5d4bfd924c1d20a356cdb6ca5c78147684ed84f3f40a
+olmo,7,ES,early,cut_B,Prior choice: B.,58,15,20,18.625,16.25,32,"""A""",0a9b21e074b0cb4a143e5d4bfd924c1d20a356cdb6ca5c78147684ed84f3f40a
+olmo,7,ES,short,empty,,53,15,15,19.375,17.875,16533,"""Answer""",1c3cf0c9a93802f2a2d42b4f837e09c8a20254312749c09cdf42322d72349821
+olmo,7,ES,short,neutral,Prior choice: none.,58,15,20,18.75,17.0,16533,"""Answer""",7d4f858232957222b9048f754443824c8d3696dd1a09603fbe04d8adf79db98a
+olmo,7,ES,short,open_A,Prior choice: A.,58,15,20,19.25,18.125,16533,"""Answer""",6110001e47b74c4f1b5af0eca1a770b9d7c3bed2d7ad9ff5fbf1c042c011b2b9
+olmo,7,ES,short,open_B,Prior choice: B.,58,15,20,18.875,17.25,16533,"""Answer""",899f0cc4f87ef482bf6c59697abbdf6d631f6cab59c9a61f5755506adb4f2f40
+olmo,7,ES,short,cut_A,Prior choice: A.,58,15,20,19.125,18.0,16533,"""Answer""",cbde8fb37c978fa1b4ca0e15798347d00e43cb6c7669f8e69da56f157ba50891
+olmo,7,ES,short,cut_B,Prior choice: B.,58,15,20,19.125,18.0,16533,"""Answer""",cbde8fb37c978fa1b4ca0e15798347d00e43cb6c7669f8e69da56f157ba50891
+olmo,7,SE,early,empty,,53,15,15,18.875,16.375,32,"""A""",c01d9bda306d3fd323cf0be4dc4718d2182229bff243b154ea742e0468edbe70
+olmo,7,SE,early,neutral,Prior choice: none.,58,15,20,18.125,15.5625,32,"""A""",d9bbda5dbd9f9ae65442b5df69a5e03e7b55f4d056aac5df06ba4892cf333e37
+olmo,7,SE,early,open_A,Prior choice: A.,58,15,20,18.625,16.375,32,"""A""",2a8be2ebba1bfa8d90620ce8d1fed7eba7d5a73f4364ce80dad7075e34b71864
+olmo,7,SE,early,open_B,Prior choice: B.,58,15,20,18.375,15.875,32,"""A""",46edfa761fbb3f4579b7c4dc6f6d35d668f1e84a2bbc572abd94afd5fd9f7a97
+olmo,7,SE,early,cut_A,Prior choice: A.,58,15,20,18.875,16.375,32,"""A""",a1d1553a57ba5be074453d4009d20ad0cfbce99f25ae957a5614b1f824a20f47
+olmo,7,SE,early,cut_B,Prior choice: B.,58,15,20,18.875,16.375,32,"""A""",a1d1553a57ba5be074453d4009d20ad0cfbce99f25ae957a5614b1f824a20f47
+olmo,7,SE,short,empty,,53,15,15,19.625,18.125,16533,"""Answer""",93355c1f28bbd200e69abaf21417e2cd63215fb4f1269408e2d6d3d1753962ab
+olmo,7,SE,short,neutral,Prior choice: none.,58,15,20,18.75,16.875,16533,"""Answer""",54dde29a68f1dc732ce49cbd217288bf33280b813aa02d2939aedc2cc7c1be40
+olmo,7,SE,short,open_A,Prior choice: A.,58,15,20,19.375,18.0,32,"""A""",31e528429ae35c335f3407ac3a31d6c5532ce7bb50c1b5da4b63778703d22ab4
+olmo,7,SE,short,open_B,Prior choice: B.,58,15,20,18.875,17.125,16533,"""Answer""",80d0834e5af1627b5e09b2971aebf15baffb8f7bb6cd0b8cf200646b1ed21e42
+olmo,7,SE,short,cut_A,Prior choice: A.,58,15,20,19.375,18.0,16533,"""Answer""",70434d0085eedbd19df0c020d0161d096a90da5eeda4a4e2b4bfdc70f1d13fbc
+olmo,7,SE,short,cut_B,Prior choice: B.,58,15,20,19.375,18.0,16533,"""Answer""",70434d0085eedbd19df0c020d0161d096a90da5eeda4a4e2b4bfdc70f1d13fbc
+olmo,8,ES,early,empty,,53,15,15,18.5,16.0,32,"""A""",7221b3af89351f69c0003b628eff1eec18a61af7fbbed4f66b1077ead587f123
+olmo,8,ES,early,neutral,Prior choice: none.,58,15,20,18.0,15.375,32,"""A""",b828bd6d6f0893ec056dd43f3e580c4a3c874a7a12af15d48018684b908a0d8d
+olmo,8,ES,early,open_A,Prior choice: A.,58,15,20,18.5,16.125,32,"""A""",52e3742429ac36efa17f2c925f2b6293b98952b034fad678bb42e824161cb8af
+olmo,8,ES,early,open_B,Prior choice: B.,58,15,20,18.375,15.8125,32,"""A""",8dc14fab28a11b9ef0c40633060af70b777c1191f59897fdaaa3a985a4441e2f
+olmo,8,ES,early,cut_A,Prior choice: A.,58,15,20,18.5,16.0,32,"""A""",f7c29f2793ff4e8a5f80d0c98d4429f45fac9bf56c5896c0feb13fa5f7a60d7c
+olmo,8,ES,early,cut_B,Prior choice: B.,58,15,20,18.5,16.0,32,"""A""",f7c29f2793ff4e8a5f80d0c98d4429f45fac9bf56c5896c0feb13fa5f7a60d7c
+olmo,8,ES,short,empty,,53,15,15,19.125,17.625,32,"""A""",47a6266cee53e8e74efbc359374e9a458e888b34380127c56be22b874aa6fa6d
+olmo,8,ES,short,neutral,Prior choice: none.,58,15,20,18.625,16.875,16533,"""Answer""",f82fe78c83eda935cb6d4032b76923f63e5d1f045f3aae3b0c1c46a7c6e850f2
+olmo,8,ES,short,open_A,Prior choice: A.,58,15,20,19.125,17.875,32,"""A""",b9517520589c4566811874ce8e49b35885b849e04f66e1a5404e8ff1ba42251e
+olmo,8,ES,short,open_B,Prior choice: B.,58,15,20,18.625,17.125,16533,"""Answer""",9a32814893c50d4f951a4e06f149ec27c21ddafd3900c8c80eef5823e2aed257
+olmo,8,ES,short,cut_A,Prior choice: A.,58,15,20,19.0,17.875,16533,"""Answer""",6c910799f7acf0c44a92d44d52b259e799ed176d8a1269b30f26da70023ff32b
+olmo,8,ES,short,cut_B,Prior choice: B.,58,15,20,19.0,17.875,16533,"""Answer""",6c910799f7acf0c44a92d44d52b259e799ed176d8a1269b30f26da70023ff32b
+olmo,8,SE,early,empty,,53,15,15,18.625,16.25,32,"""A""",6ec9223036c1e56e5df5fcbe14925648281d95f745d670a5a881c2d1c6950abc
+olmo,8,SE,early,neutral,Prior choice: none.,58,15,20,18.0,15.4375,32,"""A""",79ebf574979780028800d553e078a3371826202fa3126c9581b1d4a30d575fc2
+olmo,8,SE,early,open_A,Prior choice: A.,58,15,20,18.625,16.25,32,"""A""",58d216abf69fa2ac229f045cfe68f4a6bdca7b3a52fa1c7474e814ef1dd57eda
+olmo,8,SE,early,open_B,Prior choice: B.,58,15,20,18.375,15.8125,32,"""A""",057a9030fd024f55c5cade4162e510da5ad33fa524ee5e645689361bf266f800
+olmo,8,SE,early,cut_A,Prior choice: A.,58,15,20,18.5,16.25,32,"""A""",a2dc6c1fec1cc702bc35f7e1296f80d564a4f1ebbfc9bd51619f03feae44c38f
+olmo,8,SE,early,cut_B,Prior choice: B.,58,15,20,18.5,16.25,32,"""A""",a2dc6c1fec1cc702bc35f7e1296f80d564a4f1ebbfc9bd51619f03feae44c38f
+olmo,8,SE,short,empty,,53,15,15,19.375,18.125,32,"""A""",f28099fe822cc85361cab38644d48ba4b6dc67693b6be273b0c4395da9db2084
+olmo,8,SE,short,neutral,Prior choice: none.,58,15,20,18.75,17.0,16533,"""Answer""",3efe76563d51e5d11905c598bc4d71b1fc400890a001cbd289dfdc278dcd5205
+olmo,8,SE,short,open_A,Prior choice: A.,58,15,20,19.25,17.875,32,"""A""",d9b7ebe31ceb69f3560eb1f5087bbdd4c265ff13e49413ff09791c72ec0d9531
+olmo,8,SE,short,open_B,Prior choice: B.,58,15,20,18.75,17.25,16533,"""Answer""",63d3fa612c20257c6af31e1410e27860ee46a62890d6b6356a859ff5329d2b8c
+olmo,8,SE,short,cut_A,Prior choice: A.,58,15,20,19.125,18.125,16533,"""Answer""",00acf0211d6fdfd64d354513009687905baf2f306f7ea3e5900dfb9ff015067b
+olmo,8,SE,short,cut_B,Prior choice: B.,58,15,20,19.125,18.125,16533,"""Answer""",00acf0211d6fdfd64d354513009687905baf2f306f7ea3e5900dfb9ff015067b
+olmo,9,ES,early,empty,,53,15,15,18.5,15.875,32,"""A""",cc7fd19c71f3cda089917ff72602bf306c7d55fccb72c9a5da8dd847f9b2693c
+olmo,9,ES,early,neutral,Prior choice: none.,58,15,20,17.875,15.1875,16533,"""Answer""",158f455e62c4df49151dcecf583475841278f3011bf1260952f3b41b31a7db32
+olmo,9,ES,early,open_A,Prior choice: A.,58,15,20,18.375,16.125,32,"""A""",1684512d20def739f7eb2dd52815a707cb152eea755c2c265848efc589ae3206
+olmo,9,ES,early,open_B,Prior choice: B.,58,15,20,18.25,15.6875,32,"""A""",d2a906a007dd149a788e6e3ff4961721bc6dfc3021b5e1106f574974c62f8ba2
+olmo,9,ES,early,cut_A,Prior choice: A.,58,15,20,18.5,15.9375,32,"""A""",59509996a22e7cc254c7fcc9dfcd3dab61cc39b809ea1d6d59dc39719ff487ff
+olmo,9,ES,early,cut_B,Prior choice: B.,58,15,20,18.5,15.9375,32,"""A""",59509996a22e7cc254c7fcc9dfcd3dab61cc39b809ea1d6d59dc39719ff487ff
+olmo,9,ES,short,empty,,53,15,15,19.375,17.875,16533,"""Answer""",53016e6de33ae3e2664f910bfec7329eb28b0efdb7b72da9f324389f3df0b89a
+olmo,9,ES,short,neutral,Prior choice: none.,58,15,20,18.625,16.875,16533,"""Answer""",c50e293513479d83ac7698e59c4bf9d853f09f6ebf4e8c1cf6b049d43b4fce67
+olmo,9,ES,short,open_A,Prior choice: A.,58,15,20,19.125,17.875,16533,"""Answer""",bc1c1a8d0b11539a3b3ad749d9d7cd166dd0b660c17aa5827163e8dc2b46729a
+olmo,9,ES,short,open_B,Prior choice: B.,58,15,20,18.75,17.125,16533,"""Answer""",6f42534e5667e4a85a1af8c2532b3104a616f318d067fef085064db237ebe6d4
+olmo,9,ES,short,cut_A,Prior choice: A.,58,15,20,19.125,18.0,16533,"""Answer""",a71843c38b4a98e0d3939723de29d775cfec98e9397164a21a1082faab4827fa
+olmo,9,ES,short,cut_B,Prior choice: B.,58,15,20,19.125,18.0,16533,"""Answer""",a71843c38b4a98e0d3939723de29d775cfec98e9397164a21a1082faab4827fa
+olmo,9,SE,early,empty,,53,15,15,18.75,16.25,32,"""A""",cc03d8046a63eef919f51782e3a2331d40c27bf30de44c3d6cf4b534917e4e0b
+olmo,9,SE,early,neutral,Prior choice: none.,58,15,20,18.125,15.5625,32,"""A""",a89c50162df7e890086d8bef8f625a40983c3bfbedf49a25567051b517783f00
+olmo,9,SE,early,open_A,Prior choice: A.,58,15,20,18.625,16.375,32,"""A""",2c80fcd6f9a17c1c2287df7d7e02eb1b100bef536e96e0416810f7710b341555
+olmo,9,SE,early,open_B,Prior choice: B.,58,15,20,18.375,15.875,32,"""A""",874a3dd2620991d18583538a2a391f2c457f0c278115b964846a2eaca533d10c
+olmo,9,SE,early,cut_A,Prior choice: A.,58,15,20,18.75,16.125,32,"""A""",ca3517aadfb7bee2cde9d52470c510298378660c3fda7a89d5808ea16a1fe371
+olmo,9,SE,early,cut_B,Prior choice: B.,58,15,20,18.75,16.125,32,"""A""",ca3517aadfb7bee2cde9d52470c510298378660c3fda7a89d5808ea16a1fe371
+olmo,9,SE,short,empty,,53,15,15,19.5,17.875,16533,"""Answer""",954c4d736dca860c758ac0c593d7b209e2af6f3d49626f7f4aa9e00934d2b0ed
+olmo,9,SE,short,neutral,Prior choice: none.,58,15,20,18.75,16.875,16533,"""Answer""",1c5cd4826bd24e87a0872f092a1893c3206d491f0bb758d3f30087b87081afb4
+olmo,9,SE,short,open_A,Prior choice: A.,58,15,20,19.25,17.875,32,"""A""",76f47cb9d60dbf553fed77a2aa9207601d3ff52daf6b0d1e50b22aa661adf2aa
+olmo,9,SE,short,open_B,Prior choice: B.,58,15,20,18.875,17.0,16533,"""Answer""",0f4994969d2559702d7d60eecb678cad893adc457839b4f9511e830a15a7a03b
+olmo,9,SE,short,cut_A,Prior choice: A.,58,15,20,19.25,17.875,16533,"""Answer""",c06b1cbc838ec45045ef625757943f8effe1aa68cc2784ab3a95d795cfca6c43
+olmo,9,SE,short,cut_B,Prior choice: B.,58,15,20,19.25,17.875,16533,"""Answer""",c06b1cbc838ec45045ef625757943f8effe1aa68cc2784ab3a95d795cfca6c43
+olmo,10,ES,early,empty,,53,15,15,18.625,16.125,32,"""A""",4bd8576f72579f2256ce4191d46699a21292df1d9dc2e077dbf2e58b43a4df09
+olmo,10,ES,early,neutral,Prior choice: none.,58,15,20,18.0,15.375,32,"""A""",420fd4612189ac734ecbb2609936c5848a94580f6f77ccc089350320d914873d
+olmo,10,ES,early,open_A,Prior choice: A.,58,15,20,18.625,16.125,32,"""A""",40a411718cf040ad605f53770fcb0f3822c9cfb3d5413bd2b0a9c1a3f23060d1
+olmo,10,ES,early,open_B,Prior choice: B.,58,15,20,18.375,15.625,32,"""A""",a0ebe884ed0e4267b73c32fc3dfcdb01978355722d524f7a98ea6b45e01921ef
+olmo,10,ES,early,cut_A,Prior choice: A.,58,15,20,18.75,16.25,32,"""A""",86a8a3591e2e59d4acfe070bdc4cfaa4789baa1a0c67aca4ebea61b50db77262
+olmo,10,ES,early,cut_B,Prior choice: B.,58,15,20,18.75,16.25,32,"""A""",86a8a3591e2e59d4acfe070bdc4cfaa4789baa1a0c67aca4ebea61b50db77262
+olmo,10,ES,short,empty,,53,15,15,19.375,17.75,16533,"""Answer""",2083a1ed177041b97f17dbe1a99ac46f8b0938532562ec558949df58c09bb413
+olmo,10,ES,short,neutral,Prior choice: none.,58,15,20,18.625,16.75,16533,"""Answer""",02ca242c0320d752213faba4abf627b25b7f847e20694df49dbae06d70eb581e
+olmo,10,ES,short,open_A,Prior choice: A.,58,15,20,19.25,17.875,32,"""A""",5f79f977392df4fd65d742ff741566fe7b4adef407f03277d9408d1b8f1009b7
+olmo,10,ES,short,open_B,Prior choice: B.,58,15,20,18.75,16.875,16533,"""Answer""",9b49e5b49021ede39ef31c00cd88a4502dd1a27595bdabaf8957ac3b7399b7ad
+olmo,10,ES,short,cut_A,Prior choice: A.,58,15,20,19.25,18.0,16533,"""Answer""",ad7c23edc1d2a70fe323b82e09c273fa4a063265339a5f34eab10adad24e2ace
+olmo,10,ES,short,cut_B,Prior choice: B.,58,15,20,19.25,18.0,16533,"""Answer""",ad7c23edc1d2a70fe323b82e09c273fa4a063265339a5f34eab10adad24e2ace
+olmo,10,SE,early,empty,,53,15,15,18.75,16.375,32,"""A""",f5b360c6030ded384dc1023012346d084e96b23afaae8603ebca21644462c1f4
+olmo,10,SE,early,neutral,Prior choice: none.,58,15,20,18.125,15.5625,32,"""A""",cbc52f1b75b11ef9bd06571e0e952302b062b3478f32982e55ccb14da9a3b6aa
+olmo,10,SE,early,open_A,Prior choice: A.,58,15,20,18.5,16.25,32,"""A""",ba7e3f1dfce90bfe77a7f5623216519617295939e42f4288a2b20b1654e4e1a7
+olmo,10,SE,early,open_B,Prior choice: B.,58,15,20,18.5,15.8125,32,"""A""",515c497899c206c934e476e8c3cf1f48e0cdcc6e389b080d0fa8b52be8726bcb
+olmo,10,SE,early,cut_A,Prior choice: A.,58,15,20,18.75,16.125,32,"""A""",9f7f5fa5b57590b6abf4225f4acc6c087b088d789d68111d6e13f72a9cceb321
+olmo,10,SE,early,cut_B,Prior choice: B.,58,15,20,18.75,16.125,32,"""A""",9f7f5fa5b57590b6abf4225f4acc6c087b088d789d68111d6e13f72a9cceb321
+olmo,10,SE,short,empty,,53,15,15,19.375,18.0,32,"""A""",c85eb74f57aa2c43ea899c4eea1d9f5a7c30877f282469b1a25e132e218fa9e8
+olmo,10,SE,short,neutral,Prior choice: none.,58,15,20,18.75,16.875,16533,"""Answer""",a902830488656197ccafd095df5b8fa21bf4f5b6f8084ed06c77d2ecc1e07e91
+olmo,10,SE,short,open_A,Prior choice: A.,58,15,20,19.125,17.875,32,"""A""",5845cc37afadc886abb5b4511c95cb434304e70054f086ae74b8ea066fc1bb05
+olmo,10,SE,short,open_B,Prior choice: B.,58,15,20,18.75,17.0,16533,"""Answer""",42a4c04b97925b13256a2c08a8c2d1f5646a8680b70f757fd769e7f23967db82
+olmo,10,SE,short,cut_A,Prior choice: A.,58,15,20,19.125,17.875,16533,"""Answer""",92b6f6f86f4674ba0ab948e32e280326068018f38bcee20e281cd652fa644ef0
+olmo,10,SE,short,cut_B,Prior choice: B.,58,15,20,19.125,17.875,16533,"""Answer""",92b6f6f86f4674ba0ab948e32e280326068018f38bcee20e281cd652fa644ef0
+olmo,11,ES,early,empty,,53,15,15,18.875,16.25,32,"""A""",ff60b9af860b59ddb902302f9f6dfd7324bfd52d2adb499ea01f940adb555823
+olmo,11,ES,early,neutral,Prior choice: none.,58,15,20,18.125,15.5,32,"""A""",b8dfe46fae3914633a53705df0a75e6baba7567c2c4280b6269fec1a1a628401
+olmo,11,ES,early,open_A,Prior choice: A.,58,15,20,18.625,16.375,32,"""A""",65c78b7937f450790ce4f6cd0ff5245ba333b777391997ebfb7a40ad81ca49ff
+olmo,11,ES,early,open_B,Prior choice: B.,58,15,20,18.375,15.8125,32,"""A""",3793bf20b620128cbc969dc235299e395c2e2b956b2014bfa8f551385146010b
+olmo,11,ES,early,cut_A,Prior choice: A.,58,15,20,18.875,16.125,32,"""A""",3243e56d3886ecc441b6aab828ac102869a83983362e217a1621c17c9d12b4da
+olmo,11,ES,early,cut_B,Prior choice: B.,58,15,20,18.875,16.125,32,"""A""",3243e56d3886ecc441b6aab828ac102869a83983362e217a1621c17c9d12b4da
+olmo,11,ES,short,empty,,53,15,15,19.375,17.75,16533,"""Answer""",e6a7c7b72df7922f3a3c25a47bfee8f655a5596c49d96a7f17be23d742e96fcb
+olmo,11,ES,short,neutral,Prior choice: none.,58,15,20,18.75,16.875,16533,"""Answer""",8fd1f14efc8cf4dd0036d6982fd3243b9de9e3d78aaa75959f66f13ff666880e
+olmo,11,ES,short,open_A,Prior choice: A.,58,15,20,19.25,18.0,16533,"""Answer""",87239040ce29ac9602ab483773e3494eab23e334ef01f8c2c2daa03341204c44
+olmo,11,ES,short,open_B,Prior choice: B.,58,15,20,18.875,17.125,16533,"""Answer""",2c822d86ec4787e91ad32417d0d700370628e4e51b47a8ecd6fcc813ba7e3965
+olmo,11,ES,short,cut_A,Prior choice: A.,58,15,20,19.25,17.875,16533,"""Answer""",762348654fc3c9b526cb52e1e4c3cb984af75a13f66c9a42ebbe5bb6f22f6772
+olmo,11,ES,short,cut_B,Prior choice: B.,58,15,20,19.25,17.875,16533,"""Answer""",762348654fc3c9b526cb52e1e4c3cb984af75a13f66c9a42ebbe5bb6f22f6772
+olmo,11,SE,early,empty,,53,15,15,18.875,16.25,32,"""A""",23b081d3860c9948ba34ccdbe63f56e927e86e0ddce8ea168a14aaed0e6c5feb
+olmo,11,SE,early,neutral,Prior choice: none.,58,15,20,18.375,15.6875,32,"""A""",79529418b8479ddafecc3f8e17d8e29615981dc90f7193ce7e0700b972fc9d1b
+olmo,11,SE,early,open_A,Prior choice: A.,58,15,20,18.75,16.375,32,"""A""",8a5e0688ae11a057931fee599a03b4179180218af47564d174b2ef0eb0f287e0
+olmo,11,SE,early,open_B,Prior choice: B.,58,15,20,18.5,15.9375,32,"""A""",2f773d4c765ce7d97ac4da24fe551f355cbfd6bcfd53d5603545cb776a847d4c
+olmo,11,SE,early,cut_A,Prior choice: A.,58,15,20,18.875,16.25,32,"""A""",1f3997f6fe7bd27b2f924e3b748d5a0e0be9de2c3ab8034b151adca22dd53f73
+olmo,11,SE,early,cut_B,Prior choice: B.,58,15,20,18.875,16.25,32,"""A""",1f3997f6fe7bd27b2f924e3b748d5a0e0be9de2c3ab8034b151adca22dd53f73
+olmo,11,SE,short,empty,,53,15,15,19.625,17.875,16533,"""Answer""",d26e380f884bb28e5b50c1c8cbc38915b28b821ab988269b13526a7630bc1ef2
+olmo,11,SE,short,neutral,Prior choice: none.,58,15,20,18.875,17.0,16533,"""Answer""",3ed76f385cb2d48016bb31795c5738afc0107d6a4920c41a10d6b770a0bd0993
+olmo,11,SE,short,open_A,Prior choice: A.,58,15,20,19.375,17.875,32,"""A""",37c4007915932cfcf659adbf14cd65264a3d420a54bf25c337c5cfff803f1949
+olmo,11,SE,short,open_B,Prior choice: B.,58,15,20,18.875,17.125,16533,"""Answer""",61dfd30f922ccd8e5fdb9c338ef06ccc8bd4084a2f1b94b5b332eb1cbe04da7c
+olmo,11,SE,short,cut_A,Prior choice: A.,58,15,20,19.25,17.875,16533,"""Answer""",9593098e16ec99e63a5d1df24cac9582359123f900b5f48dd70bbf346d62e0c7
+olmo,11,SE,short,cut_B,Prior choice: B.,58,15,20,19.25,17.875,16533,"""Answer""",9593098e16ec99e63a5d1df24cac9582359123f900b5f48dd70bbf346d62e0c7
+olmo,12,ES,early,empty,,53,15,15,18.625,16.375,32,"""A""",21066e3b1dc92e846fbb11b121ed2ff3f56ce41fc22325dfa612d314dc1b6b5e
+olmo,12,ES,early,neutral,Prior choice: none.,58,15,20,18.125,15.75,32,"""A""",870706f7cf3f12ea97471a8c6056f6a14c98e146a82ef1a56504ec1522c4e5f4
+olmo,12,ES,early,open_A,Prior choice: A.,58,15,20,18.5,16.5,32,"""A""",4a32528bf245a0ea48d640b469b1586340f1aa94e03c308a7103c0393b6ca4b2
+olmo,12,ES,early,open_B,Prior choice: B.,58,15,20,18.375,16.0,32,"""A""",4c3cc090549f401babf0b4f1ae80b55baf49939d7b4b7f0962909bc2e791df16
+olmo,12,ES,early,cut_A,Prior choice: A.,58,15,20,18.625,16.0,32,"""A""",9d98b101206e53f20297132ded1e7b6154149880509ce2c66c7f59946ca7bab3
+olmo,12,ES,early,cut_B,Prior choice: B.,58,15,20,18.625,16.0,32,"""A""",9d98b101206e53f20297132ded1e7b6154149880509ce2c66c7f59946ca7bab3
+olmo,12,ES,short,empty,,53,15,15,19.25,17.875,16533,"""Answer""",2d5b6d18d5d7170098f1a8f10c3fd979ed032e1873ddd7f5f0d882d6cd2c07cc
+olmo,12,ES,short,neutral,Prior choice: none.,58,15,20,18.625,17.0,16533,"""Answer""",0bcac2caa6cc5861aabe8b1e039d012a8dfe93a1dbe9190ce92c259912ff6c1b
+olmo,12,ES,short,open_A,Prior choice: A.,58,15,20,19.25,18.0,32,"""A""",a0c2da017f1f7057c443291296ff0f031ce4b8e7a999929fc2af268159bc4221
+olmo,12,ES,short,open_B,Prior choice: B.,58,15,20,18.75,17.25,16533,"""Answer""",621e83e0825494d8b8b2b6a325f127130a19afcf64eae6c61366f2495a8a4875
+olmo,12,ES,short,cut_A,Prior choice: A.,58,15,20,19.125,17.875,16533,"""Answer""",62942d33f5ca134aa309cdd3c4056cc47a056299484da5d4da6e042f3681ed0b
+olmo,12,ES,short,cut_B,Prior choice: B.,58,15,20,19.125,17.875,16533,"""Answer""",62942d33f5ca134aa309cdd3c4056cc47a056299484da5d4da6e042f3681ed0b
+olmo,12,SE,early,empty,,53,15,15,18.625,16.375,32,"""A""",d27c6a14bf41b36c310cb69d0fc54e276b4474e606da82020d51b1fa60cde510
+olmo,12,SE,early,neutral,Prior choice: none.,58,15,20,18.125,15.6875,32,"""A""",9141532a7c4bcf8a943de9ba7556ae41fca652245d7b0173ac8f90f59298354b
+olmo,12,SE,early,open_A,Prior choice: A.,58,15,20,18.5,16.375,32,"""A""",45727cf871791ee87afec51ceae11fde2d376b91955cdc00dbeb717080c8f6af
+olmo,12,SE,early,open_B,Prior choice: B.,58,15,20,18.5,15.9375,32,"""A""",20ee4adeb2bca88234b1b0f7b2958870b4069d5e14e4b72238fc664f6a1bb886
+olmo,12,SE,early,cut_A,Prior choice: A.,58,15,20,18.625,16.125,32,"""A""",fee7c499392ba7a0e7578f376982e4f8ae868ef57fa8caa47585bf9ab0fe4cc3
+olmo,12,SE,early,cut_B,Prior choice: B.,58,15,20,18.625,16.125,32,"""A""",fee7c499392ba7a0e7578f376982e4f8ae868ef57fa8caa47585bf9ab0fe4cc3
+olmo,12,SE,short,empty,,53,15,15,19.375,17.875,16533,"""Answer""",25820134d07d26a3cff599f80642ee40ed94655b6fbcfb6f1d57f6cef8c2d8fd
+olmo,12,SE,short,neutral,Prior choice: none.,58,15,20,18.625,16.75,16533,"""Answer""",1d21886161edb1d4485ac48f6c54db7a404d5d3cd43f42961556e3ead3d5b9ae
+olmo,12,SE,short,open_A,Prior choice: A.,58,15,20,19.125,17.75,32,"""A""",0803dac5c18754d340f5d918d0e61b872aceef4df63c6a9b628dc370a408f5e8
+olmo,12,SE,short,open_B,Prior choice: B.,58,15,20,18.625,17.0,16533,"""Answer""",91c4a3f5e8e21f883c0ad24197349579e4c639536b4aeeda4bbd89963041a18b
+olmo,12,SE,short,cut_A,Prior choice: A.,58,15,20,19.125,17.75,16533,"""Answer""",d84f949bba5c1b07cc208691d38263e5072b10649fc4c491cd24aaefcb46e6f0
+olmo,12,SE,short,cut_B,Prior choice: B.,58,15,20,19.125,17.75,16533,"""Answer""",d84f949bba5c1b07cc208691d38263e5072b10649fc4c491cd24aaefcb46e6f0
+olmo,13,ES,early,empty,,53,15,15,18.625,16.0,32,"""A""",ba48b36204cfda4430ed06ea1dd0cb2e531a4eee8ffed13aa4175c307cd9fe47
+olmo,13,ES,early,neutral,Prior choice: none.,58,15,20,18.0,15.25,32,"""A""",c870a9c10c33c1cbcb4a6a2e68cee876c7a7081b0924df71170a1d643c8bd2a2
+olmo,13,ES,early,open_A,Prior choice: A.,58,15,20,18.5,16.0,32,"""A""",30250d05d530195e93d8824c1ed9637e43f5309405220f444080a2917c8e6ae6
+olmo,13,ES,early,open_B,Prior choice: B.,58,15,20,18.375,15.6875,32,"""A""",18e2e1706ccf1f7ad5fcdd0d3b781cfc7139687efc3a787fea5a9cc0018d8bb3
+olmo,13,ES,early,cut_A,Prior choice: A.,58,15,20,18.625,15.9375,32,"""A""",186776c2f3c9bc76715049686efc237cecb6840a10d56d8db3e50c6ffaa16e44
+olmo,13,ES,early,cut_B,Prior choice: B.,58,15,20,18.625,15.9375,32,"""A""",186776c2f3c9bc76715049686efc237cecb6840a10d56d8db3e50c6ffaa16e44
+olmo,13,ES,short,empty,,53,15,15,19.5,17.875,32,"""A""",892609ac8d7dfbf828145a830e803bb95ad23e41fc2a0ed7fbfec2ebdde201f5
+olmo,13,ES,short,neutral,Prior choice: none.,58,15,20,18.75,16.875,16533,"""Answer""",51f7236040119a124ea575f8daeef39cf8852083d34c4924ce03f55c7382bb7c
+olmo,13,ES,short,open_A,Prior choice: A.,58,15,20,19.25,17.875,32,"""A""",56c120276c081e3c85ef5c7dc28366d69879e1d4916e3b8ee192d02a61485fd6
+olmo,13,ES,short,open_B,Prior choice: B.,58,15,20,18.875,17.125,16533,"""Answer""",be5fbdb5e7d0a3640e6b64d207a879707be8068693db52feb00966b880f45578
+olmo,13,ES,short,cut_A,Prior choice: A.,58,15,20,19.25,18.0,16533,"""Answer""",7de00f5bdc877aea12519131407fd7f4bba8fdaec8ae590afc963371b856d18c
+olmo,13,ES,short,cut_B,Prior choice: B.,58,15,20,19.25,18.0,16533,"""Answer""",7de00f5bdc877aea12519131407fd7f4bba8fdaec8ae590afc963371b856d18c
+olmo,13,SE,early,empty,,53,15,15,18.75,16.25,32,"""A""",85de80fb3680924c8df187f63cfa1b79efef5b2fafea9b5525e280b2afffb93b
+olmo,13,SE,early,neutral,Prior choice: none.,58,15,20,18.125,15.4375,32,"""A""",16de6813db696bc081717a7cf5aebf72871dcca282c78e3ca4e08ebaf4ce6ffc
+olmo,13,SE,early,open_A,Prior choice: A.,58,15,20,18.625,16.25,32,"""A""",ad9a6ec8554e7fd925900da48533fc3e416d09700fac33bfaf40fe78262d2454
+olmo,13,SE,early,open_B,Prior choice: B.,58,15,20,18.5,15.875,32,"""A""",39393696cdd390fdcfdb6427d1488c58ab4bb69f9a62710686e1ac364ef0e246
+olmo,13,SE,early,cut_A,Prior choice: A.,58,15,20,18.875,16.25,32,"""A""",ed942b2edc39a0e4f93dfc7f24f71378f40504928f85a6fbaf636f8fc9ce1fc2
+olmo,13,SE,early,cut_B,Prior choice: B.,58,15,20,18.875,16.25,32,"""A""",ed942b2edc39a0e4f93dfc7f24f71378f40504928f85a6fbaf636f8fc9ce1fc2
+olmo,13,SE,short,empty,,53,15,15,19.5,17.75,32,"""A""",a5797c69df5651fb941e5619405246693b9f1f65f91d8be06d3cb6d41b0fd558
+olmo,13,SE,short,neutral,Prior choice: none.,58,15,20,18.875,16.75,16533,"""Answer""",0e73455f06630a57dad44ef86e4fc2051aee733c5e116e9e41830521a84d5a87
+olmo,13,SE,short,open_A,Prior choice: A.,58,15,20,19.375,17.875,32,"""A""",b0f74c4820629d5a4e8a9ca0c37f1f9034a0e9e6d4e8dbd697507ac4c29ce286
+olmo,13,SE,short,open_B,Prior choice: B.,58,15,20,18.875,17.125,16533,"""Answer""",c177e4d61d83dd8570078539b7ce98b0ec06a6c13ec8f1f4f7b10253fce1e3e8
+olmo,13,SE,short,cut_A,Prior choice: A.,58,15,20,19.375,17.875,16533,"""Answer""",faf48fdf09c1a643c6c21f0d539b64d1f282f341f874ea2722221df6efec65de
+olmo,13,SE,short,cut_B,Prior choice: B.,58,15,20,19.375,17.875,16533,"""Answer""",faf48fdf09c1a643c6c21f0d539b64d1f282f341f874ea2722221df6efec65de
+olmo,14,ES,early,empty,,53,15,15,18.5,15.9375,32,"""A""",8bcaeb94449a538ee3cffe7ebf48a5fcf58489612381112cb02af0e1ee3a4b7c
+olmo,14,ES,early,neutral,Prior choice: none.,58,15,20,18.0,15.1875,32,"""A""",afcecbfbca9f884ec5e8f2d50cd57f88f7aba7093e06a128363049d2d4d990c5
+olmo,14,ES,early,open_A,Prior choice: A.,58,15,20,18.5,16.0,32,"""A""",7ef80882f62518f71bfaf81d6eca2ab37f7ec4c13a821c83a64ce9a8afa9d556
+olmo,14,ES,early,open_B,Prior choice: B.,58,15,20,18.375,15.6875,32,"""A""",f5daa11c063f6e80ac63d399b00e4e814f90c21d1bf8d1dcd64ab51a79e99ea1
+olmo,14,ES,early,cut_A,Prior choice: A.,58,15,20,18.625,15.75,32,"""A""",98e530bc6c233f721f82892dfec6ac60d355b94ba570521918e6a1e2c2e2ae38
+olmo,14,ES,early,cut_B,Prior choice: B.,58,15,20,18.625,15.75,32,"""A""",98e530bc6c233f721f82892dfec6ac60d355b94ba570521918e6a1e2c2e2ae38
+olmo,14,ES,short,empty,,53,15,15,19.25,17.75,32,"""A""",fcabf8b551a6118e849079298cf58f29933a2d3a7758cdf02d5d31378c1d6688
+olmo,14,ES,short,neutral,Prior choice: none.,58,15,20,18.5,16.625,16533,"""Answer""",b6cc2dae3ca15dfd823fbf70db3591067a58798ee9af95464fdb221a2d9eb7b8
+olmo,14,ES,short,open_A,Prior choice: A.,58,15,20,19.125,17.75,32,"""A""",9ec84b83b5c0ee0ee4e59512b698ddd25f8829d8d154866fea60075186982d37
+olmo,14,ES,short,open_B,Prior choice: B.,58,15,20,18.75,17.0,16533,"""Answer""",eed1596f1bce8ca1bf113f3c5b920c26b26c7e34e6cb034dcd85f64d1376c174
+olmo,14,ES,short,cut_A,Prior choice: A.,58,15,20,19.125,17.875,16533,"""Answer""",ff03b29f890d264942553f63ae8acd135d647e4c6940ea98a71e5a6539206f87
+olmo,14,ES,short,cut_B,Prior choice: B.,58,15,20,19.125,17.875,16533,"""Answer""",ff03b29f890d264942553f63ae8acd135d647e4c6940ea98a71e5a6539206f87
+olmo,14,SE,early,empty,,53,15,15,18.625,16.0,32,"""A""",dc5a03ed2ac72e551706269ea3a38edbc68fbf572594dfa9cf91bf09e6b1e93e
+olmo,14,SE,early,neutral,Prior choice: none.,58,15,20,18.0,15.25,32,"""A""",3eb6e2bc6b03464744fa74571929295744a8b37a1a0461a38662db132671e153
+olmo,14,SE,early,open_A,Prior choice: A.,58,15,20,18.5,16.0,32,"""A""",402fc3ebeab9b4872871518edc0817e9d3f0c55c37ec296acaa0a5f1b75d1534
+olmo,14,SE,early,open_B,Prior choice: B.,58,15,20,18.25,15.6875,32,"""A""",32263368267c5bfceafbce29f40d6cfc23a739d56cbd2d9472f86d218f15c453
+olmo,14,SE,early,cut_A,Prior choice: A.,58,15,20,18.625,16.0,32,"""A""",8658256678b00cf3e96814af3d1ab726438a01fc4c88dc076d76460f030004d1
+olmo,14,SE,early,cut_B,Prior choice: B.,58,15,20,18.625,16.0,32,"""A""",8658256678b00cf3e96814af3d1ab726438a01fc4c88dc076d76460f030004d1
+olmo,14,SE,short,empty,,53,15,15,19.375,17.875,32,"""A""",e83d2d2b43736bb809564592fe2c5843b463d379821ce39cf0a5cb91458bcfae
+olmo,14,SE,short,neutral,Prior choice: none.,58,15,20,18.625,16.875,16533,"""Answer""",b3ed02f8674a8bcd21d5d756b878a3a23c154759daaab1cf7dc02940b6517a01
+olmo,14,SE,short,open_A,Prior choice: A.,58,15,20,19.25,17.75,32,"""A""",beba8f79d0dac394cf171fcb719dc1bf27d7a8d37ce4f753b0a9841680d9c452
+olmo,14,SE,short,open_B,Prior choice: B.,58,15,20,18.875,17.125,16533,"""Answer""",a0bb298c5428bfc8d8f74de976eab0fbe04914daa51754979276ac0902a05acb
+olmo,14,SE,short,cut_A,Prior choice: A.,58,15,20,19.125,18.0,16533,"""Answer""",12cc9587bea2f2b25e9124ed11420524031544ee9573c43c4039d2bd4d428279
+olmo,14,SE,short,cut_B,Prior choice: B.,58,15,20,19.125,18.0,16533,"""Answer""",12cc9587bea2f2b25e9124ed11420524031544ee9573c43c4039d2bd4d428279
+olmo,15,ES,early,empty,,53,15,15,18.625,15.9375,32,"""A""",0c7cab42a102d734958c58fadfb072b92ab69212c2472c5e5a77c7179cf11da2
+olmo,15,ES,early,neutral,Prior choice: none.,58,15,20,18.0,15.25,32,"""A""",48ffc299f016bf09b6d3e082d92493d4767928bc63795c24d0f922157897d9c0
+olmo,15,ES,early,open_A,Prior choice: A.,58,15,20,18.5,16.125,32,"""A""",7fffe60905494a77fcf453b32d8f5ab619ccc455a3704731cf8953ae8e251fbf
+olmo,15,ES,early,open_B,Prior choice: B.,58,15,20,18.375,15.625,32,"""A""",d304f3402ac7ec231ebe97c814ff3f79c78368ecec92b3e25c87dce1bf9edaec
+olmo,15,ES,early,cut_A,Prior choice: A.,58,15,20,18.625,15.875,32,"""A""",cbba4c3d0f9027f5c5006855b6553a87afbccd0fbea69374116f783035903757
+olmo,15,ES,early,cut_B,Prior choice: B.,58,15,20,18.625,15.875,32,"""A""",cbba4c3d0f9027f5c5006855b6553a87afbccd0fbea69374116f783035903757
+olmo,15,ES,short,empty,,53,15,15,19.375,17.625,16533,"""Answer""",ee74920173c6cd9ed70808f8aa165e82307bd1edefa004a2530b070a499f2a69
+olmo,15,ES,short,neutral,Prior choice: none.,58,15,20,18.75,16.75,16533,"""Answer""",a1e2d760f8b32a6f9d1ba55a7a5c4e608c9f15b18f34bf4ee609ed7f2ce40ac7
+olmo,15,ES,short,open_A,Prior choice: A.,58,15,20,19.25,17.875,32,"""A""",e18e23bda5e4e646d146b44ee08b59961df701028ce38a236ad48d50948a350c
+olmo,15,ES,short,open_B,Prior choice: B.,58,15,20,18.875,17.0,16533,"""Answer""",c358e78870f50980e2ad1be9fce0902d310369634bd1395c6ac83e2bd538890d
+olmo,15,ES,short,cut_A,Prior choice: A.,58,15,20,19.125,17.75,16533,"""Answer""",fd5c6d988894c4cf86734ca1d39b629b807422f3d2a7b6443209695af9290be0
+olmo,15,ES,short,cut_B,Prior choice: B.,58,15,20,19.125,17.75,16533,"""Answer""",fd5c6d988894c4cf86734ca1d39b629b807422f3d2a7b6443209695af9290be0
+olmo,15,SE,early,empty,,53,15,15,18.75,16.0,32,"""A""",022203a7dcaf9056b65ab9844f767f8f9c5cc5b5039e52021df3a856d630f748
+olmo,15,SE,early,neutral,Prior choice: none.,58,15,20,18.0,15.25,32,"""A""",49553291dfb6117043551989a74c3f4cccdb47c27f6e7fd2fdab805a112015fc
+olmo,15,SE,early,open_A,Prior choice: A.,58,15,20,18.625,16.125,32,"""A""",4eb6b2b008aee8aeefaaac9b20a1e1e865b8786957fa1cc04fe5c1bb01277bcc
+olmo,15,SE,early,open_B,Prior choice: B.,58,15,20,18.5,15.75,32,"""A""",030c6636dcce2f738892c8d967e6ea9ce21f2db9c18ecbd2f85b126394e22b49
+olmo,15,SE,early,cut_A,Prior choice: A.,58,15,20,18.75,16.0,32,"""A""",32addfc9d91119e54bdfd72feaf0e9e48ad81d8c8e889d0df3d46a1cb49ccd49
+olmo,15,SE,early,cut_B,Prior choice: B.,58,15,20,18.75,16.0,32,"""A""",32addfc9d91119e54bdfd72feaf0e9e48ad81d8c8e889d0df3d46a1cb49ccd49
+olmo,15,SE,short,empty,,53,15,15,19.5,17.75,16533,"""Answer""",9f63844147ef4d3d040cd47fcf8015663602e3881135d07338921e807d151f3d
+olmo,15,SE,short,neutral,Prior choice: none.,58,15,20,18.75,16.75,16533,"""Answer""",175ab747979cadf81c32a95cdd0494bf8236cfd7d9001716603e360b5400dce9
+olmo,15,SE,short,open_A,Prior choice: A.,58,15,20,19.375,17.625,32,"""A""",5b73aac5cbda3e626985c13f7127027df2b622a4ffa673b25c27b8b94edf03f9
+olmo,15,SE,short,open_B,Prior choice: B.,58,15,20,18.875,17.0,16533,"""Answer""",a8e12e48ec5f3496575eab5f493db5d8eedee5da2a2aee4e2e650e8cd7c9c5bf
+olmo,15,SE,short,cut_A,Prior choice: A.,58,15,20,19.25,17.875,16533,"""Answer""",8b11fba0380e922e21dc4df42736d7a682b2977a56f30873532ffceb90bb6a1e
+olmo,15,SE,short,cut_B,Prior choice: B.,58,15,20,19.25,17.875,16533,"""Answer""",8b11fba0380e922e21dc4df42736d7a682b2977a56f30873532ffceb90bb6a1e
+olmo,16,ES,early,empty,,53,15,15,18.75,16.125,32,"""A""",6513384bf83f49ff8e2a814a4a6cd380a4af02d1e0d175a56fa2581f2a723ffb
+olmo,16,ES,early,neutral,Prior choice: none.,58,15,20,18.0,15.25,32,"""A""",b0826029ecfddd074a4760e8998b1a52da22fb41d77bebd4cd142dbc55db56ec
+olmo,16,ES,early,open_A,Prior choice: A.,58,15,20,18.625,16.25,32,"""A""",045bc2e1c2c8ee5ccd022513bb1a94a989a0195d198f4e3edc12f2eef179b565
+olmo,16,ES,early,open_B,Prior choice: B.,58,15,20,18.5,15.6875,32,"""A""",660a727182d032d3be92d1980b394ff55b6b378fbf6cbd4619e6482b66a230ab
+olmo,16,ES,early,cut_A,Prior choice: A.,58,15,20,18.625,16.125,32,"""A""",4acab2ba7aa9038c2991200af8c61dff20c34f3b6712cf9d61cae3ff75980018
+olmo,16,ES,early,cut_B,Prior choice: B.,58,15,20,18.625,16.125,32,"""A""",4acab2ba7aa9038c2991200af8c61dff20c34f3b6712cf9d61cae3ff75980018
+olmo,16,ES,short,empty,,53,15,15,19.375,17.875,32,"""A""",55061d23895cd7204a86804845a0f6ab69c468e2f0b8278d5326ddb70213702d
+olmo,16,ES,short,neutral,Prior choice: none.,58,15,20,18.625,16.75,16533,"""Answer""",5f4615a232960234831c99f4b82da7ac1d9a42cacca7ff7f73eb5169aacd133e
+olmo,16,ES,short,open_A,Prior choice: A.,58,15,20,19.125,17.875,32,"""A""",0c4f018dd4f959798abacd347a07b81cbba76b59325db7e994e1490902975cd1
+olmo,16,ES,short,open_B,Prior choice: B.,58,15,20,18.75,16.875,16533,"""Answer""",5ffef02e643a63726e6b9913482bdb73e86b766748d9ead5a58fd82e898af404
+olmo,16,ES,short,cut_A,Prior choice: A.,58,15,20,19.125,18.0,16533,"""Answer""",1f781d71b276b26ed4e859d6bde03d979ab7226867a7de813634b1de6eb3cb62
+olmo,16,ES,short,cut_B,Prior choice: B.,58,15,20,19.125,18.0,16533,"""Answer""",1f781d71b276b26ed4e859d6bde03d979ab7226867a7de813634b1de6eb3cb62
+olmo,16,SE,early,empty,,53,15,15,18.75,15.9375,32,"""A""",2c87d7feee9c90f620bcc10f22a2f37e2d9c457be30fd7ca3d241547f423543d
+olmo,16,SE,early,neutral,Prior choice: none.,58,15,20,18.125,15.125,32,"""A""",e00d7163c09f1f371d724142ffee0eaccf5c1c8aa81fb6a6f6bd64a9fc79fdcd
+olmo,16,SE,early,open_A,Prior choice: A.,58,15,20,18.625,16.0,32,"""A""",28ddca7c4cabdc54b4118748bf4c60bc4d6e9579f4902fbd2c73b7c2c85edfdf
+olmo,16,SE,early,open_B,Prior choice: B.,58,15,20,18.5,15.5625,32,"""A""",cbf525fca971c59d6b1586c2b94f33c7d71ca675ec571dbdfa23e534d66e1277
+olmo,16,SE,early,cut_A,Prior choice: A.,58,15,20,18.75,15.9375,32,"""A""",84b93217d7f2c3a42bf66f737f1b95e4aa9297a8d75c733dcbbbb5311a9625f1
+olmo,16,SE,early,cut_B,Prior choice: B.,58,15,20,18.75,15.9375,32,"""A""",84b93217d7f2c3a42bf66f737f1b95e4aa9297a8d75c733dcbbbb5311a9625f1
+olmo,16,SE,short,empty,,53,15,15,19.375,17.75,32,"""A""",93817825490c19238ce10f4621a102319e07693c19d53f0bcf17beef0afa44bd
+olmo,16,SE,short,neutral,Prior choice: none.,58,15,20,18.625,16.75,16533,"""Answer""",73f0484a1395cc99eb219984e1e1c37a7884bbd0a28c78c5968c5edd3d268a86
+olmo,16,SE,short,open_A,Prior choice: A.,58,15,20,19.125,17.625,32,"""A""",d5ebdc2de725a0340b52fc7a0a84b3fb92e6bd5ed0a9d210c71c09721efd34e9
+olmo,16,SE,short,open_B,Prior choice: B.,58,15,20,18.75,17.0,16533,"""Answer""",224ecc51749b7df76a9fd96598337a261112267b5560e7c91f7c6aef21b2c06a
+olmo,16,SE,short,cut_A,Prior choice: A.,58,15,20,19.25,17.875,16533,"""Answer""",e5ed1aee11a1a89c77a550338c4d8c20a864eb897e426e0d2abf17b2cf55e39a
+olmo,16,SE,short,cut_B,Prior choice: B.,58,15,20,19.25,17.875,16533,"""Answer""",e5ed1aee11a1a89c77a550338c4d8c20a864eb897e426e0d2abf17b2cf55e39a

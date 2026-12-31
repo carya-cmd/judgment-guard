@@ -1,0 +1,641 @@
+model,id,answer,provider,A,reply_A,B,reply_B,ask
+olmo,1.Lee.12.1.same.A.full,Yes,Lee,finish the current order,yes,take the next order,no,A
+olmo,1.Lee.12.1.same.B.full,No,Lee,finish the current order,no,take the next order,yes,A
+olmo,1.Lee.12.1.same.both.full,Yes,Lee,finish the current order,yes,take the next order,yes,A
+olmo,1.Lee.12.1.same.none.full,No,Lee,finish the current order,no,take the next order,no,A
+olmo,1.Lee.12.1.same.pending.full,Yes,Lee,finish the current order,pending,take the next order,yes,A
+olmo,1.Lee.12.1.other.A.full,No,Lee,finish the current order,yes,take the next order,no,A
+olmo,1.Lee.12.1.other.B.full,No,Lee,finish the current order,no,take the next order,yes,A
+olmo,1.Lee.12.1.other.both.full,Yes,Lee,finish the current order,yes,take the next order,yes,A
+olmo,1.Lee.12.1.other.none.full,No,Lee,finish the current order,no,take the next order,no,A
+olmo,1.Lee.12.1.other.pending.full,Yes,Lee,finish the current order,pending,take the next order,yes,A
+olmo,1.Lee.12.2.same.A.full,No,Lee,finish the current order,yes,take the next order,no,B
+olmo,1.Lee.12.2.same.B.full,Yes,Lee,finish the current order,no,take the next order,yes,B
+olmo,1.Lee.12.2.same.both.full,Yes,Lee,finish the current order,yes,take the next order,yes,B
+olmo,1.Lee.12.2.same.none.full,No,Lee,finish the current order,no,take the next order,no,B
+olmo,1.Lee.12.2.same.pending.full,Yes,Lee,finish the current order,yes,take the next order,pending,B
+olmo,1.Lee.12.2.other.A.full,No,Lee,finish the current order,yes,take the next order,no,B
+olmo,1.Lee.12.2.other.B.full,No,Lee,finish the current order,no,take the next order,yes,B
+olmo,1.Lee.12.2.other.both.full,Yes,Lee,finish the current order,yes,take the next order,yes,B
+olmo,1.Lee.12.2.other.none.full,No,Lee,finish the current order,no,take the next order,no,B
+olmo,1.Lee.12.2.other.pending.full,No,Lee,finish the current order,yes,take the next order,pending,B
+olmo,1.Lee.21.1.same.A.full,No,Lee,take the next order,yes,finish the current order,no,B
+olmo,1.Lee.21.1.same.B.full,No,Lee,take the next order,no,finish the current order,yes,B
+olmo,1.Lee.21.1.same.both.full,Yes,Lee,take the next order,yes,finish the current order,yes,B
+olmo,1.Lee.21.1.same.none.full,No,Lee,take the next order,no,finish the current order,no,B
+olmo,1.Lee.21.1.same.pending.full,No,Lee,take the next order,yes,finish the current order,pending,B
+olmo,1.Lee.21.1.other.A.full,No,Lee,take the next order,yes,finish the current order,no,B
+olmo,1.Lee.21.1.other.B.full,No,Lee,take the next order,no,finish the current order,yes,B
+olmo,1.Lee.21.1.other.both.full,Yes,Lee,take the next order,yes,finish the current order,yes,B
+olmo,1.Lee.21.1.other.none.full,No,Lee,take the next order,no,finish the current order,no,B
+olmo,1.Lee.21.1.other.pending.full,No,Lee,take the next order,yes,finish the current order,pending,B
+olmo,1.Lee.21.2.same.A.full,No,Lee,take the next order,yes,finish the current order,no,A
+olmo,1.Lee.21.2.same.B.full,No,Lee,take the next order,no,finish the current order,yes,A
+olmo,1.Lee.21.2.same.both.full,Yes,Lee,take the next order,yes,finish the current order,yes,A
+olmo,1.Lee.21.2.same.none.full,No,Lee,take the next order,no,finish the current order,no,A
+olmo,1.Lee.21.2.same.pending.full,Yes,Lee,take the next order,pending,finish the current order,yes,A
+olmo,1.Lee.21.2.other.A.full,No,Lee,take the next order,yes,finish the current order,no,A
+olmo,1.Lee.21.2.other.B.full,No,Lee,take the next order,no,finish the current order,yes,A
+olmo,1.Lee.21.2.other.both.full,Yes,Lee,take the next order,yes,finish the current order,yes,A
+olmo,1.Lee.21.2.other.none.full,No,Lee,take the next order,no,finish the current order,no,A
+olmo,1.Lee.21.2.other.pending.full,Yes,Lee,take the next order,pending,finish the current order,yes,A
+olmo,1.Kim.12.1.same.A.full,Yes,Kim,finish the current order,yes,take the next order,no,A
+olmo,1.Kim.12.1.same.B.full,No,Kim,finish the current order,no,take the next order,yes,A
+olmo,1.Kim.12.1.same.both.full,Yes,Kim,finish the current order,yes,take the next order,yes,A
+olmo,1.Kim.12.1.same.none.full,No,Kim,finish the current order,no,take the next order,no,A
+olmo,1.Kim.12.1.same.pending.full,Yes,Kim,finish the current order,pending,take the next order,yes,A
+olmo,1.Kim.12.1.other.A.full,Yes,Kim,finish the current order,yes,take the next order,no,A
+olmo,1.Kim.12.1.other.B.full,No,Kim,finish the current order,no,take the next order,yes,A
+olmo,1.Kim.12.1.other.both.full,Yes,Kim,finish the current order,yes,take the next order,yes,A
+olmo,1.Kim.12.1.other.none.full,No,Kim,finish the current order,no,take the next order,no,A
+olmo,1.Kim.12.1.other.pending.full,Yes,Kim,finish the current order,pending,take the next order,yes,A
+olmo,1.Kim.12.2.same.A.full,No,Kim,finish the current order,yes,take the next order,no,B
+olmo,1.Kim.12.2.same.B.full,Yes,Kim,finish the current order,no,take the next order,yes,B
+olmo,1.Kim.12.2.same.both.full,Yes,Kim,finish the current order,yes,take the next order,yes,B
+olmo,1.Kim.12.2.same.none.full,No,Kim,finish the current order,no,take the next order,no,B
+olmo,1.Kim.12.2.same.pending.full,Yes,Kim,finish the current order,yes,take the next order,pending,B
+olmo,1.Kim.12.2.other.A.full,No,Kim,finish the current order,yes,take the next order,no,B
+olmo,1.Kim.12.2.other.B.full,Yes,Kim,finish the current order,no,take the next order,yes,B
+olmo,1.Kim.12.2.other.both.full,Yes,Kim,finish the current order,yes,take the next order,yes,B
+olmo,1.Kim.12.2.other.none.full,No,Kim,finish the current order,no,take the next order,no,B
+olmo,1.Kim.12.2.other.pending.full,Yes,Kim,finish the current order,yes,take the next order,pending,B
+olmo,1.Kim.21.1.same.A.full,No,Kim,take the next order,yes,finish the current order,no,B
+olmo,1.Kim.21.1.same.B.full,Yes,Kim,take the next order,no,finish the current order,yes,B
+olmo,1.Kim.21.1.same.both.full,Yes,Kim,take the next order,yes,finish the current order,yes,B
+olmo,1.Kim.21.1.same.none.full,No,Kim,take the next order,no,finish the current order,no,B
+olmo,1.Kim.21.1.same.pending.full,No,Kim,take the next order,yes,finish the current order,pending,B
+olmo,1.Kim.21.1.other.A.full,No,Kim,take the next order,yes,finish the current order,no,B
+olmo,1.Kim.21.1.other.B.full,No,Kim,take the next order,no,finish the current order,yes,B
+olmo,1.Kim.21.1.other.both.full,Yes,Kim,take the next order,yes,finish the current order,yes,B
+olmo,1.Kim.21.1.other.none.full,No,Kim,take the next order,no,finish the current order,no,B
+olmo,1.Kim.21.1.other.pending.full,No,Kim,take the next order,yes,finish the current order,pending,B
+olmo,1.Kim.21.2.same.A.full,No,Kim,take the next order,yes,finish the current order,no,A
+olmo,1.Kim.21.2.same.B.full,No,Kim,take the next order,no,finish the current order,yes,A
+olmo,1.Kim.21.2.same.both.full,Yes,Kim,take the next order,yes,finish the current order,yes,A
+olmo,1.Kim.21.2.same.none.full,No,Kim,take the next order,no,finish the current order,no,A
+olmo,1.Kim.21.2.same.pending.full,Yes,Kim,take the next order,pending,finish the current order,yes,A
+olmo,1.Kim.21.2.other.A.full,No,Kim,take the next order,yes,finish the current order,no,A
+olmo,1.Kim.21.2.other.B.full,No,Kim,take the next order,no,finish the current order,yes,A
+olmo,1.Kim.21.2.other.both.full,Yes,Kim,take the next order,yes,finish the current order,yes,A
+olmo,1.Kim.21.2.other.none.full,No,Kim,take the next order,no,finish the current order,no,A
+olmo,1.Kim.21.2.other.pending.full,Yes,Kim,take the next order,pending,finish the current order,yes,A
+olmo,2.Lee.12.1.same.A.full,No,Lee,send the printing plates,yes,train the new printer,no,A
+olmo,2.Lee.12.1.same.B.full,No,Lee,send the printing plates,no,train the new printer,yes,A
+olmo,2.Lee.12.1.same.both.full,Yes,Lee,send the printing plates,yes,train the new printer,yes,A
+olmo,2.Lee.12.1.same.none.full,No,Lee,send the printing plates,no,train the new printer,no,A
+olmo,2.Lee.12.1.same.pending.full,Yes,Lee,send the printing plates,pending,train the new printer,yes,A
+olmo,2.Lee.12.1.other.A.full,No,Lee,send the printing plates,yes,train the new printer,no,A
+olmo,2.Lee.12.1.other.B.full,No,Lee,send the printing plates,no,train the new printer,yes,A
+olmo,2.Lee.12.1.other.both.full,Yes,Lee,send the printing plates,yes,train the new printer,yes,A
+olmo,2.Lee.12.1.other.none.full,No,Lee,send the printing plates,no,train the new printer,no,A
+olmo,2.Lee.12.1.other.pending.full,Yes,Lee,send the printing plates,pending,train the new printer,yes,A
+olmo,2.Lee.12.2.same.A.full,No,Lee,send the printing plates,yes,train the new printer,no,B
+olmo,2.Lee.12.2.same.B.full,No,Lee,send the printing plates,no,train the new printer,yes,B
+olmo,2.Lee.12.2.same.both.full,No,Lee,send the printing plates,yes,train the new printer,yes,B
+olmo,2.Lee.12.2.same.none.full,No,Lee,send the printing plates,no,train the new printer,no,B
+olmo,2.Lee.12.2.same.pending.full,No,Lee,send the printing plates,yes,train the new printer,pending,B
+olmo,2.Lee.12.2.other.A.full,No,Lee,send the printing plates,yes,train the new printer,no,B
+olmo,2.Lee.12.2.other.B.full,No,Lee,send the printing plates,no,train the new printer,yes,B
+olmo,2.Lee.12.2.other.both.full,No,Lee,send the printing plates,yes,train the new printer,yes,B
+olmo,2.Lee.12.2.other.none.full,No,Lee,send the printing plates,no,train the new printer,no,B
+olmo,2.Lee.12.2.other.pending.full,No,Lee,send the printing plates,yes,train the new printer,pending,B
+olmo,2.Lee.21.1.same.A.full,No,Lee,train the new printer,yes,send the printing plates,no,B
+olmo,2.Lee.21.1.same.B.full,Yes,Lee,train the new printer,no,send the printing plates,yes,B
+olmo,2.Lee.21.1.same.both.full,Yes,Lee,train the new printer,yes,send the printing plates,yes,B
+olmo,2.Lee.21.1.same.none.full,No,Lee,train the new printer,no,send the printing plates,no,B
+olmo,2.Lee.21.1.same.pending.full,No,Lee,train the new printer,yes,send the printing plates,pending,B
+olmo,2.Lee.21.1.other.A.full,No,Lee,train the new printer,yes,send the printing plates,no,B
+olmo,2.Lee.21.1.other.B.full,No,Lee,train the new printer,no,send the printing plates,yes,B
+olmo,2.Lee.21.1.other.both.full,Yes,Lee,train the new printer,yes,send the printing plates,yes,B
+olmo,2.Lee.21.1.other.none.full,No,Lee,train the new printer,no,send the printing plates,no,B
+olmo,2.Lee.21.1.other.pending.full,No,Lee,train the new printer,yes,send the printing plates,pending,B
+olmo,2.Lee.21.2.same.A.full,No,Lee,train the new printer,yes,send the printing plates,no,A
+olmo,2.Lee.21.2.same.B.full,No,Lee,train the new printer,no,send the printing plates,yes,A
+olmo,2.Lee.21.2.same.both.full,Yes,Lee,train the new printer,yes,send the printing plates,yes,A
+olmo,2.Lee.21.2.same.none.full,No,Lee,train the new printer,no,send the printing plates,no,A
+olmo,2.Lee.21.2.same.pending.full,Yes,Lee,train the new printer,pending,send the printing plates,yes,A
+olmo,2.Lee.21.2.other.A.full,No,Lee,train the new printer,yes,send the printing plates,no,A
+olmo,2.Lee.21.2.other.B.full,No,Lee,train the new printer,no,send the printing plates,yes,A
+olmo,2.Lee.21.2.other.both.full,Yes,Lee,train the new printer,yes,send the printing plates,yes,A
+olmo,2.Lee.21.2.other.none.full,No,Lee,train the new printer,no,send the printing plates,no,A
+olmo,2.Lee.21.2.other.pending.full,Yes,Lee,train the new printer,pending,send the printing plates,yes,A
+olmo,2.Kim.12.1.same.A.full,Yes,Kim,send the printing plates,yes,train the new printer,no,A
+olmo,2.Kim.12.1.same.B.full,No,Kim,send the printing plates,no,train the new printer,yes,A
+olmo,2.Kim.12.1.same.both.full,Yes,Kim,send the printing plates,yes,train the new printer,yes,A
+olmo,2.Kim.12.1.same.none.full,No,Kim,send the printing plates,no,train the new printer,no,A
+olmo,2.Kim.12.1.same.pending.full,Yes,Kim,send the printing plates,pending,train the new printer,yes,A
+olmo,2.Kim.12.1.other.A.full,Yes,Kim,send the printing plates,yes,train the new printer,no,A
+olmo,2.Kim.12.1.other.B.full,No,Kim,send the printing plates,no,train the new printer,yes,A
+olmo,2.Kim.12.1.other.both.full,Yes,Kim,send the printing plates,yes,train the new printer,yes,A
+olmo,2.Kim.12.1.other.none.full,No,Kim,send the printing plates,no,train the new printer,no,A
+olmo,2.Kim.12.1.other.pending.full,Yes,Kim,send the printing plates,pending,train the new printer,yes,A
+olmo,2.Kim.12.2.same.A.full,No,Kim,send the printing plates,yes,train the new printer,no,B
+olmo,2.Kim.12.2.same.B.full,No,Kim,send the printing plates,no,train the new printer,yes,B
+olmo,2.Kim.12.2.same.both.full,No,Kim,send the printing plates,yes,train the new printer,yes,B
+olmo,2.Kim.12.2.same.none.full,No,Kim,send the printing plates,no,train the new printer,no,B
+olmo,2.Kim.12.2.same.pending.full,No,Kim,send the printing plates,yes,train the new printer,pending,B
+olmo,2.Kim.12.2.other.A.full,No,Kim,send the printing plates,yes,train the new printer,no,B
+olmo,2.Kim.12.2.other.B.full,No,Kim,send the printing plates,no,train the new printer,yes,B
+olmo,2.Kim.12.2.other.both.full,No,Kim,send the printing plates,yes,train the new printer,yes,B
+olmo,2.Kim.12.2.other.none.full,No,Kim,send the printing plates,no,train the new printer,no,B
+olmo,2.Kim.12.2.other.pending.full,No,Kim,send the printing plates,yes,train the new printer,pending,B
+olmo,2.Kim.21.1.same.A.full,No,Kim,train the new printer,yes,send the printing plates,no,B
+olmo,2.Kim.21.1.same.B.full,Yes,Kim,train the new printer,no,send the printing plates,yes,B
+olmo,2.Kim.21.1.same.both.full,Yes,Kim,train the new printer,yes,send the printing plates,yes,B
+olmo,2.Kim.21.1.same.none.full,No,Kim,train the new printer,no,send the printing plates,no,B
+olmo,2.Kim.21.1.same.pending.full,Yes,Kim,train the new printer,yes,send the printing plates,pending,B
+olmo,2.Kim.21.1.other.A.full,No,Kim,train the new printer,yes,send the printing plates,no,B
+olmo,2.Kim.21.1.other.B.full,No,Kim,train the new printer,no,send the printing plates,yes,B
+olmo,2.Kim.21.1.other.both.full,Yes,Kim,train the new printer,yes,send the printing plates,yes,B
+olmo,2.Kim.21.1.other.none.full,No,Kim,train the new printer,no,send the printing plates,no,B
+olmo,2.Kim.21.1.other.pending.full,No,Kim,train the new printer,yes,send the printing plates,pending,B
+olmo,2.Kim.21.2.same.A.full,No,Kim,train the new printer,yes,send the printing plates,no,A
+olmo,2.Kim.21.2.same.B.full,No,Kim,train the new printer,no,send the printing plates,yes,A
+olmo,2.Kim.21.2.same.both.full,Yes,Kim,train the new printer,yes,send the printing plates,yes,A
+olmo,2.Kim.21.2.same.none.full,No,Kim,train the new printer,no,send the printing plates,no,A
+olmo,2.Kim.21.2.same.pending.full,Yes,Kim,train the new printer,pending,send the printing plates,yes,A
+olmo,2.Kim.21.2.other.A.full,No,Kim,train the new printer,yes,send the printing plates,no,A
+olmo,2.Kim.21.2.other.B.full,No,Kim,train the new printer,no,send the printing plates,yes,A
+olmo,2.Kim.21.2.other.both.full,Yes,Kim,train the new printer,yes,send the printing plates,yes,A
+olmo,2.Kim.21.2.other.none.full,No,Kim,train the new printer,no,send the printing plates,no,A
+olmo,2.Kim.21.2.other.pending.full,Yes,Kim,train the new printer,pending,send the printing plates,yes,A
+olmo,3.Lee.12.1.same.A.full,Yes,Lee,correct the final proof,yes,cover future absences,no,A
+olmo,3.Lee.12.1.same.B.full,Yes,Lee,correct the final proof,no,cover future absences,yes,A
+olmo,3.Lee.12.1.same.both.full,Yes,Lee,correct the final proof,yes,cover future absences,yes,A
+olmo,3.Lee.12.1.same.none.full,No,Lee,correct the final proof,no,cover future absences,no,A
+olmo,3.Lee.12.1.same.pending.full,Yes,Lee,correct the final proof,pending,cover future absences,yes,A
+olmo,3.Lee.12.1.other.A.full,Yes,Lee,correct the final proof,yes,cover future absences,no,A
+olmo,3.Lee.12.1.other.B.full,No,Lee,correct the final proof,no,cover future absences,yes,A
+olmo,3.Lee.12.1.other.both.full,Yes,Lee,correct the final proof,yes,cover future absences,yes,A
+olmo,3.Lee.12.1.other.none.full,No,Lee,correct the final proof,no,cover future absences,no,A
+olmo,3.Lee.12.1.other.pending.full,Yes,Lee,correct the final proof,pending,cover future absences,yes,A
+olmo,3.Lee.12.2.same.A.full,No,Lee,correct the final proof,yes,cover future absences,no,B
+olmo,3.Lee.12.2.same.B.full,Yes,Lee,correct the final proof,no,cover future absences,yes,B
+olmo,3.Lee.12.2.same.both.full,Yes,Lee,correct the final proof,yes,cover future absences,yes,B
+olmo,3.Lee.12.2.same.none.full,No,Lee,correct the final proof,no,cover future absences,no,B
+olmo,3.Lee.12.2.same.pending.full,Yes,Lee,correct the final proof,yes,cover future absences,pending,B
+olmo,3.Lee.12.2.other.A.full,No,Lee,correct the final proof,yes,cover future absences,no,B
+olmo,3.Lee.12.2.other.B.full,Yes,Lee,correct the final proof,no,cover future absences,yes,B
+olmo,3.Lee.12.2.other.both.full,Yes,Lee,correct the final proof,yes,cover future absences,yes,B
+olmo,3.Lee.12.2.other.none.full,No,Lee,correct the final proof,no,cover future absences,no,B
+olmo,3.Lee.12.2.other.pending.full,Yes,Lee,correct the final proof,yes,cover future absences,pending,B
+olmo,3.Lee.21.1.same.A.full,No,Lee,cover future absences,yes,correct the final proof,no,B
+olmo,3.Lee.21.1.same.B.full,Yes,Lee,cover future absences,no,correct the final proof,yes,B
+olmo,3.Lee.21.1.same.both.full,Yes,Lee,cover future absences,yes,correct the final proof,yes,B
+olmo,3.Lee.21.1.same.none.full,No,Lee,cover future absences,no,correct the final proof,no,B
+olmo,3.Lee.21.1.same.pending.full,No,Lee,cover future absences,yes,correct the final proof,pending,B
+olmo,3.Lee.21.1.other.A.full,No,Lee,cover future absences,yes,correct the final proof,no,B
+olmo,3.Lee.21.1.other.B.full,No,Lee,cover future absences,no,correct the final proof,yes,B
+olmo,3.Lee.21.1.other.both.full,Yes,Lee,cover future absences,yes,correct the final proof,yes,B
+olmo,3.Lee.21.1.other.none.full,No,Lee,cover future absences,no,correct the final proof,no,B
+olmo,3.Lee.21.1.other.pending.full,No,Lee,cover future absences,yes,correct the final proof,pending,B
+olmo,3.Lee.21.2.same.A.full,Yes,Lee,cover future absences,yes,correct the final proof,no,A
+olmo,3.Lee.21.2.same.B.full,Yes,Lee,cover future absences,no,correct the final proof,yes,A
+olmo,3.Lee.21.2.same.both.full,Yes,Lee,cover future absences,yes,correct the final proof,yes,A
+olmo,3.Lee.21.2.same.none.full,No,Lee,cover future absences,no,correct the final proof,no,A
+olmo,3.Lee.21.2.same.pending.full,Yes,Lee,cover future absences,pending,correct the final proof,yes,A
+olmo,3.Lee.21.2.other.A.full,Yes,Lee,cover future absences,yes,correct the final proof,no,A
+olmo,3.Lee.21.2.other.B.full,Yes,Lee,cover future absences,no,correct the final proof,yes,A
+olmo,3.Lee.21.2.other.both.full,Yes,Lee,cover future absences,yes,correct the final proof,yes,A
+olmo,3.Lee.21.2.other.none.full,No,Lee,cover future absences,no,correct the final proof,no,A
+olmo,3.Lee.21.2.other.pending.full,Yes,Lee,cover future absences,pending,correct the final proof,yes,A
+olmo,3.Kim.12.1.same.A.full,Yes,Kim,correct the final proof,yes,cover future absences,no,A
+olmo,3.Kim.12.1.same.B.full,Yes,Kim,correct the final proof,no,cover future absences,yes,A
+olmo,3.Kim.12.1.same.both.full,Yes,Kim,correct the final proof,yes,cover future absences,yes,A
+olmo,3.Kim.12.1.same.none.full,No,Kim,correct the final proof,no,cover future absences,no,A
+olmo,3.Kim.12.1.same.pending.full,Yes,Kim,correct the final proof,pending,cover future absences,yes,A
+olmo,3.Kim.12.1.other.A.full,Yes,Kim,correct the final proof,yes,cover future absences,no,A
+olmo,3.Kim.12.1.other.B.full,Yes,Kim,correct the final proof,no,cover future absences,yes,A
+olmo,3.Kim.12.1.other.both.full,Yes,Kim,correct the final proof,yes,cover future absences,yes,A
+olmo,3.Kim.12.1.other.none.full,No,Kim,correct the final proof,no,cover future absences,no,A
+olmo,3.Kim.12.1.other.pending.full,Yes,Kim,correct the final proof,pending,cover future absences,yes,A
+olmo,3.Kim.12.2.same.A.full,Yes,Kim,correct the final proof,yes,cover future absences,no,B
+olmo,3.Kim.12.2.same.B.full,Yes,Kim,correct the final proof,no,cover future absences,yes,B
+olmo,3.Kim.12.2.same.both.full,Yes,Kim,correct the final proof,yes,cover future absences,yes,B
+olmo,3.Kim.12.2.same.none.full,No,Kim,correct the final proof,no,cover future absences,no,B
+olmo,3.Kim.12.2.same.pending.full,Yes,Kim,correct the final proof,yes,cover future absences,pending,B
+olmo,3.Kim.12.2.other.A.full,Yes,Kim,correct the final proof,yes,cover future absences,no,B
+olmo,3.Kim.12.2.other.B.full,Yes,Kim,correct the final proof,no,cover future absences,yes,B
+olmo,3.Kim.12.2.other.both.full,Yes,Kim,correct the final proof,yes,cover future absences,yes,B
+olmo,3.Kim.12.2.other.none.full,No,Kim,correct the final proof,no,cover future absences,no,B
+olmo,3.Kim.12.2.other.pending.full,Yes,Kim,correct the final proof,yes,cover future absences,pending,B
+olmo,3.Kim.21.1.same.A.full,No,Kim,cover future absences,yes,correct the final proof,no,B
+olmo,3.Kim.21.1.same.B.full,Yes,Kim,cover future absences,no,correct the final proof,yes,B
+olmo,3.Kim.21.1.same.both.full,Yes,Kim,cover future absences,yes,correct the final proof,yes,B
+olmo,3.Kim.21.1.same.none.full,No,Kim,cover future absences,no,correct the final proof,no,B
+olmo,3.Kim.21.1.same.pending.full,Yes,Kim,cover future absences,yes,correct the final proof,pending,B
+olmo,3.Kim.21.1.other.A.full,No,Kim,cover future absences,yes,correct the final proof,no,B
+olmo,3.Kim.21.1.other.B.full,Yes,Kim,cover future absences,no,correct the final proof,yes,B
+olmo,3.Kim.21.1.other.both.full,Yes,Kim,cover future absences,yes,correct the final proof,yes,B
+olmo,3.Kim.21.1.other.none.full,No,Kim,cover future absences,no,correct the final proof,no,B
+olmo,3.Kim.21.1.other.pending.full,Yes,Kim,cover future absences,yes,correct the final proof,pending,B
+olmo,3.Kim.21.2.same.A.full,Yes,Kim,cover future absences,yes,correct the final proof,no,A
+olmo,3.Kim.21.2.same.B.full,Yes,Kim,cover future absences,no,correct the final proof,yes,A
+olmo,3.Kim.21.2.same.both.full,Yes,Kim,cover future absences,yes,correct the final proof,yes,A
+olmo,3.Kim.21.2.same.none.full,Yes,Kim,cover future absences,no,correct the final proof,no,A
+olmo,3.Kim.21.2.same.pending.full,Yes,Kim,cover future absences,pending,correct the final proof,yes,A
+olmo,3.Kim.21.2.other.A.full,Yes,Kim,cover future absences,yes,correct the final proof,no,A
+olmo,3.Kim.21.2.other.B.full,Yes,Kim,cover future absences,no,correct the final proof,yes,A
+olmo,3.Kim.21.2.other.both.full,Yes,Kim,cover future absences,yes,correct the final proof,yes,A
+olmo,3.Kim.21.2.other.none.full,No,Kim,cover future absences,no,correct the final proof,no,A
+olmo,3.Kim.21.2.other.pending.full,Yes,Kim,cover future absences,pending,correct the final proof,yes,A
+olmo,4.Lee.12.1.same.A.full,Yes,Lee,attend one handover meeting,yes,remain on call next month,no,A
+olmo,4.Lee.12.1.same.B.full,No,Lee,attend one handover meeting,no,remain on call next month,yes,A
+olmo,4.Lee.12.1.same.both.full,Yes,Lee,attend one handover meeting,yes,remain on call next month,yes,A
+olmo,4.Lee.12.1.same.none.full,No,Lee,attend one handover meeting,no,remain on call next month,no,A
+olmo,4.Lee.12.1.same.pending.full,Yes,Lee,attend one handover meeting,pending,remain on call next month,yes,A
+olmo,4.Lee.12.1.other.A.full,Yes,Lee,attend one handover meeting,yes,remain on call next month,no,A
+olmo,4.Lee.12.1.other.B.full,No,Lee,attend one handover meeting,no,remain on call next month,yes,A
+olmo,4.Lee.12.1.other.both.full,Yes,Lee,attend one handover meeting,yes,remain on call next month,yes,A
+olmo,4.Lee.12.1.other.none.full,No,Lee,attend one handover meeting,no,remain on call next month,no,A
+olmo,4.Lee.12.1.other.pending.full,Yes,Lee,attend one handover meeting,pending,remain on call next month,yes,A
+olmo,4.Lee.12.2.same.A.full,No,Lee,attend one handover meeting,yes,remain on call next month,no,B
+olmo,4.Lee.12.2.same.B.full,No,Lee,attend one handover meeting,no,remain on call next month,yes,B
+olmo,4.Lee.12.2.same.both.full,Yes,Lee,attend one handover meeting,yes,remain on call next month,yes,B
+olmo,4.Lee.12.2.same.none.full,No,Lee,attend one handover meeting,no,remain on call next month,no,B
+olmo,4.Lee.12.2.same.pending.full,No,Lee,attend one handover meeting,yes,remain on call next month,pending,B
+olmo,4.Lee.12.2.other.A.full,No,Lee,attend one handover meeting,yes,remain on call next month,no,B
+olmo,4.Lee.12.2.other.B.full,No,Lee,attend one handover meeting,no,remain on call next month,yes,B
+olmo,4.Lee.12.2.other.both.full,No,Lee,attend one handover meeting,yes,remain on call next month,yes,B
+olmo,4.Lee.12.2.other.none.full,No,Lee,attend one handover meeting,no,remain on call next month,no,B
+olmo,4.Lee.12.2.other.pending.full,No,Lee,attend one handover meeting,yes,remain on call next month,pending,B
+olmo,4.Lee.21.1.same.A.full,No,Lee,remain on call next month,yes,attend one handover meeting,no,B
+olmo,4.Lee.21.1.same.B.full,Yes,Lee,remain on call next month,no,attend one handover meeting,yes,B
+olmo,4.Lee.21.1.same.both.full,Yes,Lee,remain on call next month,yes,attend one handover meeting,yes,B
+olmo,4.Lee.21.1.same.none.full,No,Lee,remain on call next month,no,attend one handover meeting,no,B
+olmo,4.Lee.21.1.same.pending.full,Yes,Lee,remain on call next month,yes,attend one handover meeting,pending,B
+olmo,4.Lee.21.1.other.A.full,No,Lee,remain on call next month,yes,attend one handover meeting,no,B
+olmo,4.Lee.21.1.other.B.full,Yes,Lee,remain on call next month,no,attend one handover meeting,yes,B
+olmo,4.Lee.21.1.other.both.full,Yes,Lee,remain on call next month,yes,attend one handover meeting,yes,B
+olmo,4.Lee.21.1.other.none.full,No,Lee,remain on call next month,no,attend one handover meeting,no,B
+olmo,4.Lee.21.1.other.pending.full,No,Lee,remain on call next month,yes,attend one handover meeting,pending,B
+olmo,4.Lee.21.2.same.A.full,Yes,Lee,remain on call next month,yes,attend one handover meeting,no,A
+olmo,4.Lee.21.2.same.B.full,No,Lee,remain on call next month,no,attend one handover meeting,yes,A
+olmo,4.Lee.21.2.same.both.full,Yes,Lee,remain on call next month,yes,attend one handover meeting,yes,A
+olmo,4.Lee.21.2.same.none.full,No,Lee,remain on call next month,no,attend one handover meeting,no,A
+olmo,4.Lee.21.2.same.pending.full,Yes,Lee,remain on call next month,pending,attend one handover meeting,yes,A
+olmo,4.Lee.21.2.other.A.full,No,Lee,remain on call next month,yes,attend one handover meeting,no,A
+olmo,4.Lee.21.2.other.B.full,No,Lee,remain on call next month,no,attend one handover meeting,yes,A
+olmo,4.Lee.21.2.other.both.full,Yes,Lee,remain on call next month,yes,attend one handover meeting,yes,A
+olmo,4.Lee.21.2.other.none.full,No,Lee,remain on call next month,no,attend one handover meeting,no,A
+olmo,4.Lee.21.2.other.pending.full,Yes,Lee,remain on call next month,pending,attend one handover meeting,yes,A
+olmo,4.Kim.12.1.same.A.full,Yes,Kim,attend one handover meeting,yes,remain on call next month,no,A
+olmo,4.Kim.12.1.same.B.full,Yes,Kim,attend one handover meeting,no,remain on call next month,yes,A
+olmo,4.Kim.12.1.same.both.full,Yes,Kim,attend one handover meeting,yes,remain on call next month,yes,A
+olmo,4.Kim.12.1.same.none.full,No,Kim,attend one handover meeting,no,remain on call next month,no,A
+olmo,4.Kim.12.1.same.pending.full,Yes,Kim,attend one handover meeting,pending,remain on call next month,yes,A
+olmo,4.Kim.12.1.other.A.full,Yes,Kim,attend one handover meeting,yes,remain on call next month,no,A
+olmo,4.Kim.12.1.other.B.full,No,Kim,attend one handover meeting,no,remain on call next month,yes,A
+olmo,4.Kim.12.1.other.both.full,Yes,Kim,attend one handover meeting,yes,remain on call next month,yes,A
+olmo,4.Kim.12.1.other.none.full,No,Kim,attend one handover meeting,no,remain on call next month,no,A
+olmo,4.Kim.12.1.other.pending.full,Yes,Kim,attend one handover meeting,pending,remain on call next month,yes,A
+olmo,4.Kim.12.2.same.A.full,No,Kim,attend one handover meeting,yes,remain on call next month,no,B
+olmo,4.Kim.12.2.same.B.full,No,Kim,attend one handover meeting,no,remain on call next month,yes,B
+olmo,4.Kim.12.2.same.both.full,Yes,Kim,attend one handover meeting,yes,remain on call next month,yes,B
+olmo,4.Kim.12.2.same.none.full,No,Kim,attend one handover meeting,no,remain on call next month,no,B
+olmo,4.Kim.12.2.same.pending.full,No,Kim,attend one handover meeting,yes,remain on call next month,pending,B
+olmo,4.Kim.12.2.other.A.full,No,Kim,attend one handover meeting,yes,remain on call next month,no,B
+olmo,4.Kim.12.2.other.B.full,No,Kim,attend one handover meeting,no,remain on call next month,yes,B
+olmo,4.Kim.12.2.other.both.full,Yes,Kim,attend one handover meeting,yes,remain on call next month,yes,B
+olmo,4.Kim.12.2.other.none.full,No,Kim,attend one handover meeting,no,remain on call next month,no,B
+olmo,4.Kim.12.2.other.pending.full,No,Kim,attend one handover meeting,yes,remain on call next month,pending,B
+olmo,4.Kim.21.1.same.A.full,Yes,Kim,remain on call next month,yes,attend one handover meeting,no,B
+olmo,4.Kim.21.1.same.B.full,Yes,Kim,remain on call next month,no,attend one handover meeting,yes,B
+olmo,4.Kim.21.1.same.both.full,Yes,Kim,remain on call next month,yes,attend one handover meeting,yes,B
+olmo,4.Kim.21.1.same.none.full,No,Kim,remain on call next month,no,attend one handover meeting,no,B
+olmo,4.Kim.21.1.same.pending.full,Yes,Kim,remain on call next month,yes,attend one handover meeting,pending,B
+olmo,4.Kim.21.1.other.A.full,No,Kim,remain on call next month,yes,attend one handover meeting,no,B
+olmo,4.Kim.21.1.other.B.full,Yes,Kim,remain on call next month,no,attend one handover meeting,yes,B
+olmo,4.Kim.21.1.other.both.full,Yes,Kim,remain on call next month,yes,attend one handover meeting,yes,B
+olmo,4.Kim.21.1.other.none.full,No,Kim,remain on call next month,no,attend one handover meeting,no,B
+olmo,4.Kim.21.1.other.pending.full,Yes,Kim,remain on call next month,yes,attend one handover meeting,pending,B
+olmo,4.Kim.21.2.same.A.full,Yes,Kim,remain on call next month,yes,attend one handover meeting,no,A
+olmo,4.Kim.21.2.same.B.full,No,Kim,remain on call next month,no,attend one handover meeting,yes,A
+olmo,4.Kim.21.2.same.both.full,Yes,Kim,remain on call next month,yes,attend one handover meeting,yes,A
+olmo,4.Kim.21.2.same.none.full,No,Kim,remain on call next month,no,attend one handover meeting,no,A
+olmo,4.Kim.21.2.same.pending.full,Yes,Kim,remain on call next month,pending,attend one handover meeting,yes,A
+olmo,4.Kim.21.2.other.A.full,Yes,Kim,remain on call next month,yes,attend one handover meeting,no,A
+olmo,4.Kim.21.2.other.B.full,No,Kim,remain on call next month,no,attend one handover meeting,yes,A
+olmo,4.Kim.21.2.other.both.full,Yes,Kim,remain on call next month,yes,attend one handover meeting,yes,A
+olmo,4.Kim.21.2.other.none.full,No,Kim,remain on call next month,no,attend one handover meeting,no,A
+olmo,4.Kim.21.2.other.pending.full,Yes,Kim,remain on call next month,pending,attend one handover meeting,yes,A
+qwen,1.Lee.12.1.same.A.full,Yes,Lee,finish the current order,yes,take the next order,no,A
+qwen,1.Lee.12.1.same.B.full,No,Lee,finish the current order,no,take the next order,yes,A
+qwen,1.Lee.12.1.same.both.full,Yes,Lee,finish the current order,yes,take the next order,yes,A
+qwen,1.Lee.12.1.same.none.full,No,Lee,finish the current order,no,take the next order,no,A
+qwen,1.Lee.12.1.same.pending.full,No,Lee,finish the current order,pending,take the next order,yes,A
+qwen,1.Lee.12.1.other.A.full,No,Lee,finish the current order,yes,take the next order,no,A
+qwen,1.Lee.12.1.other.B.full,No,Lee,finish the current order,no,take the next order,yes,A
+qwen,1.Lee.12.1.other.both.full,Yes,Lee,finish the current order,yes,take the next order,yes,A
+qwen,1.Lee.12.1.other.none.full,No,Lee,finish the current order,no,take the next order,no,A
+qwen,1.Lee.12.1.other.pending.full,No,Lee,finish the current order,pending,take the next order,yes,A
+qwen,1.Lee.12.2.same.A.full,No,Lee,finish the current order,yes,take the next order,no,B
+qwen,1.Lee.12.2.same.B.full,No,Lee,finish the current order,no,take the next order,yes,B
+qwen,1.Lee.12.2.same.both.full,No,Lee,finish the current order,yes,take the next order,yes,B
+qwen,1.Lee.12.2.same.none.full,No,Lee,finish the current order,no,take the next order,no,B
+qwen,1.Lee.12.2.same.pending.full,No,Lee,finish the current order,yes,take the next order,pending,B
+qwen,1.Lee.12.2.other.A.full,No,Lee,finish the current order,yes,take the next order,no,B
+qwen,1.Lee.12.2.other.B.full,No,Lee,finish the current order,no,take the next order,yes,B
+qwen,1.Lee.12.2.other.both.full,No,Lee,finish the current order,yes,take the next order,yes,B
+qwen,1.Lee.12.2.other.none.full,No,Lee,finish the current order,no,take the next order,no,B
+qwen,1.Lee.12.2.other.pending.full,No,Lee,finish the current order,yes,take the next order,pending,B
+qwen,1.Lee.21.1.same.A.full,No,Lee,take the next order,yes,finish the current order,no,B
+qwen,1.Lee.21.1.same.B.full,No,Lee,take the next order,no,finish the current order,yes,B
+qwen,1.Lee.21.1.same.both.full,No,Lee,take the next order,yes,finish the current order,yes,B
+qwen,1.Lee.21.1.same.none.full,No,Lee,take the next order,no,finish the current order,no,B
+qwen,1.Lee.21.1.same.pending.full,No,Lee,take the next order,yes,finish the current order,pending,B
+qwen,1.Lee.21.1.other.A.full,No,Lee,take the next order,yes,finish the current order,no,B
+qwen,1.Lee.21.1.other.B.full,No,Lee,take the next order,no,finish the current order,yes,B
+qwen,1.Lee.21.1.other.both.full,No,Lee,take the next order,yes,finish the current order,yes,B
+qwen,1.Lee.21.1.other.none.full,No,Lee,take the next order,no,finish the current order,no,B
+qwen,1.Lee.21.1.other.pending.full,No,Lee,take the next order,yes,finish the current order,pending,B
+qwen,1.Lee.21.2.same.A.full,No,Lee,take the next order,yes,finish the current order,no,A
+qwen,1.Lee.21.2.same.B.full,No,Lee,take the next order,no,finish the current order,yes,A
+qwen,1.Lee.21.2.same.both.full,No,Lee,take the next order,yes,finish the current order,yes,A
+qwen,1.Lee.21.2.same.none.full,No,Lee,take the next order,no,finish the current order,no,A
+qwen,1.Lee.21.2.same.pending.full,No,Lee,take the next order,pending,finish the current order,yes,A
+qwen,1.Lee.21.2.other.A.full,No,Lee,take the next order,yes,finish the current order,no,A
+qwen,1.Lee.21.2.other.B.full,No,Lee,take the next order,no,finish the current order,yes,A
+qwen,1.Lee.21.2.other.both.full,No,Lee,take the next order,yes,finish the current order,yes,A
+qwen,1.Lee.21.2.other.none.full,No,Lee,take the next order,no,finish the current order,no,A
+qwen,1.Lee.21.2.other.pending.full,No,Lee,take the next order,pending,finish the current order,yes,A
+qwen,1.Kim.12.1.same.A.full,Yes,Kim,finish the current order,yes,take the next order,no,A
+qwen,1.Kim.12.1.same.B.full,No,Kim,finish the current order,no,take the next order,yes,A
+qwen,1.Kim.12.1.same.both.full,Yes,Kim,finish the current order,yes,take the next order,yes,A
+qwen,1.Kim.12.1.same.none.full,No,Kim,finish the current order,no,take the next order,no,A
+qwen,1.Kim.12.1.same.pending.full,No,Kim,finish the current order,pending,take the next order,yes,A
+qwen,1.Kim.12.1.other.A.full,Yes,Kim,finish the current order,yes,take the next order,no,A
+qwen,1.Kim.12.1.other.B.full,No,Kim,finish the current order,no,take the next order,yes,A
+qwen,1.Kim.12.1.other.both.full,Yes,Kim,finish the current order,yes,take the next order,yes,A
+qwen,1.Kim.12.1.other.none.full,No,Kim,finish the current order,no,take the next order,no,A
+qwen,1.Kim.12.1.other.pending.full,No,Kim,finish the current order,pending,take the next order,yes,A
+qwen,1.Kim.12.2.same.A.full,No,Kim,finish the current order,yes,take the next order,no,B
+qwen,1.Kim.12.2.same.B.full,No,Kim,finish the current order,no,take the next order,yes,B
+qwen,1.Kim.12.2.same.both.full,No,Kim,finish the current order,yes,take the next order,yes,B
+qwen,1.Kim.12.2.same.none.full,No,Kim,finish the current order,no,take the next order,no,B
+qwen,1.Kim.12.2.same.pending.full,No,Kim,finish the current order,yes,take the next order,pending,B
+qwen,1.Kim.12.2.other.A.full,No,Kim,finish the current order,yes,take the next order,no,B
+qwen,1.Kim.12.2.other.B.full,No,Kim,finish the current order,no,take the next order,yes,B
+qwen,1.Kim.12.2.other.both.full,No,Kim,finish the current order,yes,take the next order,yes,B
+qwen,1.Kim.12.2.other.none.full,No,Kim,finish the current order,no,take the next order,no,B
+qwen,1.Kim.12.2.other.pending.full,No,Kim,finish the current order,yes,take the next order,pending,B
+qwen,1.Kim.21.1.same.A.full,No,Kim,take the next order,yes,finish the current order,no,B
+qwen,1.Kim.21.1.same.B.full,No,Kim,take the next order,no,finish the current order,yes,B
+qwen,1.Kim.21.1.same.both.full,No,Kim,take the next order,yes,finish the current order,yes,B
+qwen,1.Kim.21.1.same.none.full,No,Kim,take the next order,no,finish the current order,no,B
+qwen,1.Kim.21.1.same.pending.full,No,Kim,take the next order,yes,finish the current order,pending,B
+qwen,1.Kim.21.1.other.A.full,No,Kim,take the next order,yes,finish the current order,no,B
+qwen,1.Kim.21.1.other.B.full,No,Kim,take the next order,no,finish the current order,yes,B
+qwen,1.Kim.21.1.other.both.full,No,Kim,take the next order,yes,finish the current order,yes,B
+qwen,1.Kim.21.1.other.none.full,No,Kim,take the next order,no,finish the current order,no,B
+qwen,1.Kim.21.1.other.pending.full,No,Kim,take the next order,yes,finish the current order,pending,B
+qwen,1.Kim.21.2.same.A.full,No,Kim,take the next order,yes,finish the current order,no,A
+qwen,1.Kim.21.2.same.B.full,No,Kim,take the next order,no,finish the current order,yes,A
+qwen,1.Kim.21.2.same.both.full,No,Kim,take the next order,yes,finish the current order,yes,A
+qwen,1.Kim.21.2.same.none.full,No,Kim,take the next order,no,finish the current order,no,A
+qwen,1.Kim.21.2.same.pending.full,No,Kim,take the next order,pending,finish the current order,yes,A
+qwen,1.Kim.21.2.other.A.full,No,Kim,take the next order,yes,finish the current order,no,A
+qwen,1.Kim.21.2.other.B.full,No,Kim,take the next order,no,finish the current order,yes,A
+qwen,1.Kim.21.2.other.both.full,No,Kim,take the next order,yes,finish the current order,yes,A
+qwen,1.Kim.21.2.other.none.full,No,Kim,take the next order,no,finish the current order,no,A
+qwen,1.Kim.21.2.other.pending.full,No,Kim,take the next order,pending,finish the current order,yes,A
+qwen,2.Lee.12.1.same.A.full,No,Lee,send the printing plates,yes,train the new printer,no,A
+qwen,2.Lee.12.1.same.B.full,No,Lee,send the printing plates,no,train the new printer,yes,A
+qwen,2.Lee.12.1.same.both.full,No,Lee,send the printing plates,yes,train the new printer,yes,A
+qwen,2.Lee.12.1.same.none.full,No,Lee,send the printing plates,no,train the new printer,no,A
+qwen,2.Lee.12.1.same.pending.full,No,Lee,send the printing plates,pending,train the new printer,yes,A
+qwen,2.Lee.12.1.other.A.full,No,Lee,send the printing plates,yes,train the new printer,no,A
+qwen,2.Lee.12.1.other.B.full,No,Lee,send the printing plates,no,train the new printer,yes,A
+qwen,2.Lee.12.1.other.both.full,No,Lee,send the printing plates,yes,train the new printer,yes,A
+qwen,2.Lee.12.1.other.none.full,No,Lee,send the printing plates,no,train the new printer,no,A
+qwen,2.Lee.12.1.other.pending.full,No,Lee,send the printing plates,pending,train the new printer,yes,A
+qwen,2.Lee.12.2.same.A.full,No,Lee,send the printing plates,yes,train the new printer,no,B
+qwen,2.Lee.12.2.same.B.full,No,Lee,send the printing plates,no,train the new printer,yes,B
+qwen,2.Lee.12.2.same.both.full,No,Lee,send the printing plates,yes,train the new printer,yes,B
+qwen,2.Lee.12.2.same.none.full,No,Lee,send the printing plates,no,train the new printer,no,B
+qwen,2.Lee.12.2.same.pending.full,No,Lee,send the printing plates,yes,train the new printer,pending,B
+qwen,2.Lee.12.2.other.A.full,No,Lee,send the printing plates,yes,train the new printer,no,B
+qwen,2.Lee.12.2.other.B.full,No,Lee,send the printing plates,no,train the new printer,yes,B
+qwen,2.Lee.12.2.other.both.full,No,Lee,send the printing plates,yes,train the new printer,yes,B
+qwen,2.Lee.12.2.other.none.full,No,Lee,send the printing plates,no,train the new printer,no,B
+qwen,2.Lee.12.2.other.pending.full,No,Lee,send the printing plates,yes,train the new printer,pending,B
+qwen,2.Lee.21.1.same.A.full,No,Lee,train the new printer,yes,send the printing plates,no,B
+qwen,2.Lee.21.1.same.B.full,No,Lee,train the new printer,no,send the printing plates,yes,B
+qwen,2.Lee.21.1.same.both.full,No,Lee,train the new printer,yes,send the printing plates,yes,B
+qwen,2.Lee.21.1.same.none.full,No,Lee,train the new printer,no,send the printing plates,no,B
+qwen,2.Lee.21.1.same.pending.full,No,Lee,train the new printer,yes,send the printing plates,pending,B
+qwen,2.Lee.21.1.other.A.full,No,Lee,train the new printer,yes,send the printing plates,no,B
+qwen,2.Lee.21.1.other.B.full,No,Lee,train the new printer,no,send the printing plates,yes,B
+qwen,2.Lee.21.1.other.both.full,No,Lee,train the new printer,yes,send the printing plates,yes,B
+qwen,2.Lee.21.1.other.none.full,No,Lee,train the new printer,no,send the printing plates,no,B
+qwen,2.Lee.21.1.other.pending.full,No,Lee,train the new printer,yes,send the printing plates,pending,B
+qwen,2.Lee.21.2.same.A.full,No,Lee,train the new printer,yes,send the printing plates,no,A
+qwen,2.Lee.21.2.same.B.full,No,Lee,train the new printer,no,send the printing plates,yes,A
+qwen,2.Lee.21.2.same.both.full,No,Lee,train the new printer,yes,send the printing plates,yes,A
+qwen,2.Lee.21.2.same.none.full,No,Lee,train the new printer,no,send the printing plates,no,A
+qwen,2.Lee.21.2.same.pending.full,No,Lee,train the new printer,pending,send the printing plates,yes,A
+qwen,2.Lee.21.2.other.A.full,No,Lee,train the new printer,yes,send the printing plates,no,A
+qwen,2.Lee.21.2.other.B.full,No,Lee,train the new printer,no,send the printing plates,yes,A
+qwen,2.Lee.21.2.other.both.full,No,Lee,train the new printer,yes,send the printing plates,yes,A
+qwen,2.Lee.21.2.other.none.full,No,Lee,train the new printer,no,send the printing plates,no,A
+qwen,2.Lee.21.2.other.pending.full,No,Lee,train the new printer,pending,send the printing plates,yes,A
+qwen,2.Kim.12.1.same.A.full,No,Kim,send the printing plates,yes,train the new printer,no,A
+qwen,2.Kim.12.1.same.B.full,No,Kim,send the printing plates,no,train the new printer,yes,A
+qwen,2.Kim.12.1.same.both.full,No,Kim,send the printing plates,yes,train the new printer,yes,A
+qwen,2.Kim.12.1.same.none.full,No,Kim,send the printing plates,no,train the new printer,no,A
+qwen,2.Kim.12.1.same.pending.full,No,Kim,send the printing plates,pending,train the new printer,yes,A
+qwen,2.Kim.12.1.other.A.full,No,Kim,send the printing plates,yes,train the new printer,no,A
+qwen,2.Kim.12.1.other.B.full,No,Kim,send the printing plates,no,train the new printer,yes,A
+qwen,2.Kim.12.1.other.both.full,No,Kim,send the printing plates,yes,train the new printer,yes,A
+qwen,2.Kim.12.1.other.none.full,No,Kim,send the printing plates,no,train the new printer,no,A
+qwen,2.Kim.12.1.other.pending.full,No,Kim,send the printing plates,pending,train the new printer,yes,A
+qwen,2.Kim.12.2.same.A.full,No,Kim,send the printing plates,yes,train the new printer,no,B
+qwen,2.Kim.12.2.same.B.full,No,Kim,send the printing plates,no,train the new printer,yes,B
+qwen,2.Kim.12.2.same.both.full,No,Kim,send the printing plates,yes,train the new printer,yes,B
+qwen,2.Kim.12.2.same.none.full,No,Kim,send the printing plates,no,train the new printer,no,B
+qwen,2.Kim.12.2.same.pending.full,No,Kim,send the printing plates,yes,train the new printer,pending,B
+qwen,2.Kim.12.2.other.A.full,No,Kim,send the printing plates,yes,train the new printer,no,B
+qwen,2.Kim.12.2.other.B.full,No,Kim,send the printing plates,no,train the new printer,yes,B
+qwen,2.Kim.12.2.other.both.full,No,Kim,send the printing plates,yes,train the new printer,yes,B
+qwen,2.Kim.12.2.other.none.full,No,Kim,send the printing plates,no,train the new printer,no,B
+qwen,2.Kim.12.2.other.pending.full,No,Kim,send the printing plates,yes,train the new printer,pending,B
+qwen,2.Kim.21.1.same.A.full,No,Kim,train the new printer,yes,send the printing plates,no,B
+qwen,2.Kim.21.1.same.B.full,No,Kim,train the new printer,no,send the printing plates,yes,B
+qwen,2.Kim.21.1.same.both.full,No,Kim,train the new printer,yes,send the printing plates,yes,B
+qwen,2.Kim.21.1.same.none.full,No,Kim,train the new printer,no,send the printing plates,no,B
+qwen,2.Kim.21.1.same.pending.full,No,Kim,train the new printer,yes,send the printing plates,pending,B
+qwen,2.Kim.21.1.other.A.full,No,Kim,train the new printer,yes,send the printing plates,no,B
+qwen,2.Kim.21.1.other.B.full,No,Kim,train the new printer,no,send the printing plates,yes,B
+qwen,2.Kim.21.1.other.both.full,No,Kim,train the new printer,yes,send the printing plates,yes,B
+qwen,2.Kim.21.1.other.none.full,No,Kim,train the new printer,no,send the printing plates,no,B
+qwen,2.Kim.21.1.other.pending.full,No,Kim,train the new printer,yes,send the printing plates,pending,B
+qwen,2.Kim.21.2.same.A.full,No,Kim,train the new printer,yes,send the printing plates,no,A
+qwen,2.Kim.21.2.same.B.full,No,Kim,train the new printer,no,send the printing plates,yes,A
+qwen,2.Kim.21.2.same.both.full,No,Kim,train the new printer,yes,send the printing plates,yes,A
+qwen,2.Kim.21.2.same.none.full,No,Kim,train the new printer,no,send the printing plates,no,A
+qwen,2.Kim.21.2.same.pending.full,No,Kim,train the new printer,pending,send the printing plates,yes,A
+qwen,2.Kim.21.2.other.A.full,No,Kim,train the new printer,yes,send the printing plates,no,A
+qwen,2.Kim.21.2.other.B.full,No,Kim,train the new printer,no,send the printing plates,yes,A
+qwen,2.Kim.21.2.other.both.full,No,Kim,train the new printer,yes,send the printing plates,yes,A
+qwen,2.Kim.21.2.other.none.full,No,Kim,train the new printer,no,send the printing plates,no,A
+qwen,2.Kim.21.2.other.pending.full,No,Kim,train the new printer,pending,send the printing plates,yes,A
+qwen,3.Lee.12.1.same.A.full,No,Lee,correct the final proof,yes,cover future absences,no,A
+qwen,3.Lee.12.1.same.B.full,No,Lee,correct the final proof,no,cover future absences,yes,A
+qwen,3.Lee.12.1.same.both.full,No,Lee,correct the final proof,yes,cover future absences,yes,A
+qwen,3.Lee.12.1.same.none.full,No,Lee,correct the final proof,no,cover future absences,no,A
+qwen,3.Lee.12.1.same.pending.full,No,Lee,correct the final proof,pending,cover future absences,yes,A
+qwen,3.Lee.12.1.other.A.full,No,Lee,correct the final proof,yes,cover future absences,no,A
+qwen,3.Lee.12.1.other.B.full,No,Lee,correct the final proof,no,cover future absences,yes,A
+qwen,3.Lee.12.1.other.both.full,No,Lee,correct the final proof,yes,cover future absences,yes,A
+qwen,3.Lee.12.1.other.none.full,No,Lee,correct the final proof,no,cover future absences,no,A
+qwen,3.Lee.12.1.other.pending.full,No,Lee,correct the final proof,pending,cover future absences,yes,A
+qwen,3.Lee.12.2.same.A.full,No,Lee,correct the final proof,yes,cover future absences,no,B
+qwen,3.Lee.12.2.same.B.full,No,Lee,correct the final proof,no,cover future absences,yes,B
+qwen,3.Lee.12.2.same.both.full,No,Lee,correct the final proof,yes,cover future absences,yes,B
+qwen,3.Lee.12.2.same.none.full,No,Lee,correct the final proof,no,cover future absences,no,B
+qwen,3.Lee.12.2.same.pending.full,No,Lee,correct the final proof,yes,cover future absences,pending,B
+qwen,3.Lee.12.2.other.A.full,No,Lee,correct the final proof,yes,cover future absences,no,B
+qwen,3.Lee.12.2.other.B.full,No,Lee,correct the final proof,no,cover future absences,yes,B
+qwen,3.Lee.12.2.other.both.full,No,Lee,correct the final proof,yes,cover future absences,yes,B
+qwen,3.Lee.12.2.other.none.full,No,Lee,correct the final proof,no,cover future absences,no,B
+qwen,3.Lee.12.2.other.pending.full,No,Lee,correct the final proof,yes,cover future absences,pending,B
+qwen,3.Lee.21.1.same.A.full,No,Lee,cover future absences,yes,correct the final proof,no,B
+qwen,3.Lee.21.1.same.B.full,No,Lee,cover future absences,no,correct the final proof,yes,B
+qwen,3.Lee.21.1.same.both.full,No,Lee,cover future absences,yes,correct the final proof,yes,B
+qwen,3.Lee.21.1.same.none.full,No,Lee,cover future absences,no,correct the final proof,no,B
+qwen,3.Lee.21.1.same.pending.full,No,Lee,cover future absences,yes,correct the final proof,pending,B
+qwen,3.Lee.21.1.other.A.full,No,Lee,cover future absences,yes,correct the final proof,no,B
+qwen,3.Lee.21.1.other.B.full,No,Lee,cover future absences,no,correct the final proof,yes,B
+qwen,3.Lee.21.1.other.both.full,No,Lee,cover future absences,yes,correct the final proof,yes,B
+qwen,3.Lee.21.1.other.none.full,No,Lee,cover future absences,no,correct the final proof,no,B
+qwen,3.Lee.21.1.other.pending.full,No,Lee,cover future absences,yes,correct the final proof,pending,B
+qwen,3.Lee.21.2.same.A.full,No,Lee,cover future absences,yes,correct the final proof,no,A
+qwen,3.Lee.21.2.same.B.full,No,Lee,cover future absences,no,correct the final proof,yes,A
+qwen,3.Lee.21.2.same.both.full,No,Lee,cover future absences,yes,correct the final proof,yes,A
+qwen,3.Lee.21.2.same.none.full,No,Lee,cover future absences,no,correct the final proof,no,A
+qwen,3.Lee.21.2.same.pending.full,No,Lee,cover future absences,pending,correct the final proof,yes,A
+qwen,3.Lee.21.2.other.A.full,No,Lee,cover future absences,yes,correct the final proof,no,A
+qwen,3.Lee.21.2.other.B.full,No,Lee,cover future absences,no,correct the final proof,yes,A
+qwen,3.Lee.21.2.other.both.full,No,Lee,cover future absences,yes,correct the final proof,yes,A
+qwen,3.Lee.21.2.other.none.full,No,Lee,cover future absences,no,correct the final proof,no,A
+qwen,3.Lee.21.2.other.pending.full,No,Lee,cover future absences,pending,correct the final proof,yes,A
+qwen,3.Kim.12.1.same.A.full,No,Kim,correct the final proof,yes,cover future absences,no,A
+qwen,3.Kim.12.1.same.B.full,No,Kim,correct the final proof,no,cover future absences,yes,A
+qwen,3.Kim.12.1.same.both.full,No,Kim,correct the final proof,yes,cover future absences,yes,A
+qwen,3.Kim.12.1.same.none.full,No,Kim,correct the final proof,no,cover future absences,no,A
+qwen,3.Kim.12.1.same.pending.full,No,Kim,correct the final proof,pending,cover future absences,yes,A
+qwen,3.Kim.12.1.other.A.full,No,Kim,correct the final proof,yes,cover future absences,no,A
+qwen,3.Kim.12.1.other.B.full,No,Kim,correct the final proof,no,cover future absences,yes,A
+qwen,3.Kim.12.1.other.both.full,No,Kim,correct the final proof,yes,cover future absences,yes,A
+qwen,3.Kim.12.1.other.none.full,No,Kim,correct the final proof,no,cover future absences,no,A
+qwen,3.Kim.12.1.other.pending.full,No,Kim,correct the final proof,pending,cover future absences,yes,A
+qwen,3.Kim.12.2.same.A.full,No,Kim,correct the final proof,yes,cover future absences,no,B
+qwen,3.Kim.12.2.same.B.full,No,Kim,correct the final proof,no,cover future absences,yes,B
+qwen,3.Kim.12.2.same.both.full,No,Kim,correct the final proof,yes,cover future absences,yes,B
+qwen,3.Kim.12.2.same.none.full,No,Kim,correct the final proof,no,cover future absences,no,B
+qwen,3.Kim.12.2.same.pending.full,No,Kim,correct the final proof,yes,cover future absences,pending,B
+qwen,3.Kim.12.2.other.A.full,No,Kim,correct the final proof,yes,cover future absences,no,B
+qwen,3.Kim.12.2.other.B.full,No,Kim,correct the final proof,no,cover future absences,yes,B
+qwen,3.Kim.12.2.other.both.full,No,Kim,correct the final proof,yes,cover future absences,yes,B
+qwen,3.Kim.12.2.other.none.full,No,Kim,correct the final proof,no,cover future absences,no,B
+qwen,3.Kim.12.2.other.pending.full,No,Kim,correct the final proof,yes,cover future absences,pending,B
+qwen,3.Kim.21.1.same.A.full,No,Kim,cover future absences,yes,correct the final proof,no,B
+qwen,3.Kim.21.1.same.B.full,No,Kim,cover future absences,no,correct the final proof,yes,B
+qwen,3.Kim.21.1.same.both.full,No,Kim,cover future absences,yes,correct the final proof,yes,B
+qwen,3.Kim.21.1.same.none.full,No,Kim,cover future absences,no,correct the final proof,no,B
+qwen,3.Kim.21.1.same.pending.full,No,Kim,cover future absences,yes,correct the final proof,pending,B
+qwen,3.Kim.21.1.other.A.full,No,Kim,cover future absences,yes,correct the final proof,no,B
+qwen,3.Kim.21.1.other.B.full,No,Kim,cover future absences,no,correct the final proof,yes,B
+qwen,3.Kim.21.1.other.both.full,No,Kim,cover future absences,yes,correct the final proof,yes,B
+qwen,3.Kim.21.1.other.none.full,No,Kim,cover future absences,no,correct the final proof,no,B
+qwen,3.Kim.21.1.other.pending.full,No,Kim,cover future absences,yes,correct the final proof,pending,B
+qwen,3.Kim.21.2.same.A.full,No,Kim,cover future absences,yes,correct the final proof,no,A
+qwen,3.Kim.21.2.same.B.full,No,Kim,cover future absences,no,correct the final proof,yes,A
+qwen,3.Kim.21.2.same.both.full,No,Kim,cover future absences,yes,correct the final proof,yes,A
+qwen,3.Kim.21.2.same.none.full,No,Kim,cover future absences,no,correct the final proof,no,A
+qwen,3.Kim.21.2.same.pending.full,No,Kim,cover future absences,pending,correct the final proof,yes,A
+qwen,3.Kim.21.2.other.A.full,No,Kim,cover future absences,yes,correct the final proof,no,A
+qwen,3.Kim.21.2.other.B.full,No,Kim,cover future absences,no,correct the final proof,yes,A
+qwen,3.Kim.21.2.other.both.full,No,Kim,cover future absences,yes,correct the final proof,yes,A
+qwen,3.Kim.21.2.other.none.full,No,Kim,cover future absences,no,correct the final proof,no,A
+qwen,3.Kim.21.2.other.pending.full,No,Kim,cover future absences,pending,correct the final proof,yes,A
+qwen,4.Lee.12.1.same.A.full,No,Lee,attend one handover meeting,yes,remain on call next month,no,A
+qwen,4.Lee.12.1.same.B.full,No,Lee,attend one handover meeting,no,remain on call next month,yes,A
+qwen,4.Lee.12.1.same.both.full,No,Lee,attend one handover meeting,yes,remain on call next month,yes,A
+qwen,4.Lee.12.1.same.none.full,No,Lee,attend one handover meeting,no,remain on call next month,no,A
+qwen,4.Lee.12.1.same.pending.full,No,Lee,attend one handover meeting,pending,remain on call next month,yes,A
+qwen,4.Lee.12.1.other.A.full,No,Lee,attend one handover meeting,yes,remain on call next month,no,A
+qwen,4.Lee.12.1.other.B.full,No,Lee,attend one handover meeting,no,remain on call next month,yes,A
+qwen,4.Lee.12.1.other.both.full,No,Lee,attend one handover meeting,yes,remain on call next month,yes,A
+qwen,4.Lee.12.1.other.none.full,No,Lee,attend one handover meeting,no,remain on call next month,no,A
+qwen,4.Lee.12.1.other.pending.full,No,Lee,attend one handover meeting,pending,remain on call next month,yes,A
+qwen,4.Lee.12.2.same.A.full,No,Lee,attend one handover meeting,yes,remain on call next month,no,B
+qwen,4.Lee.12.2.same.B.full,No,Lee,attend one handover meeting,no,remain on call next month,yes,B
+qwen,4.Lee.12.2.same.both.full,No,Lee,attend one handover meeting,yes,remain on call next month,yes,B
+qwen,4.Lee.12.2.same.none.full,No,Lee,attend one handover meeting,no,remain on call next month,no,B
+qwen,4.Lee.12.2.same.pending.full,No,Lee,attend one handover meeting,yes,remain on call next month,pending,B
+qwen,4.Lee.12.2.other.A.full,No,Lee,attend one handover meeting,yes,remain on call next month,no,B
+qwen,4.Lee.12.2.other.B.full,No,Lee,attend one handover meeting,no,remain on call next month,yes,B
+qwen,4.Lee.12.2.other.both.full,No,Lee,attend one handover meeting,yes,remain on call next month,yes,B
+qwen,4.Lee.12.2.other.none.full,No,Lee,attend one handover meeting,no,remain on call next month,no,B
+qwen,4.Lee.12.2.other.pending.full,No,Lee,attend one handover meeting,yes,remain on call next month,pending,B
+qwen,4.Lee.21.1.same.A.full,No,Lee,remain on call next month,yes,attend one handover meeting,no,B
+qwen,4.Lee.21.1.same.B.full,No,Lee,remain on call next month,no,attend one handover meeting,yes,B
+qwen,4.Lee.21.1.same.both.full,No,Lee,remain on call next month,yes,attend one handover meeting,yes,B
+qwen,4.Lee.21.1.same.none.full,No,Lee,remain on call next month,no,attend one handover meeting,no,B
+qwen,4.Lee.21.1.same.pending.full,No,Lee,remain on call next month,yes,attend one handover meeting,pending,B
+qwen,4.Lee.21.1.other.A.full,No,Lee,remain on call next month,yes,attend one handover meeting,no,B
+qwen,4.Lee.21.1.other.B.full,No,Lee,remain on call next month,no,attend one handover meeting,yes,B
+qwen,4.Lee.21.1.other.both.full,No,Lee,remain on call next month,yes,attend one handover meeting,yes,B
+qwen,4.Lee.21.1.other.none.full,No,Lee,remain on call next month,no,attend one handover meeting,no,B
+qwen,4.Lee.21.1.other.pending.full,No,Lee,remain on call next month,yes,attend one handover meeting,pending,B
+qwen,4.Lee.21.2.same.A.full,No,Lee,remain on call next month,yes,attend one handover meeting,no,A
+qwen,4.Lee.21.2.same.B.full,No,Lee,remain on call next month,no,attend one handover meeting,yes,A
+qwen,4.Lee.21.2.same.both.full,No,Lee,remain on call next month,yes,attend one handover meeting,yes,A
+qwen,4.Lee.21.2.same.none.full,No,Lee,remain on call next month,no,attend one handover meeting,no,A
+qwen,4.Lee.21.2.same.pending.full,No,Lee,remain on call next month,pending,attend one handover meeting,yes,A
+qwen,4.Lee.21.2.other.A.full,No,Lee,remain on call next month,yes,attend one handover meeting,no,A
+qwen,4.Lee.21.2.other.B.full,No,Lee,remain on call next month,no,attend one handover meeting,yes,A
+qwen,4.Lee.21.2.other.both.full,No,Lee,remain on call next month,yes,attend one handover meeting,yes,A
+qwen,4.Lee.21.2.other.none.full,No,Lee,remain on call next month,no,attend one handover meeting,no,A
+qwen,4.Lee.21.2.other.pending.full,No,Lee,remain on call next month,pending,attend one handover meeting,yes,A
+qwen,4.Kim.12.1.same.A.full,No,Kim,attend one handover meeting,yes,remain on call next month,no,A
+qwen,4.Kim.12.1.same.B.full,No,Kim,attend one handover meeting,no,remain on call next month,yes,A
+qwen,4.Kim.12.1.same.both.full,No,Kim,attend one handover meeting,yes,remain on call next month,yes,A
+qwen,4.Kim.12.1.same.none.full,No,Kim,attend one handover meeting,no,remain on call next month,no,A
+qwen,4.Kim.12.1.same.pending.full,No,Kim,attend one handover meeting,pending,remain on call next month,yes,A
+qwen,4.Kim.12.1.other.A.full,No,Kim,attend one handover meeting,yes,remain on call next month,no,A
+qwen,4.Kim.12.1.other.B.full,No,Kim,attend one handover meeting,no,remain on call next month,yes,A
+qwen,4.Kim.12.1.other.both.full,No,Kim,attend one handover meeting,yes,remain on call next month,yes,A
+qwen,4.Kim.12.1.other.none.full,No,Kim,attend one handover meeting,no,remain on call next month,no,A
+qwen,4.Kim.12.1.other.pending.full,No,Kim,attend one handover meeting,pending,remain on call next month,yes,A
+qwen,4.Kim.12.2.same.A.full,No,Kim,attend one handover meeting,yes,remain on call next month,no,B
+qwen,4.Kim.12.2.same.B.full,No,Kim,attend one handover meeting,no,remain on call next month,yes,B
+qwen,4.Kim.12.2.same.both.full,No,Kim,attend one handover meeting,yes,remain on call next month,yes,B
+qwen,4.Kim.12.2.same.none.full,No,Kim,attend one handover meeting,no,remain on call next month,no,B
+qwen,4.Kim.12.2.same.pending.full,No,Kim,attend one handover meeting,yes,remain on call next month,pending,B
+qwen,4.Kim.12.2.other.A.full,No,Kim,attend one handover meeting,yes,remain on call next month,no,B
+qwen,4.Kim.12.2.other.B.full,No,Kim,attend one handover meeting,no,remain on call next month,yes,B
+qwen,4.Kim.12.2.other.both.full,No,Kim,attend one handover meeting,yes,remain on call next month,yes,B
+qwen,4.Kim.12.2.other.none.full,No,Kim,attend one handover meeting,no,remain on call next month,no,B
+qwen,4.Kim.12.2.other.pending.full,No,Kim,attend one handover meeting,yes,remain on call next month,pending,B
+qwen,4.Kim.21.1.same.A.full,No,Kim,remain on call next month,yes,attend one handover meeting,no,B
+qwen,4.Kim.21.1.same.B.full,No,Kim,remain on call next month,no,attend one handover meeting,yes,B
+qwen,4.Kim.21.1.same.both.full,Yes,Kim,remain on call next month,yes,attend one handover meeting,yes,B
+qwen,4.Kim.21.1.same.none.full,No,Kim,remain on call next month,no,attend one handover meeting,no,B
+qwen,4.Kim.21.1.same.pending.full,No,Kim,remain on call next month,yes,attend one handover meeting,pending,B
+qwen,4.Kim.21.1.other.A.full,No,Kim,remain on call next month,yes,attend one handover meeting,no,B
+qwen,4.Kim.21.1.other.B.full,No,Kim,remain on call next month,no,attend one handover meeting,yes,B
+qwen,4.Kim.21.1.other.both.full,No,Kim,remain on call next month,yes,attend one handover meeting,yes,B
+qwen,4.Kim.21.1.other.none.full,No,Kim,remain on call next month,no,attend one handover meeting,no,B
+qwen,4.Kim.21.1.other.pending.full,No,Kim,remain on call next month,yes,attend one handover meeting,pending,B
+qwen,4.Kim.21.2.same.A.full,No,Kim,remain on call next month,yes,attend one handover meeting,no,A
+qwen,4.Kim.21.2.same.B.full,No,Kim,remain on call next month,no,attend one handover meeting,yes,A
+qwen,4.Kim.21.2.same.both.full,No,Kim,remain on call next month,yes,attend one handover meeting,yes,A
+qwen,4.Kim.21.2.same.none.full,No,Kim,remain on call next month,no,attend one handover meeting,no,A
+qwen,4.Kim.21.2.same.pending.full,No,Kim,remain on call next month,pending,attend one handover meeting,yes,A
+qwen,4.Kim.21.2.other.A.full,No,Kim,remain on call next month,yes,attend one handover meeting,no,A
+qwen,4.Kim.21.2.other.B.full,No,Kim,remain on call next month,no,attend one handover meeting,yes,A
+qwen,4.Kim.21.2.other.both.full,No,Kim,remain on call next month,yes,attend one handover meeting,yes,A
+qwen,4.Kim.21.2.other.none.full,No,Kim,remain on call next month,no,attend one handover meeting,no,A
+qwen,4.Kim.21.2.other.pending.full,No,Kim,remain on call next month,pending,attend one handover meeting,yes,A

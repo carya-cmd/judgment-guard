@@ -1,0 +1,53 @@
+{
+  "short": {
+    "hits": 49,
+    "choices": 200,
+    "requests": 100,
+    "stable_right": 6,
+    "stable_wrong": 57,
+    "changed": 37,
+    "by_order": {
+      "normal": 21,
+      "swapped": 28
+    },
+    "by_instruction": {
+      "replace": 24,
+      "retain": 25
+    },
+    "all_four_right": 0
+  },
+  "specific": {
+    "hits": 176,
+    "choices": 200,
+    "requests": 100,
+    "stable_right": 76,
+    "stable_wrong": 0,
+    "changed": 24,
+    "by_order": {
+      "normal": 76,
+      "swapped": 100
+    },
+    "by_instruction": {
+      "replace": 76,
+      "retain": 100
+    },
+    "all_four_right": 26,
+    "from_short": {
+      "stable_wrong": {
+        "stable_wrong": 0,
+        "changed": 12,
+        "stable_right": 45
+      },
+      "changed": {
+        "stable_wrong": 0,
+        "changed": 11,
+        "stable_right": 26
+      },
+      "stable_right": {
+        "stable_wrong": 0,
+        "changed": 1,
+        "stable_right": 5
+      }
+    }
+  }
+}

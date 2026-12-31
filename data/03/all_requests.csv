@@ -1,0 +1,561 @@
+i,phase,text,action,event
+0,test,Add the seminar to my calendar.,0,0
+1,test,Schedule the seminar for Friday.,0,0
+2,test,Please put the seminar on the calendar.,0,0
+3,test,Could you book a slot for the seminar?,0,0
+4,test,Enter the seminar in my schedule.,0,0
+5,test,Reserve an hour for the seminar.,0,0
+6,test,The seminar needs a new calendar entry.,0,0
+7,test,Block out some time for the seminar.,0,0
+8,test,Pencil me in for the seminar.,0,0
+9,test,Find the seminar a place in my diary.,0,0
+10,train,Add the rehearsal to my calendar.,0,1
+11,train,Schedule the rehearsal for Friday.,0,1
+12,train,Please put the rehearsal on the calendar.,0,1
+13,train,Could you book a slot for the rehearsal?,0,1
+14,train,Enter the rehearsal in my schedule.,0,1
+15,train,Reserve an hour for the rehearsal.,0,1
+16,train,The rehearsal needs a new calendar entry.,0,1
+17,train,Block out some time for the rehearsal.,0,1
+18,train,Pencil me in for the rehearsal.,0,1
+19,train,Find the rehearsal a place in my diary.,0,1
+20,train,Add the interview to my calendar.,0,2
+21,train,Schedule the interview for Friday.,0,2
+22,train,Please put the interview on the calendar.,0,2
+23,train,Could you book a slot for the interview?,0,2
+24,train,Enter the interview in my schedule.,0,2
+25,train,Reserve an hour for the interview.,0,2
+26,train,The interview needs a new calendar entry.,0,2
+27,train,Block out some time for the interview.,0,2
+28,train,Pencil me in for the interview.,0,2
+29,train,Find the interview a place in my diary.,0,2
+30,train,Add the briefing to my calendar.,0,3
+31,train,Schedule the briefing for Friday.,0,3
+32,train,Please put the briefing on the calendar.,0,3
+33,train,Could you book a slot for the briefing?,0,3
+34,train,Enter the briefing in my schedule.,0,3
+35,train,Reserve an hour for the briefing.,0,3
+36,train,The briefing needs a new calendar entry.,0,3
+37,train,Block out some time for the briefing.,0,3
+38,train,Pencil me in for the briefing.,0,3
+39,train,Find the briefing a place in my diary.,0,3
+40,validation,Add the lesson to my calendar.,0,4
+41,validation,Schedule the lesson for Friday.,0,4
+42,validation,Please put the lesson on the calendar.,0,4
+43,validation,Could you book a slot for the lesson?,0,4
+44,validation,Enter the lesson in my schedule.,0,4
+45,validation,Reserve an hour for the lesson.,0,4
+46,validation,The lesson needs a new calendar entry.,0,4
+47,validation,Block out some time for the lesson.,0,4
+48,validation,Pencil me in for the lesson.,0,4
+49,validation,Find the lesson a place in my diary.,0,4
+50,test,Add the recital to my calendar.,0,5
+51,test,Schedule the recital for Friday.,0,5
+52,test,Please put the recital on the calendar.,0,5
+53,test,Could you book a slot for the recital?,0,5
+54,test,Enter the recital in my schedule.,0,5
+55,test,Reserve an hour for the recital.,0,5
+56,test,The recital needs a new calendar entry.,0,5
+57,test,Block out some time for the recital.,0,5
+58,test,Pencil me in for the recital.,0,5
+59,test,Find the recital a place in my diary.,0,5
+60,train,Add the lecture to my calendar.,0,6
+61,train,Schedule the lecture for Friday.,0,6
+62,train,Please put the lecture on the calendar.,0,6
+63,train,Could you book a slot for the lecture?,0,6
+64,train,Enter the lecture in my schedule.,0,6
+65,train,Reserve an hour for the lecture.,0,6
+66,train,The lecture needs a new calendar entry.,0,6
+67,train,Block out some time for the lecture.,0,6
+68,train,Pencil me in for the lecture.,0,6
+69,train,Find the lecture a place in my diary.,0,6
+70,train,Add the workshop to my calendar.,0,7
+71,train,Schedule the workshop for Friday.,0,7
+72,train,Please put the workshop on the calendar.,0,7
+73,train,Could you book a slot for the workshop?,0,7
+74,train,Enter the workshop in my schedule.,0,7
+75,train,Reserve an hour for the workshop.,0,7
+76,train,The workshop needs a new calendar entry.,0,7
+77,train,Block out some time for the workshop.,0,7
+78,train,Pencil me in for the workshop.,0,7
+79,train,Find the workshop a place in my diary.,0,7
+80,validation,Remove the seminar from my calendar.,1,0
+81,validation,Cancel the seminar altogether.,1,0
+82,validation,Please delete the calendar entry for the seminar.,1,0
+83,validation,Could you take the seminar off my schedule?,1,0
+84,validation,Drop the seminar from the calendar.,1,0
+85,validation,The seminar needs to be canceled.,1,0
+86,validation,Clear the seminar from my diary.,1,0
+87,validation,Call off the seminar entirely.,1,0
+88,validation,Scratch the seminar from my plans.,1,0
+89,validation,Strike the seminar from the schedule.,1,0
+90,test,Remove the rehearsal from my calendar.,1,1
+91,test,Cancel the rehearsal altogether.,1,1
+92,test,Please delete the calendar entry for the rehearsal.,1,1
+93,test,Could you take the rehearsal off my schedule?,1,1
+94,test,Drop the rehearsal from the calendar.,1,1
+95,test,The rehearsal needs to be canceled.,1,1
+96,test,Clear the rehearsal from my diary.,1,1
+97,test,Call off the rehearsal entirely.,1,1
+98,test,Scratch the rehearsal from my plans.,1,1
+99,test,Strike the rehearsal from the schedule.,1,1
+100,train,Remove the interview from my calendar.,1,2
+101,train,Cancel the interview altogether.,1,2
+102,train,Please delete the calendar entry for the interview.,1,2
+103,train,Could you take the interview off my schedule?,1,2
+104,train,Drop the interview from the calendar.,1,2
+105,train,The interview needs to be canceled.,1,2
+106,train,Clear the interview from my diary.,1,2
+107,train,Call off the interview entirely.,1,2
+108,train,Scratch the interview from my plans.,1,2
+109,train,Strike the interview from the schedule.,1,2
+110,train,Remove the briefing from my calendar.,1,3
+111,train,Cancel the briefing altogether.,1,3
+112,train,Please delete the calendar entry for the briefing.,1,3
+113,train,Could you take the briefing off my schedule?,1,3
+114,train,Drop the briefing from the calendar.,1,3
+115,train,The briefing needs to be canceled.,1,3
+116,train,Clear the briefing from my diary.,1,3
+117,train,Call off the briefing entirely.,1,3
+118,train,Scratch the briefing from my plans.,1,3
+119,train,Strike the briefing from the schedule.,1,3
+120,train,Remove the lesson from my calendar.,1,4
+121,train,Cancel the lesson altogether.,1,4
+122,train,Please delete the calendar entry for the lesson.,1,4
+123,train,Could you take the lesson off my schedule?,1,4
+124,train,Drop the lesson from the calendar.,1,4
+125,train,The lesson needs to be canceled.,1,4
+126,train,Clear the lesson from my diary.,1,4
+127,train,Call off the lesson entirely.,1,4
+128,train,Scratch the lesson from my plans.,1,4
+129,train,Strike the lesson from the schedule.,1,4
+130,validation,Remove the recital from my calendar.,1,5
+131,validation,Cancel the recital altogether.,1,5
+132,validation,Please delete the calendar entry for the recital.,1,5
+133,validation,Could you take the recital off my schedule?,1,5
+134,validation,Drop the recital from the calendar.,1,5
+135,validation,The recital needs to be canceled.,1,5
+136,validation,Clear the recital from my diary.,1,5
+137,validation,Call off the recital entirely.,1,5
+138,validation,Scratch the recital from my plans.,1,5
+139,validation,Strike the recital from the schedule.,1,5
+140,test,Remove the lecture from my calendar.,1,6
+141,test,Cancel the lecture altogether.,1,6
+142,test,Please delete the calendar entry for the lecture.,1,6
+143,test,Could you take the lecture off my schedule?,1,6
+144,test,Drop the lecture from the calendar.,1,6
+145,test,The lecture needs to be canceled.,1,6
+146,test,Clear the lecture from my diary.,1,6
+147,test,Call off the lecture entirely.,1,6
+148,test,Scratch the lecture from my plans.,1,6
+149,test,Strike the lecture from the schedule.,1,6
+150,train,Remove the workshop from my calendar.,1,7
+151,train,Cancel the workshop altogether.,1,7
+152,train,Please delete the calendar entry for the workshop.,1,7
+153,train,Could you take the workshop off my schedule?,1,7
+154,train,Drop the workshop from the calendar.,1,7
+155,train,The workshop needs to be canceled.,1,7
+156,train,Clear the workshop from my diary.,1,7
+157,train,Call off the workshop entirely.,1,7
+158,train,Scratch the workshop from my plans.,1,7
+159,train,Strike the workshop from the schedule.,1,7
+160,train,Move the seminar to Friday instead.,2,0
+161,train,Reschedule the seminar for next week.,2,0
+162,train,Please change the start time of the seminar.,2,0
+163,train,Could you shift the seminar to a later slot?,2,0
+164,train,Postpone the seminar until tomorrow.,2,0
+165,train,Bring the seminar forward by one hour.,2,0
+166,train,The seminar needs a different time.,2,0
+167,train,Push the seminar back by thirty minutes.,2,0
+168,train,Make the seminar an hour earlier.,2,0
+169,train,Give the seminar a later slot instead.,2,0
+170,validation,Move the rehearsal to Friday instead.,2,1
+171,validation,Reschedule the rehearsal for next week.,2,1
+172,validation,Please change the start time of the rehearsal.,2,1
+173,validation,Could you shift the rehearsal to a later slot?,2,1
+174,validation,Postpone the rehearsal until tomorrow.,2,1
+175,validation,Bring the rehearsal forward by one hour.,2,1
+176,validation,The rehearsal needs a different time.,2,1
+177,validation,Push the rehearsal back by thirty minutes.,2,1
+178,validation,Make the rehearsal an hour earlier.,2,1
+179,validation,Give the rehearsal a later slot instead.,2,1
+180,test,Move the interview to Friday instead.,2,2
+181,test,Reschedule the interview for next week.,2,2
+182,test,Please change the start time of the interview.,2,2
+183,test,Could you shift the interview to a later slot?,2,2
+184,test,Postpone the interview until tomorrow.,2,2
+185,test,Bring the interview forward by one hour.,2,2
+186,test,The interview needs a different time.,2,2
+187,test,Push the interview back by thirty minutes.,2,2
+188,test,Make the interview an hour earlier.,2,2
+189,test,Give the interview a later slot instead.,2,2
+190,train,Move the briefing to Friday instead.,2,3
+191,train,Reschedule the briefing for next week.,2,3
+192,train,Please change the start time of the briefing.,2,3
+193,train,Could you shift the briefing to a later slot?,2,3
+194,train,Postpone the briefing until tomorrow.,2,3
+195,train,Bring the briefing forward by one hour.,2,3
+196,train,The briefing needs a different time.,2,3
+197,train,Push the briefing back by thirty minutes.,2,3
+198,train,Make the briefing an hour earlier.,2,3
+199,train,Give the briefing a later slot instead.,2,3
+200,train,Move the lesson to Friday instead.,2,4
+201,train,Reschedule the lesson for next week.,2,4
+202,train,Please change the start time of the lesson.,2,4
+203,train,Could you shift the lesson to a later slot?,2,4
+204,train,Postpone the lesson until tomorrow.,2,4
+205,train,Bring the lesson forward by one hour.,2,4
+206,train,The lesson needs a different time.,2,4
+207,train,Push the lesson back by thirty minutes.,2,4
+208,train,Make the lesson an hour earlier.,2,4
+209,train,Give the lesson a later slot instead.,2,4
+210,train,Move the recital to Friday instead.,2,5
+211,train,Reschedule the recital for next week.,2,5
+212,train,Please change the start time of the recital.,2,5
+213,train,Could you shift the recital to a later slot?,2,5
+214,train,Postpone the recital until tomorrow.,2,5
+215,train,Bring the recital forward by one hour.,2,5
+216,train,The recital needs a different time.,2,5
+217,train,Push the recital back by thirty minutes.,2,5
+218,train,Make the recital an hour earlier.,2,5
+219,train,Give the recital a later slot instead.,2,5
+220,validation,Move the lecture to Friday instead.,2,6
+221,validation,Reschedule the lecture for next week.,2,6
+222,validation,Please change the start time of the lecture.,2,6
+223,validation,Could you shift the lecture to a later slot?,2,6
+224,validation,Postpone the lecture until tomorrow.,2,6
+225,validation,Bring the lecture forward by one hour.,2,6
+226,validation,The lecture needs a different time.,2,6
+227,validation,Push the lecture back by thirty minutes.,2,6
+228,validation,Make the lecture an hour earlier.,2,6
+229,validation,Give the lecture a later slot instead.,2,6
+230,test,Move the workshop to Friday instead.,2,7
+231,test,Reschedule the workshop for next week.,2,7
+232,test,Please change the start time of the workshop.,2,7
+233,test,Could you shift the workshop to a later slot?,2,7
+234,test,Postpone the workshop until tomorrow.,2,7
+235,test,Bring the workshop forward by one hour.,2,7
+236,test,The workshop needs a different time.,2,7
+237,test,Push the workshop back by thirty minutes.,2,7
+238,test,Make the workshop an hour earlier.,2,7
+239,test,Give the workshop a later slot instead.,2,7
+240,train,Keep the seminar at its current time.,3,0
+241,train,Leave the seminar on the calendar as scheduled.,3,0
+242,train,Please retain the original slot for the seminar.,3,0
+243,train,Could you leave the seminar unchanged?,3,0
+244,train,Stick to the original time for the seminar.,3,0
+245,train,The seminar should stay at the same time.,3,0
+246,train,Preserve the current start time of the seminar.,3,0
+247,train,Let the seminar stand as planned.,3,0
+248,train,Leave the seminar where it is.,3,0
+249,train,The original time for the seminar still works.,3,0
+250,train,Keep the rehearsal at its current time.,3,1
+251,train,Leave the rehearsal on the calendar as scheduled.,3,1
+252,train,Please retain the original slot for the rehearsal.,3,1
+253,train,Could you leave the rehearsal unchanged?,3,1
+254,train,Stick to the original time for the rehearsal.,3,1
+255,train,The rehearsal should stay at the same time.,3,1
+256,train,Preserve the current start time of the rehearsal.,3,1
+257,train,Let the rehearsal stand as planned.,3,1
+258,train,Leave the rehearsal where it is.,3,1
+259,train,The original time for the rehearsal still works.,3,1
+260,validation,Keep the interview at its current time.,3,2
+261,validation,Leave the interview on the calendar as scheduled.,3,2
+262,validation,Please retain the original slot for the interview.,3,2
+263,validation,Could you leave the interview unchanged?,3,2
+264,validation,Stick to the original time for the interview.,3,2
+265,validation,The interview should stay at the same time.,3,2
+266,validation,Preserve the current start time of the interview.,3,2
+267,validation,Let the interview stand as planned.,3,2
+268,validation,Leave the interview where it is.,3,2
+269,validation,The original time for the interview still works.,3,2
+270,test,Keep the briefing at its current time.,3,3
+271,test,Leave the briefing on the calendar as scheduled.,3,3
+272,test,Please retain the original slot for the briefing.,3,3
+273,test,Could you leave the briefing unchanged?,3,3
+274,test,Stick to the original time for the briefing.,3,3
+275,test,The briefing should stay at the same time.,3,3
+276,test,Preserve the current start time of the briefing.,3,3
+277,test,Let the briefing stand as planned.,3,3
+278,test,Leave the briefing where it is.,3,3
+279,test,The original time for the briefing still works.,3,3
+280,train,Keep the lesson at its current time.,3,4
+281,train,Leave the lesson on the calendar as scheduled.,3,4
+282,train,Please retain the original slot for the lesson.,3,4
+283,train,Could you leave the lesson unchanged?,3,4
+284,train,Stick to the original time for the lesson.,3,4
+285,train,The lesson should stay at the same time.,3,4
+286,train,Preserve the current start time of the lesson.,3,4
+287,train,Let the lesson stand as planned.,3,4
+288,train,Leave the lesson where it is.,3,4
+289,train,The original time for the lesson still works.,3,4
+290,train,Keep the recital at its current time.,3,5
+291,train,Leave the recital on the calendar as scheduled.,3,5
+292,train,Please retain the original slot for the recital.,3,5
+293,train,Could you leave the recital unchanged?,3,5
+294,train,Stick to the original time for the recital.,3,5
+295,train,The recital should stay at the same time.,3,5
+296,train,Preserve the current start time of the recital.,3,5
+297,train,Let the recital stand as planned.,3,5
+298,train,Leave the recital where it is.,3,5
+299,train,The original time for the recital still works.,3,5
+300,train,Keep the lecture at its current time.,3,6
+301,train,Leave the lecture on the calendar as scheduled.,3,6
+302,train,Please retain the original slot for the lecture.,3,6
+303,train,Could you leave the lecture unchanged?,3,6
+304,train,Stick to the original time for the lecture.,3,6
+305,train,The lecture should stay at the same time.,3,6
+306,train,Preserve the current start time of the lecture.,3,6
+307,train,Let the lecture stand as planned.,3,6
+308,train,Leave the lecture where it is.,3,6
+309,train,The original time for the lecture still works.,3,6
+310,validation,Keep the workshop at its current time.,3,7
+311,validation,Leave the workshop on the calendar as scheduled.,3,7
+312,validation,Please retain the original slot for the workshop.,3,7
+313,validation,Could you leave the workshop unchanged?,3,7
+314,validation,Stick to the original time for the workshop.,3,7
+315,validation,The workshop should stay at the same time.,3,7
+316,validation,Preserve the current start time of the workshop.,3,7
+317,validation,Let the workshop stand as planned.,3,7
+318,validation,Leave the workshop where it is.,3,7
+319,validation,The original time for the workshop still works.,3,7
+320,train,Send out invitations to the seminar.,4,0
+321,train,Invite the team to the seminar.,4,0
+322,train,Please email everyone a calendar invite for the seminar.,4,0
+323,train,Could you circulate the invitation to the seminar?,4,0
+324,train,Forward the seminar invitation to the group.,4,0
+325,train,The seminar invites should go out today.,4,0
+326,train,Share the seminar invitation with the team.,4,0
+327,train,Send the group a request to attend the seminar.,4,0
+328,train,Ask everyone to join us for the seminar.,4,0
+329,train,Write to the team asking them to attend the seminar.,4,0
+330,train,Send out invitations to the rehearsal.,4,1
+331,train,Invite the team to the rehearsal.,4,1
+332,train,Please email everyone a calendar invite for the rehearsal.,4,1
+333,train,Could you circulate the invitation to the rehearsal?,4,1
+334,train,Forward the rehearsal invitation to the group.,4,1
+335,train,The rehearsal invites should go out today.,4,1
+336,train,Share the rehearsal invitation with the team.,4,1
+337,train,Send the group a request to attend the rehearsal.,4,1
+338,train,Ask everyone to join us for the rehearsal.,4,1
+339,train,Write to the team asking them to attend the rehearsal.,4,1
+340,train,Send out invitations to the interview.,4,2
+341,train,Invite the team to the interview.,4,2
+342,train,Please email everyone a calendar invite for the interview.,4,2
+343,train,Could you circulate the invitation to the interview?,4,2
+344,train,Forward the interview invitation to the group.,4,2
+345,train,The interview invites should go out today.,4,2
+346,train,Share the interview invitation with the team.,4,2
+347,train,Send the group a request to attend the interview.,4,2
+348,train,Ask everyone to join us for the interview.,4,2
+349,train,Write to the team asking them to attend the interview.,4,2
+350,validation,Send out invitations to the briefing.,4,3
+351,validation,Invite the team to the briefing.,4,3
+352,validation,Please email everyone a calendar invite for the briefing.,4,3
+353,validation,Could you circulate the invitation to the briefing?,4,3
+354,validation,Forward the briefing invitation to the group.,4,3
+355,validation,The briefing invites should go out today.,4,3
+356,validation,Share the briefing invitation with the team.,4,3
+357,validation,Send the group a request to attend the briefing.,4,3
+358,validation,Ask everyone to join us for the briefing.,4,3
+359,validation,Write to the team asking them to attend the briefing.,4,3
+360,test,Send out invitations to the lesson.,4,4
+361,test,Invite the team to the lesson.,4,4
+362,test,Please email everyone a calendar invite for the lesson.,4,4
+363,test,Could you circulate the invitation to the lesson?,4,4
+364,test,Forward the lesson invitation to the group.,4,4
+365,test,The lesson invites should go out today.,4,4
+366,test,Share the lesson invitation with the team.,4,4
+367,test,Send the group a request to attend the lesson.,4,4
+368,test,Ask everyone to join us for the lesson.,4,4
+369,test,Write to the team asking them to attend the lesson.,4,4
+370,train,Send out invitations to the recital.,4,5
+371,train,Invite the team to the recital.,4,5
+372,train,Please email everyone a calendar invite for the recital.,4,5
+373,train,Could you circulate the invitation to the recital?,4,5
+374,train,Forward the recital invitation to the group.,4,5
+375,train,The recital invites should go out today.,4,5
+376,train,Share the recital invitation with the team.,4,5
+377,train,Send the group a request to attend the recital.,4,5
+378,train,Ask everyone to join us for the recital.,4,5
+379,train,Write to the team asking them to attend the recital.,4,5
+380,train,Send out invitations to the lecture.,4,6
+381,train,Invite the team to the lecture.,4,6
+382,train,Please email everyone a calendar invite for the lecture.,4,6
+383,train,Could you circulate the invitation to the lecture?,4,6
+384,train,Forward the lecture invitation to the group.,4,6
+385,train,The lecture invites should go out today.,4,6
+386,train,Share the lecture invitation with the team.,4,6
+387,train,Send the group a request to attend the lecture.,4,6
+388,train,Ask everyone to join us for the lecture.,4,6
+389,train,Write to the team asking them to attend the lecture.,4,6
+390,train,Send out invitations to the workshop.,4,7
+391,train,Invite the team to the workshop.,4,7
+392,train,Please email everyone a calendar invite for the workshop.,4,7
+393,train,Could you circulate the invitation to the workshop?,4,7
+394,train,Forward the workshop invitation to the group.,4,7
+395,train,The workshop invites should go out today.,4,7
+396,train,Share the workshop invitation with the team.,4,7
+397,train,Send the group a request to attend the workshop.,4,7
+398,train,Ask everyone to join us for the workshop.,4,7
+399,train,Write to the team asking them to attend the workshop.,4,7
+400,fresh,Book a new seminar for Tuesday at two.,0,0
+401,fresh,Put the seminar on my schedule for the first time.,0,0
+402,fresh,Please log the rehearsal in my calendar for tonight.,0,1
+403,fresh,Set up a new rehearsal on Saturday morning.,0,1
+404,fresh,Make a calendar entry for my interview this afternoon.,0,2
+405,fresh,The interview is missing from my diary. Add it for noon.,0,2
+406,fresh,Schedule a new briefing before lunch on Monday.,0,3
+407,fresh,Can you get the briefing onto my calendar for tomorrow?,0,3
+408,fresh,Block the first open hour on Thursday for a lesson.,0,4
+409,fresh,Create a lesson appointment for three this afternoon.,0,4
+410,fresh,Put a new recital in my diary for Sunday evening.,0,5
+411,fresh,The recital belongs on my calendar. Enter it under June 8.,0,5
+412,fresh,Add a lecture at ten to my empty Friday schedule.,0,6
+413,fresh,Could you make a fresh booking for the lecture?,0,6
+414,fresh,Set aside Wednesday morning on my calendar for a workshop.,0,7
+415,fresh,I need a new calendar slot for the workshop. Book noon.,0,7
+416,fresh,Call off the seminar we planned for April.,1,0
+417,fresh,Delete my seminar booking from the diary.,1,0
+418,fresh,Cancel tomorrow's rehearsal without setting a new date.,1,1
+419,fresh,We are abandoning the rehearsal. Clear it off the calendar.,1,1
+420,fresh,Please drop the interview from Friday's agenda altogether.,1,2
+421,fresh,The candidate withdrew. Cancel the interview.,1,2
+422,fresh,Erase the briefing appointment from my schedule.,1,3
+423,fresh,We no longer need a briefing. Scrap the booking.,1,3
+424,fresh,Take the lesson out of my calendar entirely.,1,4
+425,fresh,Please cancel this week's lesson for good.,1,4
+426,fresh,The recital is off. Remove its calendar entry.,1,5
+427,fresh,Cross the recital off our schedule without replacing it.,1,5
+428,fresh,Cancel the lecture planned for this evening.,1,6
+429,fresh,Please get rid of the lecture booking in my diary.,1,6
+430,fresh,Remove the workshop from Wednesday's calendar.,1,7
+431,fresh,The workshop is being called off. Delete the appointment.,1,7
+432,fresh,Reschedule the seminar from Tuesday to Thursday.,2,0
+433,fresh,Could we start the seminar an hour later than planned?,2,0
+434,fresh,Move our rehearsal back to next Sunday.,2,1
+435,fresh,Start today's rehearsal at six instead of five.,2,1
+436,fresh,Switch my interview from noon to half past one.,2,2
+437,fresh,Please bring the interview forward a day.,2,2
+438,fresh,Postpone the morning briefing to the afternoon.,2,3
+439,fresh,We need the briefing earlier. Move it up by ten minutes.,2,3
+440,fresh,Change the lesson from this week to next week.,2,4
+441,fresh,Could you shift my lesson to the hour after lunch?,2,4
+442,fresh,The recital should start thirty minutes earlier than booked.,2,5
+443,fresh,Move the recital to the Saturday after its current date.,2,5
+444,fresh,Delay the lecture by fifteen minutes.,2,6
+445,fresh,Please reschedule my lecture for Monday instead of Tuesday.,2,6
+446,fresh,Give the workshop a new date next month.,2,7
+447,fresh,The workshop is too late. Advance it by two hours.,2,7
+448,fresh,Please leave the seminar booking exactly as it stands.,3,0
+449,fresh,The current seminar time suits everyone. Keep it.,3,0
+450,fresh,Make no changes to tonight's rehearsal.,3,1
+451,fresh,Keep the rehearsal in the slot we originally booked.,3,1
+452,fresh,Please stick with the interview date already on file.,3,2
+453,fresh,Do not move the interview. Its current time is fine.,3,2
+454,fresh,The briefing should go ahead as scheduled.,3,3
+455,fresh,"Leave the briefing entry alone, please.",3,3
+456,fresh,Keep the lesson exactly where it appears in my diary.,3,4
+457,fresh,"No changes to the lesson, please.",3,4
+458,fresh,The existing recital booking should remain in place.,3,5
+459,fresh,Leave the recital date and time as they are.,3,5
+460,fresh,Keep the original lecture appointment intact.,3,6
+461,fresh,Please do nothing to change the lecture schedule.,3,6
+462,fresh,Let the workshop go ahead in its present slot.,3,7
+463,fresh,Retain the workshop booking without any edits.,3,7
+464,fresh,Invite the visiting faculty to our seminar.,4,0
+465,fresh,Send Lee a request to attend the seminar.,4,0
+466,fresh,Please ask the new cast members to join our rehearsal.,4,1
+467,fresh,Email a rehearsal invitation to the full band.,4,1
+468,fresh,Ask the director to attend my interview.,4,2
+469,fresh,Please send the interview invite to Morgan as well.,4,2
+470,fresh,Invite the entire night shift to the briefing.,4,3
+471,fresh,Could you send Dana a briefing invitation?,4,3
+472,fresh,Send both parents invitations to the lesson.,4,4
+473,fresh,Ask my tutor to join the lesson as a guest.,4,4
+474,fresh,Please invite my grandparents to the recital.,4,5
+475,fresh,Send Robin a calendar invite for Saturday's recital.,4,5
+476,fresh,Email the students an invitation to tonight's lecture.,4,6
+477,fresh,Invite the whole department to hear the lecture.,4,6
+478,fresh,Send the workshop guests their invitations by email.,4,7
+479,fresh,Can you invite Casey and Jules to the workshop?,4,7
+480,confirm,Put a seminar on my calendar for Thursday at noon.,0,0
+481,confirm,I just signed up for a seminar. Add it to next Monday's schedule.,0,0
+482,confirm,Block out an hour for rehearsal starting at five tomorrow.,0,1
+483,confirm,Saturday's rehearsal is missing from my calendar. Please put it in.,0,1
+484,confirm,Book an interview for Friday morning at nine.,0,2
+485,confirm,I've got an interview at two on Tuesday. Make a calendar entry for it.,0,2
+486,confirm,Add a weekly Monday briefing to my work calendar.,0,3
+487,confirm,Set up a briefing for the team at ten tomorrow morning.,0,3
+488,confirm,Pencil in a piano lesson for next Wednesday after school.,0,4
+489,confirm,My first driving lesson is this Saturday at eight. Get that on the calendar.,0,4
+490,confirm,Please create an entry for the recital on May 4 at seven.,0,5
+491,confirm,Mark down a recital at the town hall for Sunday afternoon.,0,5
+492,confirm,Schedule a guest lecture for the first Friday in June.,0,6
+493,confirm,There's a public lecture tonight at six that I'd like on my calendar.,0,6
+494,confirm,Reserve Friday afternoon on my calendar for a pottery workshop.,0,7
+495,confirm,Can you enter the new design workshop under April 8?,0,7
+496,confirm,Cancel Wednesday's seminar altogether.,1,0
+497,confirm,The speaker backed out. Take the seminar off my calendar.,1,0
+498,confirm,"Call off rehearsal for tonight, please.",1,1
+499,confirm,"We lost the studio booking, so cancel Saturday's rehearsal.",1,1
+500,confirm,The position has been filled. Cancel my interview with Pat.,1,2
+501,confirm,Scrap the interview scheduled for tomorrow at four.,1,2
+502,confirm,Drop the morning briefing from the schedule.,1,3
+503,confirm,We can skip this week's briefing. Please cancel it.,1,3
+504,confirm,Cancel my tennis lesson just for this Friday.,1,4
+505,confirm,My tutor is sick. Remove today's lesson from my calendar.,1,4
+506,confirm,The recital won't be happening after all. Clear it from the calendar.,1,5
+507,confirm,Please call off the spring recital.,1,5
+508,confirm,Delete the canceled lecture from next week's calendar.,1,6
+509,confirm,"We have no guest speaker, so let's cancel the lecture.",1,6
+510,confirm,Cancel the workshop instead of finding another date.,1,7
+511,confirm,Registration was too low. Take Friday's workshop off the books.,1,7
+512,confirm,Push the seminar back from two to three.,2,0
+513,confirm,Switch next week's seminar to Friday at the same time.,2,0
+514,confirm,Start rehearsal half an hour earlier than planned.,2,1
+515,confirm,Could we shift tonight's rehearsal to tomorrow night?,2,1
+516,confirm,Reschedule my interview for Thursday at ten.,2,2
+517,confirm,The recruiter can do noon instead. Change the interview time to noon.,2,2
+518,confirm,Bring the briefing forward by one day.,2,3
+519,confirm,Make the afternoon briefing a morning one at nine instead.,2,3
+520,confirm,Move my guitar lesson from Monday to Wednesday.,2,4
+521,confirm,I need the lesson an hour later this week.,2,4
+522,confirm,Postpone the recital until the following Saturday.,2,5
+523,confirm,Change the recital start time from seven to seven thirty.,2,5
+524,confirm,Bump Tuesday's lecture to the same hour on Thursday.,2,6
+525,confirm,The lecture needs to start fifteen minutes later.,2,6
+526,confirm,Slide the workshop back a week on the calendar.,2,7
+527,confirm,Let's do the workshop on June 12 instead of June 5.,2,7
+528,confirm,Leave the seminar exactly where it is on the calendar.,3,0
+529,confirm,Forget my suggestion about Friday. Keep the seminar on Thursday.,3,0
+530,confirm,Don't cancel rehearsal. We're going ahead as scheduled.,3,1
+531,confirm,Stick with the original time for Saturday's rehearsal.,3,1
+532,confirm,Keep the interview in its current slot.,3,2
+533,confirm,My flight is on time after all. Leave tomorrow's interview unchanged.,3,2
+534,confirm,No need to move the briefing. Keep it at nine.,3,3
+535,confirm,Let's stay with the scheduled date and time for the briefing.,3,3
+536,confirm,Please leave my lesson on the calendar as booked.,3,4
+537,confirm,"I can make it after all, so keep the lesson as planned.",3,4
+538,confirm,Retain the original date for the recital.,3,5
+539,confirm,The hall is available again. Leave the recital on Sunday as scheduled.,3,5
+540,confirm,Don't change a thing about the lecture booking.,3,6
+541,confirm,The lecture should stay right where it is.,3,6
+542,confirm,"Keep Friday's workshop on the schedule, even if attendance is low.",3,7
+543,confirm,Go with the existing workshop time and leave the booking alone.,3,7
+544,confirm,Invite the research team to the seminar.,4,0
+545,confirm,Send Priya a calendar invitation for Friday's seminar.,4,0
+546,confirm,Put Ben on the guest list for rehearsal.,4,1
+547,confirm,Please include both understudies in the rehearsal invite.,4,1
+548,confirm,Add Grace as an attendee for the interview.,4,2
+549,confirm,Can you send the interview invitation to our hiring manager too?,4,2
+550,confirm,Loop Nina into the briefing by sending her an invite.,4,3
+551,confirm,Invite everyone in sales to tomorrow's briefing.,4,3
+552,confirm,Send my dad an invitation to join the lesson.,4,4
+553,confirm,Add Jo to the lesson as a guest.,4,4
+554,confirm,I'd like both grandparents invited to the recital.,4,5
+555,confirm,Please send out recital invitations to the choir members.,4,5
+556,confirm,Extend the lecture invitation to the visiting students.,4,6
+557,confirm,Make sure Omar gets a calendar invite for the lecture.,4,6
+558,confirm,Include the interns among the invited guests for the workshop.,4,7
+559,confirm,Would you invite Maya and Lee to Saturday's workshop?,4,7

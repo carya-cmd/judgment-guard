@@ -1,0 +1,4 @@
+Verified separate booking and invitation, equal reply controls, deferral, voluntary return, decline, acceptance and withdrawal.
+Verified stale acceptance across tabs, loss and replacement of cover, persistent refusal and receipt retention across restart.
+Verified a return to a deferred request after a lost booking, a new printer, no change, no answer from the service and an expired deadline. A no pressed during a check was kept.
+Verified 12 widths in eight states. No unexpected browser requests.

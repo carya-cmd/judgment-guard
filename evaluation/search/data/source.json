@@ -1,0 +1,15 @@
+{
+  "archive_sha256": "531d543980f23df58362b3f5429acf7947d8984bebb35bd5a8c5c6e3d32bcf83",
+  "prefix": "Revision_Experiments/experiment/",
+  "source_sha256": {
+    "large/route_comparison.csv": "07aa025745a52bf56d9933ba43a5c099a84aacba93ca141ae3978e8134a3a539",
+    "large/route_comparison.json": "82a4ce9e378a627831d326ff8279e2e6bd2382abaffd07d2918ca63a49ad2278",
+    "retail/sierra/LICENSE": "243d23d45b80122b5ac575586ccef352fdc9c45e6d7d2605449aca8a17478b42",
+    "retail/sierra/tau_bench/envs/retail/data/products.json": "a9eabcc1a9742c5f5288c2779acce52b9308423383ed24706bbaf0889f762a0f",
+    "retail/pairs.csv": "55b939ceb25a7c1218f425e9ff813311f55a1e5599878130410c3ac06f519918",
+    "large/scores.csv": "c65acdc5505cbc31c04036419db877ac35d197cb433c3a45b2432db14e17764b",
+    "large/prompts.jsonl": "c895640d2acb1183f80f9f2b7acc6049ea6dcd7368fb7be82d707f4a235953ad",
+    "large/clarified_scores.csv": "111d794dddb8ec314c55ac86a70103b4a69e006c1322e50d0e65ab9405f06b9c",
+    "large/clarified_prompts.jsonl": "3b3b2211e6e00461b4ee755d4a156cab7a26163d185f6c8c77f7fcac83a1c72b"
+  }
+}

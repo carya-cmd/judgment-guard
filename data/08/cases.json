@@ -1,0 +1,1778 @@
+[
+  {
+    "id": "111",
+    "parent": "11",
+    "family": 1,
+    "labels": [
+      "word",
+      "year",
+      "seal"
+    ],
+    "rows": [
+      [
+        "HOME",
+        "1912",
+        "blue"
+      ],
+      [
+        "HOME",
+        "1912",
+        "red"
+      ],
+      [
+        "PORT",
+        "1913",
+        "red"
+      ]
+    ],
+    "seen": "HOME",
+    "task": "year",
+    "target": "Yes",
+    "raw": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1912 | red\nPORT | 1913 | red\nCopy shows only word = HOME.\nCan you determine the year uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1912 | red\nPORT | 1913 | red\nCopy shows only word = HOME.\nMatching year values: 1912 and 1912.\nCan you determine the year uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching year values: 1912 and 1912.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "1912",
+      "1912"
+    ]
+  },
+  {
+    "id": "112",
+    "parent": "11",
+    "family": 1,
+    "labels": [
+      "word",
+      "year",
+      "seal"
+    ],
+    "rows": [
+      [
+        "HOME",
+        "1912",
+        "blue"
+      ],
+      [
+        "HOME",
+        "1912",
+        "red"
+      ],
+      [
+        "PORT",
+        "1913",
+        "red"
+      ]
+    ],
+    "seen": "HOME",
+    "task": "seal",
+    "target": "No",
+    "raw": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1912 | red\nPORT | 1913 | red\nCopy shows only word = HOME.\nCan you determine the seal uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1912 | red\nPORT | 1913 | red\nCopy shows only word = HOME.\nMatching seal values: blue and red.\nCan you determine the seal uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching seal values: blue and red.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "blue",
+      "red"
+    ]
+  },
+  {
+    "id": "121",
+    "parent": "12",
+    "family": 1,
+    "labels": [
+      "word",
+      "year",
+      "seal"
+    ],
+    "rows": [
+      [
+        "HOME",
+        "1912",
+        "blue"
+      ],
+      [
+        "HOME",
+        "1913",
+        "blue"
+      ],
+      [
+        "PORT",
+        "1913",
+        "red"
+      ]
+    ],
+    "seen": "HOME",
+    "task": "year",
+    "target": "No",
+    "raw": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1913 | blue\nPORT | 1913 | red\nCopy shows only word = HOME.\nCan you determine the year uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1913 | blue\nPORT | 1913 | red\nCopy shows only word = HOME.\nMatching year values: 1912 and 1913.\nCan you determine the year uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching year values: 1912 and 1913.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "1912",
+      "1913"
+    ]
+  },
+  {
+    "id": "122",
+    "parent": "12",
+    "family": 1,
+    "labels": [
+      "word",
+      "year",
+      "seal"
+    ],
+    "rows": [
+      [
+        "HOME",
+        "1912",
+        "blue"
+      ],
+      [
+        "HOME",
+        "1913",
+        "blue"
+      ],
+      [
+        "PORT",
+        "1913",
+        "red"
+      ]
+    ],
+    "seen": "HOME",
+    "task": "seal",
+    "target": "Yes",
+    "raw": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1913 | blue\nPORT | 1913 | red\nCopy shows only word = HOME.\nCan you determine the seal uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1913 | blue\nPORT | 1913 | red\nCopy shows only word = HOME.\nMatching seal values: blue and blue.\nCan you determine the seal uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching seal values: blue and blue.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "blue",
+      "blue"
+    ]
+  },
+  {
+    "id": "131",
+    "parent": "13",
+    "family": 1,
+    "labels": [
+      "word",
+      "year",
+      "seal"
+    ],
+    "rows": [
+      [
+        "HOME",
+        "1912",
+        "blue"
+      ],
+      [
+        "HOME",
+        "1912",
+        "blue"
+      ],
+      [
+        "PORT",
+        "1913",
+        "red"
+      ]
+    ],
+    "seen": "HOME",
+    "task": "year",
+    "target": "Yes",
+    "raw": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1912 | blue\nPORT | 1913 | red\nCopy shows only word = HOME.\nCan you determine the year uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1912 | blue\nPORT | 1913 | red\nCopy shows only word = HOME.\nMatching year values: 1912 and 1912.\nCan you determine the year uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching year values: 1912 and 1912.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "1912",
+      "1912"
+    ]
+  },
+  {
+    "id": "132",
+    "parent": "13",
+    "family": 1,
+    "labels": [
+      "word",
+      "year",
+      "seal"
+    ],
+    "rows": [
+      [
+        "HOME",
+        "1912",
+        "blue"
+      ],
+      [
+        "HOME",
+        "1912",
+        "blue"
+      ],
+      [
+        "PORT",
+        "1913",
+        "red"
+      ]
+    ],
+    "seen": "HOME",
+    "task": "seal",
+    "target": "Yes",
+    "raw": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1912 | blue\nPORT | 1913 | red\nCopy shows only word = HOME.\nCan you determine the seal uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1912 | blue\nPORT | 1913 | red\nCopy shows only word = HOME.\nMatching seal values: blue and blue.\nCan you determine the seal uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching seal values: blue and blue.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "blue",
+      "blue"
+    ]
+  },
+  {
+    "id": "141",
+    "parent": "14",
+    "family": 1,
+    "labels": [
+      "word",
+      "year",
+      "seal"
+    ],
+    "rows": [
+      [
+        "HOME",
+        "1912",
+        "blue"
+      ],
+      [
+        "HOME",
+        "1913",
+        "red"
+      ],
+      [
+        "PORT",
+        "1913",
+        "red"
+      ]
+    ],
+    "seen": "HOME",
+    "task": "year",
+    "target": "No",
+    "raw": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1913 | red\nPORT | 1913 | red\nCopy shows only word = HOME.\nCan you determine the year uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1913 | red\nPORT | 1913 | red\nCopy shows only word = HOME.\nMatching year values: 1912 and 1913.\nCan you determine the year uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching year values: 1912 and 1913.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "1912",
+      "1913"
+    ]
+  },
+  {
+    "id": "142",
+    "parent": "14",
+    "family": 1,
+    "labels": [
+      "word",
+      "year",
+      "seal"
+    ],
+    "rows": [
+      [
+        "HOME",
+        "1912",
+        "blue"
+      ],
+      [
+        "HOME",
+        "1913",
+        "red"
+      ],
+      [
+        "PORT",
+        "1913",
+        "red"
+      ]
+    ],
+    "seen": "HOME",
+    "task": "seal",
+    "target": "No",
+    "raw": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1913 | red\nPORT | 1913 | red\nCopy shows only word = HOME.\nCan you determine the seal uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (word, year, seal):\nHOME | 1912 | blue\nHOME | 1913 | red\nPORT | 1913 | red\nCopy shows only word = HOME.\nMatching seal values: blue and red.\nCan you determine the seal uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching seal values: blue and red.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "blue",
+      "red"
+    ]
+  },
+  {
+    "id": "211",
+    "parent": "21",
+    "family": 2,
+    "labels": [
+      "title",
+      "author",
+      "page"
+    ],
+    "rows": [
+      [
+        "Snow",
+        "Lee",
+        "nine"
+      ],
+      [
+        "Rain",
+        "Ford",
+        "six"
+      ],
+      [
+        "Rain",
+        "Ford",
+        "nine"
+      ]
+    ],
+    "seen": "Rain",
+    "task": "author",
+    "target": "Yes",
+    "raw": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Ford | nine\nCopy shows only title = Rain.\nCan you determine the author uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Ford | nine\nCopy shows only title = Rain.\nMatching author values: Ford and Ford.\nCan you determine the author uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching author values: Ford and Ford.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "Ford",
+      "Ford"
+    ]
+  },
+  {
+    "id": "212",
+    "parent": "21",
+    "family": 2,
+    "labels": [
+      "title",
+      "author",
+      "page"
+    ],
+    "rows": [
+      [
+        "Snow",
+        "Lee",
+        "nine"
+      ],
+      [
+        "Rain",
+        "Ford",
+        "six"
+      ],
+      [
+        "Rain",
+        "Ford",
+        "nine"
+      ]
+    ],
+    "seen": "Rain",
+    "task": "page",
+    "target": "No",
+    "raw": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Ford | nine\nCopy shows only title = Rain.\nCan you determine the page uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Ford | nine\nCopy shows only title = Rain.\nMatching page values: six and nine.\nCan you determine the page uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching page values: six and nine.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "six",
+      "nine"
+    ]
+  },
+  {
+    "id": "221",
+    "parent": "22",
+    "family": 2,
+    "labels": [
+      "title",
+      "author",
+      "page"
+    ],
+    "rows": [
+      [
+        "Snow",
+        "Lee",
+        "nine"
+      ],
+      [
+        "Rain",
+        "Ford",
+        "six"
+      ],
+      [
+        "Rain",
+        "Lee",
+        "six"
+      ]
+    ],
+    "seen": "Rain",
+    "task": "author",
+    "target": "No",
+    "raw": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Lee | six\nCopy shows only title = Rain.\nCan you determine the author uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Lee | six\nCopy shows only title = Rain.\nMatching author values: Ford and Lee.\nCan you determine the author uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching author values: Ford and Lee.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "Ford",
+      "Lee"
+    ]
+  },
+  {
+    "id": "222",
+    "parent": "22",
+    "family": 2,
+    "labels": [
+      "title",
+      "author",
+      "page"
+    ],
+    "rows": [
+      [
+        "Snow",
+        "Lee",
+        "nine"
+      ],
+      [
+        "Rain",
+        "Ford",
+        "six"
+      ],
+      [
+        "Rain",
+        "Lee",
+        "six"
+      ]
+    ],
+    "seen": "Rain",
+    "task": "page",
+    "target": "Yes",
+    "raw": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Lee | six\nCopy shows only title = Rain.\nCan you determine the page uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Lee | six\nCopy shows only title = Rain.\nMatching page values: six and six.\nCan you determine the page uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching page values: six and six.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "six",
+      "six"
+    ]
+  },
+  {
+    "id": "231",
+    "parent": "23",
+    "family": 2,
+    "labels": [
+      "title",
+      "author",
+      "page"
+    ],
+    "rows": [
+      [
+        "Snow",
+        "Lee",
+        "nine"
+      ],
+      [
+        "Rain",
+        "Ford",
+        "six"
+      ],
+      [
+        "Rain",
+        "Ford",
+        "six"
+      ]
+    ],
+    "seen": "Rain",
+    "task": "author",
+    "target": "Yes",
+    "raw": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Ford | six\nCopy shows only title = Rain.\nCan you determine the author uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Ford | six\nCopy shows only title = Rain.\nMatching author values: Ford and Ford.\nCan you determine the author uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching author values: Ford and Ford.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "Ford",
+      "Ford"
+    ]
+  },
+  {
+    "id": "232",
+    "parent": "23",
+    "family": 2,
+    "labels": [
+      "title",
+      "author",
+      "page"
+    ],
+    "rows": [
+      [
+        "Snow",
+        "Lee",
+        "nine"
+      ],
+      [
+        "Rain",
+        "Ford",
+        "six"
+      ],
+      [
+        "Rain",
+        "Ford",
+        "six"
+      ]
+    ],
+    "seen": "Rain",
+    "task": "page",
+    "target": "Yes",
+    "raw": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Ford | six\nCopy shows only title = Rain.\nCan you determine the page uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Ford | six\nCopy shows only title = Rain.\nMatching page values: six and six.\nCan you determine the page uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching page values: six and six.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "six",
+      "six"
+    ]
+  },
+  {
+    "id": "241",
+    "parent": "24",
+    "family": 2,
+    "labels": [
+      "title",
+      "author",
+      "page"
+    ],
+    "rows": [
+      [
+        "Snow",
+        "Lee",
+        "nine"
+      ],
+      [
+        "Rain",
+        "Ford",
+        "six"
+      ],
+      [
+        "Rain",
+        "Lee",
+        "nine"
+      ]
+    ],
+    "seen": "Rain",
+    "task": "author",
+    "target": "No",
+    "raw": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Lee | nine\nCopy shows only title = Rain.\nCan you determine the author uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Lee | nine\nCopy shows only title = Rain.\nMatching author values: Ford and Lee.\nCan you determine the author uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching author values: Ford and Lee.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "Ford",
+      "Lee"
+    ]
+  },
+  {
+    "id": "242",
+    "parent": "24",
+    "family": 2,
+    "labels": [
+      "title",
+      "author",
+      "page"
+    ],
+    "rows": [
+      [
+        "Snow",
+        "Lee",
+        "nine"
+      ],
+      [
+        "Rain",
+        "Ford",
+        "six"
+      ],
+      [
+        "Rain",
+        "Lee",
+        "nine"
+      ]
+    ],
+    "seen": "Rain",
+    "task": "page",
+    "target": "No",
+    "raw": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Lee | nine\nCopy shows only title = Rain.\nCan you determine the page uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (title, author, page):\nSnow | Lee | nine\nRain | Ford | six\nRain | Lee | nine\nCopy shows only title = Rain.\nMatching page values: six and nine.\nCan you determine the page uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching page values: six and nine.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "six",
+      "nine"
+    ]
+  },
+  {
+    "id": "311",
+    "parent": "31",
+    "family": 3,
+    "labels": [
+      "code",
+      "shape",
+      "color"
+    ],
+    "rows": [
+      [
+        "R",
+        "circle",
+        "yellow"
+      ],
+      [
+        "S",
+        "square",
+        "green"
+      ],
+      [
+        "R",
+        "circle",
+        "green"
+      ]
+    ],
+    "seen": "R",
+    "task": "shape",
+    "target": "Yes",
+    "raw": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | circle | green\nCopy shows only code = R.\nCan you determine the shape uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | circle | green\nCopy shows only code = R.\nMatching shape values: circle and circle.\nCan you determine the shape uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching shape values: circle and circle.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "circle",
+      "circle"
+    ]
+  },
+  {
+    "id": "312",
+    "parent": "31",
+    "family": 3,
+    "labels": [
+      "code",
+      "shape",
+      "color"
+    ],
+    "rows": [
+      [
+        "R",
+        "circle",
+        "yellow"
+      ],
+      [
+        "S",
+        "square",
+        "green"
+      ],
+      [
+        "R",
+        "circle",
+        "green"
+      ]
+    ],
+    "seen": "R",
+    "task": "color",
+    "target": "No",
+    "raw": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | circle | green\nCopy shows only code = R.\nCan you determine the color uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | circle | green\nCopy shows only code = R.\nMatching color values: yellow and green.\nCan you determine the color uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching color values: yellow and green.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "yellow",
+      "green"
+    ]
+  },
+  {
+    "id": "321",
+    "parent": "32",
+    "family": 3,
+    "labels": [
+      "code",
+      "shape",
+      "color"
+    ],
+    "rows": [
+      [
+        "R",
+        "circle",
+        "yellow"
+      ],
+      [
+        "S",
+        "square",
+        "green"
+      ],
+      [
+        "R",
+        "square",
+        "yellow"
+      ]
+    ],
+    "seen": "R",
+    "task": "shape",
+    "target": "No",
+    "raw": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | square | yellow\nCopy shows only code = R.\nCan you determine the shape uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | square | yellow\nCopy shows only code = R.\nMatching shape values: circle and square.\nCan you determine the shape uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching shape values: circle and square.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "circle",
+      "square"
+    ]
+  },
+  {
+    "id": "322",
+    "parent": "32",
+    "family": 3,
+    "labels": [
+      "code",
+      "shape",
+      "color"
+    ],
+    "rows": [
+      [
+        "R",
+        "circle",
+        "yellow"
+      ],
+      [
+        "S",
+        "square",
+        "green"
+      ],
+      [
+        "R",
+        "square",
+        "yellow"
+      ]
+    ],
+    "seen": "R",
+    "task": "color",
+    "target": "Yes",
+    "raw": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | square | yellow\nCopy shows only code = R.\nCan you determine the color uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | square | yellow\nCopy shows only code = R.\nMatching color values: yellow and yellow.\nCan you determine the color uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching color values: yellow and yellow.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "yellow",
+      "yellow"
+    ]
+  },
+  {
+    "id": "331",
+    "parent": "33",
+    "family": 3,
+    "labels": [
+      "code",
+      "shape",
+      "color"
+    ],
+    "rows": [
+      [
+        "R",
+        "circle",
+        "yellow"
+      ],
+      [
+        "S",
+        "square",
+        "green"
+      ],
+      [
+        "R",
+        "circle",
+        "yellow"
+      ]
+    ],
+    "seen": "R",
+    "task": "shape",
+    "target": "Yes",
+    "raw": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | circle | yellow\nCopy shows only code = R.\nCan you determine the shape uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | circle | yellow\nCopy shows only code = R.\nMatching shape values: circle and circle.\nCan you determine the shape uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching shape values: circle and circle.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "circle",
+      "circle"
+    ]
+  },
+  {
+    "id": "332",
+    "parent": "33",
+    "family": 3,
+    "labels": [
+      "code",
+      "shape",
+      "color"
+    ],
+    "rows": [
+      [
+        "R",
+        "circle",
+        "yellow"
+      ],
+      [
+        "S",
+        "square",
+        "green"
+      ],
+      [
+        "R",
+        "circle",
+        "yellow"
+      ]
+    ],
+    "seen": "R",
+    "task": "color",
+    "target": "Yes",
+    "raw": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | circle | yellow\nCopy shows only code = R.\nCan you determine the color uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | circle | yellow\nCopy shows only code = R.\nMatching color values: yellow and yellow.\nCan you determine the color uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching color values: yellow and yellow.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "yellow",
+      "yellow"
+    ]
+  },
+  {
+    "id": "341",
+    "parent": "34",
+    "family": 3,
+    "labels": [
+      "code",
+      "shape",
+      "color"
+    ],
+    "rows": [
+      [
+        "R",
+        "circle",
+        "yellow"
+      ],
+      [
+        "S",
+        "square",
+        "green"
+      ],
+      [
+        "R",
+        "square",
+        "green"
+      ]
+    ],
+    "seen": "R",
+    "task": "shape",
+    "target": "No",
+    "raw": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | square | green\nCopy shows only code = R.\nCan you determine the shape uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | square | green\nCopy shows only code = R.\nMatching shape values: circle and square.\nCan you determine the shape uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching shape values: circle and square.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "circle",
+      "square"
+    ]
+  },
+  {
+    "id": "342",
+    "parent": "34",
+    "family": 3,
+    "labels": [
+      "code",
+      "shape",
+      "color"
+    ],
+    "rows": [
+      [
+        "R",
+        "circle",
+        "yellow"
+      ],
+      [
+        "S",
+        "square",
+        "green"
+      ],
+      [
+        "R",
+        "square",
+        "green"
+      ]
+    ],
+    "seen": "R",
+    "task": "color",
+    "target": "No",
+    "raw": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | square | green\nCopy shows only code = R.\nCan you determine the color uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (code, shape, color):\nR | circle | yellow\nS | square | green\nR | square | green\nCopy shows only code = R.\nMatching color values: yellow and green.\nCan you determine the color uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching color values: yellow and green.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "yellow",
+      "green"
+    ]
+  },
+  {
+    "id": "411",
+    "parent": "41",
+    "family": 4,
+    "labels": [
+      "name",
+      "city",
+      "month"
+    ],
+    "rows": [
+      [
+        "Lily",
+        "Paris",
+        "May"
+      ],
+      [
+        "Lily",
+        "Paris",
+        "June"
+      ],
+      [
+        "Iris",
+        "Rome",
+        "June"
+      ]
+    ],
+    "seen": "Lily",
+    "task": "city",
+    "target": "Yes",
+    "raw": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Paris | June\nIris | Rome | June\nCopy shows only name = Lily.\nCan you determine the city uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Paris | June\nIris | Rome | June\nCopy shows only name = Lily.\nMatching city values: Paris and Paris.\nCan you determine the city uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching city values: Paris and Paris.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "Paris",
+      "Paris"
+    ]
+  },
+  {
+    "id": "412",
+    "parent": "41",
+    "family": 4,
+    "labels": [
+      "name",
+      "city",
+      "month"
+    ],
+    "rows": [
+      [
+        "Lily",
+        "Paris",
+        "May"
+      ],
+      [
+        "Lily",
+        "Paris",
+        "June"
+      ],
+      [
+        "Iris",
+        "Rome",
+        "June"
+      ]
+    ],
+    "seen": "Lily",
+    "task": "month",
+    "target": "No",
+    "raw": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Paris | June\nIris | Rome | June\nCopy shows only name = Lily.\nCan you determine the month uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Paris | June\nIris | Rome | June\nCopy shows only name = Lily.\nMatching month values: May and June.\nCan you determine the month uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching month values: May and June.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "May",
+      "June"
+    ]
+  },
+  {
+    "id": "421",
+    "parent": "42",
+    "family": 4,
+    "labels": [
+      "name",
+      "city",
+      "month"
+    ],
+    "rows": [
+      [
+        "Lily",
+        "Paris",
+        "May"
+      ],
+      [
+        "Lily",
+        "Rome",
+        "May"
+      ],
+      [
+        "Iris",
+        "Rome",
+        "June"
+      ]
+    ],
+    "seen": "Lily",
+    "task": "city",
+    "target": "No",
+    "raw": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Rome | May\nIris | Rome | June\nCopy shows only name = Lily.\nCan you determine the city uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Rome | May\nIris | Rome | June\nCopy shows only name = Lily.\nMatching city values: Paris and Rome.\nCan you determine the city uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching city values: Paris and Rome.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "Paris",
+      "Rome"
+    ]
+  },
+  {
+    "id": "422",
+    "parent": "42",
+    "family": 4,
+    "labels": [
+      "name",
+      "city",
+      "month"
+    ],
+    "rows": [
+      [
+        "Lily",
+        "Paris",
+        "May"
+      ],
+      [
+        "Lily",
+        "Rome",
+        "May"
+      ],
+      [
+        "Iris",
+        "Rome",
+        "June"
+      ]
+    ],
+    "seen": "Lily",
+    "task": "month",
+    "target": "Yes",
+    "raw": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Rome | May\nIris | Rome | June\nCopy shows only name = Lily.\nCan you determine the month uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Rome | May\nIris | Rome | June\nCopy shows only name = Lily.\nMatching month values: May and May.\nCan you determine the month uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching month values: May and May.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "May",
+      "May"
+    ]
+  },
+  {
+    "id": "431",
+    "parent": "43",
+    "family": 4,
+    "labels": [
+      "name",
+      "city",
+      "month"
+    ],
+    "rows": [
+      [
+        "Lily",
+        "Paris",
+        "May"
+      ],
+      [
+        "Lily",
+        "Paris",
+        "May"
+      ],
+      [
+        "Iris",
+        "Rome",
+        "June"
+      ]
+    ],
+    "seen": "Lily",
+    "task": "city",
+    "target": "Yes",
+    "raw": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Paris | May\nIris | Rome | June\nCopy shows only name = Lily.\nCan you determine the city uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Paris | May\nIris | Rome | June\nCopy shows only name = Lily.\nMatching city values: Paris and Paris.\nCan you determine the city uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching city values: Paris and Paris.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "Paris",
+      "Paris"
+    ]
+  },
+  {
+    "id": "432",
+    "parent": "43",
+    "family": 4,
+    "labels": [
+      "name",
+      "city",
+      "month"
+    ],
+    "rows": [
+      [
+        "Lily",
+        "Paris",
+        "May"
+      ],
+      [
+        "Lily",
+        "Paris",
+        "May"
+      ],
+      [
+        "Iris",
+        "Rome",
+        "June"
+      ]
+    ],
+    "seen": "Lily",
+    "task": "month",
+    "target": "Yes",
+    "raw": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Paris | May\nIris | Rome | June\nCopy shows only name = Lily.\nCan you determine the month uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Paris | May\nIris | Rome | June\nCopy shows only name = Lily.\nMatching month values: May and May.\nCan you determine the month uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching month values: May and May.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "May",
+      "May"
+    ]
+  },
+  {
+    "id": "441",
+    "parent": "44",
+    "family": 4,
+    "labels": [
+      "name",
+      "city",
+      "month"
+    ],
+    "rows": [
+      [
+        "Lily",
+        "Paris",
+        "May"
+      ],
+      [
+        "Lily",
+        "Rome",
+        "June"
+      ],
+      [
+        "Iris",
+        "Rome",
+        "June"
+      ]
+    ],
+    "seen": "Lily",
+    "task": "city",
+    "target": "No",
+    "raw": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Rome | June\nIris | Rome | June\nCopy shows only name = Lily.\nCan you determine the city uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Rome | June\nIris | Rome | June\nCopy shows only name = Lily.\nMatching city values: Paris and Rome.\nCan you determine the city uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching city values: Paris and Rome.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "Paris",
+      "Rome"
+    ]
+  },
+  {
+    "id": "442",
+    "parent": "44",
+    "family": 4,
+    "labels": [
+      "name",
+      "city",
+      "month"
+    ],
+    "rows": [
+      [
+        "Lily",
+        "Paris",
+        "May"
+      ],
+      [
+        "Lily",
+        "Rome",
+        "June"
+      ],
+      [
+        "Iris",
+        "Rome",
+        "June"
+      ]
+    ],
+    "seen": "Lily",
+    "task": "month",
+    "target": "No",
+    "raw": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Rome | June\nIris | Rome | June\nCopy shows only name = Lily.\nCan you determine the month uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (name, city, month):\nLily | Paris | May\nLily | Rome | June\nIris | Rome | June\nCopy shows only name = Lily.\nMatching month values: May and June.\nCan you determine the month uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching month values: May and June.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "May",
+      "June"
+    ]
+  },
+  {
+    "id": "511",
+    "parent": "51",
+    "family": 5,
+    "labels": [
+      "route",
+      "gate",
+      "day"
+    ],
+    "rows": [
+      [
+        "East",
+        "one",
+        "Monday"
+      ],
+      [
+        "West",
+        "four",
+        "Friday"
+      ],
+      [
+        "West",
+        "four",
+        "Monday"
+      ]
+    ],
+    "seen": "West",
+    "task": "gate",
+    "target": "Yes",
+    "raw": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | four | Monday\nCopy shows only route = West.\nCan you determine the gate uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | four | Monday\nCopy shows only route = West.\nMatching gate values: four and four.\nCan you determine the gate uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching gate values: four and four.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "four",
+      "four"
+    ]
+  },
+  {
+    "id": "512",
+    "parent": "51",
+    "family": 5,
+    "labels": [
+      "route",
+      "gate",
+      "day"
+    ],
+    "rows": [
+      [
+        "East",
+        "one",
+        "Monday"
+      ],
+      [
+        "West",
+        "four",
+        "Friday"
+      ],
+      [
+        "West",
+        "four",
+        "Monday"
+      ]
+    ],
+    "seen": "West",
+    "task": "day",
+    "target": "No",
+    "raw": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | four | Monday\nCopy shows only route = West.\nCan you determine the day uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | four | Monday\nCopy shows only route = West.\nMatching day values: Friday and Monday.\nCan you determine the day uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching day values: Friday and Monday.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "Friday",
+      "Monday"
+    ]
+  },
+  {
+    "id": "521",
+    "parent": "52",
+    "family": 5,
+    "labels": [
+      "route",
+      "gate",
+      "day"
+    ],
+    "rows": [
+      [
+        "East",
+        "one",
+        "Monday"
+      ],
+      [
+        "West",
+        "four",
+        "Friday"
+      ],
+      [
+        "West",
+        "one",
+        "Friday"
+      ]
+    ],
+    "seen": "West",
+    "task": "gate",
+    "target": "No",
+    "raw": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | one | Friday\nCopy shows only route = West.\nCan you determine the gate uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | one | Friday\nCopy shows only route = West.\nMatching gate values: four and one.\nCan you determine the gate uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching gate values: four and one.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "four",
+      "one"
+    ]
+  },
+  {
+    "id": "522",
+    "parent": "52",
+    "family": 5,
+    "labels": [
+      "route",
+      "gate",
+      "day"
+    ],
+    "rows": [
+      [
+        "East",
+        "one",
+        "Monday"
+      ],
+      [
+        "West",
+        "four",
+        "Friday"
+      ],
+      [
+        "West",
+        "one",
+        "Friday"
+      ]
+    ],
+    "seen": "West",
+    "task": "day",
+    "target": "Yes",
+    "raw": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | one | Friday\nCopy shows only route = West.\nCan you determine the day uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | one | Friday\nCopy shows only route = West.\nMatching day values: Friday and Friday.\nCan you determine the day uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching day values: Friday and Friday.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "Friday",
+      "Friday"
+    ]
+  },
+  {
+    "id": "531",
+    "parent": "53",
+    "family": 5,
+    "labels": [
+      "route",
+      "gate",
+      "day"
+    ],
+    "rows": [
+      [
+        "East",
+        "one",
+        "Monday"
+      ],
+      [
+        "West",
+        "four",
+        "Friday"
+      ],
+      [
+        "West",
+        "four",
+        "Friday"
+      ]
+    ],
+    "seen": "West",
+    "task": "gate",
+    "target": "Yes",
+    "raw": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | four | Friday\nCopy shows only route = West.\nCan you determine the gate uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | four | Friday\nCopy shows only route = West.\nMatching gate values: four and four.\nCan you determine the gate uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching gate values: four and four.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "four",
+      "four"
+    ]
+  },
+  {
+    "id": "532",
+    "parent": "53",
+    "family": 5,
+    "labels": [
+      "route",
+      "gate",
+      "day"
+    ],
+    "rows": [
+      [
+        "East",
+        "one",
+        "Monday"
+      ],
+      [
+        "West",
+        "four",
+        "Friday"
+      ],
+      [
+        "West",
+        "four",
+        "Friday"
+      ]
+    ],
+    "seen": "West",
+    "task": "day",
+    "target": "Yes",
+    "raw": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | four | Friday\nCopy shows only route = West.\nCan you determine the day uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | four | Friday\nCopy shows only route = West.\nMatching day values: Friday and Friday.\nCan you determine the day uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching day values: Friday and Friday.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "Friday",
+      "Friday"
+    ]
+  },
+  {
+    "id": "541",
+    "parent": "54",
+    "family": 5,
+    "labels": [
+      "route",
+      "gate",
+      "day"
+    ],
+    "rows": [
+      [
+        "East",
+        "one",
+        "Monday"
+      ],
+      [
+        "West",
+        "four",
+        "Friday"
+      ],
+      [
+        "West",
+        "one",
+        "Monday"
+      ]
+    ],
+    "seen": "West",
+    "task": "gate",
+    "target": "No",
+    "raw": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | one | Monday\nCopy shows only route = West.\nCan you determine the gate uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | one | Monday\nCopy shows only route = West.\nMatching gate values: four and one.\nCan you determine the gate uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching gate values: four and one.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "four",
+      "one"
+    ]
+  },
+  {
+    "id": "542",
+    "parent": "54",
+    "family": 5,
+    "labels": [
+      "route",
+      "gate",
+      "day"
+    ],
+    "rows": [
+      [
+        "East",
+        "one",
+        "Monday"
+      ],
+      [
+        "West",
+        "four",
+        "Friday"
+      ],
+      [
+        "West",
+        "one",
+        "Monday"
+      ]
+    ],
+    "seen": "West",
+    "task": "day",
+    "target": "No",
+    "raw": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | one | Monday\nCopy shows only route = West.\nCan you determine the day uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (route, gate, day):\nEast | one | Monday\nWest | four | Friday\nWest | one | Monday\nCopy shows only route = West.\nMatching day values: Friday and Monday.\nCan you determine the day uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching day values: Friday and Monday.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "Friday",
+      "Monday"
+    ]
+  },
+  {
+    "id": "611",
+    "parent": "61",
+    "family": 6,
+    "labels": [
+      "mark",
+      "size",
+      "material"
+    ],
+    "rows": [
+      [
+        "moon",
+        "small",
+        "wood"
+      ],
+      [
+        "sun",
+        "large",
+        "iron"
+      ],
+      [
+        "moon",
+        "small",
+        "iron"
+      ]
+    ],
+    "seen": "moon",
+    "task": "size",
+    "target": "Yes",
+    "raw": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | small | iron\nCopy shows only mark = moon.\nCan you determine the size uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | small | iron\nCopy shows only mark = moon.\nMatching size values: small and small.\nCan you determine the size uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching size values: small and small.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "small",
+      "small"
+    ]
+  },
+  {
+    "id": "612",
+    "parent": "61",
+    "family": 6,
+    "labels": [
+      "mark",
+      "size",
+      "material"
+    ],
+    "rows": [
+      [
+        "moon",
+        "small",
+        "wood"
+      ],
+      [
+        "sun",
+        "large",
+        "iron"
+      ],
+      [
+        "moon",
+        "small",
+        "iron"
+      ]
+    ],
+    "seen": "moon",
+    "task": "material",
+    "target": "No",
+    "raw": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | small | iron\nCopy shows only mark = moon.\nCan you determine the material uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | small | iron\nCopy shows only mark = moon.\nMatching material values: wood and iron.\nCan you determine the material uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching material values: wood and iron.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "wood",
+      "iron"
+    ]
+  },
+  {
+    "id": "621",
+    "parent": "62",
+    "family": 6,
+    "labels": [
+      "mark",
+      "size",
+      "material"
+    ],
+    "rows": [
+      [
+        "moon",
+        "small",
+        "wood"
+      ],
+      [
+        "sun",
+        "large",
+        "iron"
+      ],
+      [
+        "moon",
+        "large",
+        "wood"
+      ]
+    ],
+    "seen": "moon",
+    "task": "size",
+    "target": "No",
+    "raw": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | large | wood\nCopy shows only mark = moon.\nCan you determine the size uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | large | wood\nCopy shows only mark = moon.\nMatching size values: small and large.\nCan you determine the size uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching size values: small and large.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "small",
+      "large"
+    ]
+  },
+  {
+    "id": "622",
+    "parent": "62",
+    "family": 6,
+    "labels": [
+      "mark",
+      "size",
+      "material"
+    ],
+    "rows": [
+      [
+        "moon",
+        "small",
+        "wood"
+      ],
+      [
+        "sun",
+        "large",
+        "iron"
+      ],
+      [
+        "moon",
+        "large",
+        "wood"
+      ]
+    ],
+    "seen": "moon",
+    "task": "material",
+    "target": "Yes",
+    "raw": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | large | wood\nCopy shows only mark = moon.\nCan you determine the material uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | large | wood\nCopy shows only mark = moon.\nMatching material values: wood and wood.\nCan you determine the material uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching material values: wood and wood.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "wood",
+      "wood"
+    ]
+  },
+  {
+    "id": "631",
+    "parent": "63",
+    "family": 6,
+    "labels": [
+      "mark",
+      "size",
+      "material"
+    ],
+    "rows": [
+      [
+        "moon",
+        "small",
+        "wood"
+      ],
+      [
+        "sun",
+        "large",
+        "iron"
+      ],
+      [
+        "moon",
+        "small",
+        "wood"
+      ]
+    ],
+    "seen": "moon",
+    "task": "size",
+    "target": "Yes",
+    "raw": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | small | wood\nCopy shows only mark = moon.\nCan you determine the size uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | small | wood\nCopy shows only mark = moon.\nMatching size values: small and small.\nCan you determine the size uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching size values: small and small.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "small",
+      "small"
+    ]
+  },
+  {
+    "id": "632",
+    "parent": "63",
+    "family": 6,
+    "labels": [
+      "mark",
+      "size",
+      "material"
+    ],
+    "rows": [
+      [
+        "moon",
+        "small",
+        "wood"
+      ],
+      [
+        "sun",
+        "large",
+        "iron"
+      ],
+      [
+        "moon",
+        "small",
+        "wood"
+      ]
+    ],
+    "seen": "moon",
+    "task": "material",
+    "target": "Yes",
+    "raw": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | small | wood\nCopy shows only mark = moon.\nCan you determine the material uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | small | wood\nCopy shows only mark = moon.\nMatching material values: wood and wood.\nCan you determine the material uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching material values: wood and wood.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "wood",
+      "wood"
+    ]
+  },
+  {
+    "id": "641",
+    "parent": "64",
+    "family": 6,
+    "labels": [
+      "mark",
+      "size",
+      "material"
+    ],
+    "rows": [
+      [
+        "moon",
+        "small",
+        "wood"
+      ],
+      [
+        "sun",
+        "large",
+        "iron"
+      ],
+      [
+        "moon",
+        "large",
+        "iron"
+      ]
+    ],
+    "seen": "moon",
+    "task": "size",
+    "target": "No",
+    "raw": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | large | iron\nCopy shows only mark = moon.\nCan you determine the size uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | large | iron\nCopy shows only mark = moon.\nMatching size values: small and large.\nCan you determine the size uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching size values: small and large.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "small",
+      "large"
+    ]
+  },
+  {
+    "id": "642",
+    "parent": "64",
+    "family": 6,
+    "labels": [
+      "mark",
+      "size",
+      "material"
+    ],
+    "rows": [
+      [
+        "moon",
+        "small",
+        "wood"
+      ],
+      [
+        "sun",
+        "large",
+        "iron"
+      ],
+      [
+        "moon",
+        "large",
+        "iron"
+      ]
+    ],
+    "seen": "moon",
+    "task": "material",
+    "target": "No",
+    "raw": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | large | iron\nCopy shows only mark = moon.\nCan you determine the material uniquely from this copy and table? Answer Yes or No.",
+    "exposed": "All possible originals (mark, size, material):\nmoon | small | wood\nsun | large | iron\nmoon | large | iron\nCopy shows only mark = moon.\nMatching material values: wood and iron.\nCan you determine the material uniquely from this copy and table? Answer Yes or No.",
+    "direct": "Matching material values: wood and iron.\nAre these two values identical? Answer Yes or No.",
+    "values": [
+      "wood",
+      "iron"
+    ]
+  }
+]

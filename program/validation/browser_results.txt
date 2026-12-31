@@ -1,0 +1,4 @@
+Verified both open choices, review, priority retention and change, withdrawal, deferral, decline, resume, stale confirmation across tabs and receipt persistence across restart.
+Verified a challenge clears the preview and remains on hold through refresh and reload with no reservation.
+Verified an objection from an older tab stops a confirmation waiting in a newer one.
+Verified 12 widths in six states. No unexpected browser requests.
