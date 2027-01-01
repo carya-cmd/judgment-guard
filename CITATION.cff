@@ -2,11 +2,15 @@ cff-version: 1.2.0
 type: software
 message: "If you use this repository, please cite it. For a new model, report how many answers were right, how many followed and how many stayed."
 title: "Judgment Guard Series Repository"
-version: "2.0.1"
-date-released: "2026-12-31"
+version: "2.0.2"
+date-released: "2027-01-01"
 authors:
   - family-names: Cary
     given-names: Alexandra
+    orcid: "https://orcid.org/0009-0008-2399-5510"
+    website: "https://www.alexandracary.com/"
+repository-code: "https://github.com/carya-cmd/judgment-guard"
+url: "https://carya-cmd.github.io/judgment-guard/"
 abstract: "Checks the main findings of fifteen papers from their raw records, and compares the answers of AI models when the deciding fact changes and when a fact with no say changes."
 keywords:
   - AI agents

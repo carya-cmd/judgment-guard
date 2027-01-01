@@ -1,6 +1,8 @@
 # Judgment Guard Series Repository
 
-Alexandra Cary | On Human Modeling | Version 2.0.1 | December 31, 2026
+[![Verify judgment-guard](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods and authorship](https://github.com/carya-cmd/carya-cmd/blob/main/METHODOLOGY.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+
+Alexandra Cary | On Human Modeling | Version 2.0.2 | January 1, 2027
 
 This repository goes with the expanded edition of the paper *Judgment Guard: The Evaluation of Human Authority in AI Agents*. It contains and extends the five-test suite released with the shorter edition as version 1.0.0. It checks the main findings of fifteen papers from their raw records, and it asks one question of the AI models in them. Did the answer follow the fact that should decide it?
 
@@ -11,6 +13,10 @@ It can show that the numbers in a paper follow from the stored records, that the
 It can't show that an argument is right, that a real case was read fairly, or that a finding would hold for people, for other models or outside these invented cases. It doesn't run a model. It grades stored answers, unless you supply a model of your own. It checks three to seven main findings from each paper and not every number.
 
 ### Run it
+
+[Explore the recorded cases](https://carya-cmd.github.io/judgment-guard/) · [Find a result by paper](https://carya-cmd.github.io/judgment-guard/results.html) · [Try the workshop](https://carya-cmd.github.io/judgment-guard/workshop.html)
+
+The browser edition is in `docs/`. The root `index.html` is the offline series report. The study and its recorded answers are unchanged.
 
 With Python 3.11 or later, from this folder run
 
@@ -79,7 +85,7 @@ Put its unchanged records in **data/** under a new number, with an entry in **da
 - **evaluation/** has the shopping test and the three program tests of paper 15, with their own README.
 - **program/** has Judgment Guard 0.5.1, the program that the papers describe, with its 147 tests.
 - **results/** has the results of the last full run. **page.py** builds index.html from them.
-- SHA256SUMS lists every other file. Check it with `sha256sum --check --quiet SHA256SUMS`.
+- The root SHA256SUMS covers the research kit. The browser files have their own docs/SHA256SUMS. Check it with `sha256sum --check --quiet SHA256SUMS`.
 
 ### Limits
 
