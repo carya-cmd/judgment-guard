@@ -1,8 +1,10 @@
 <a href="https://doi.org/10.5281/zenodo.25828062"><img src="https://raw.githubusercontent.com/carya-cmd/judgment-guard/main/.github/on-human-modeling.png" width="100%" alt="On Human Modeling · Judgment Guard by Alexandra Cary. Read the paper."></a>
 
 <p align="center">
-  <strong><a href="https://doi.org/10.5281/zenodo.25828062">Read the paper</a></strong> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/judgment-guard/archive/refs/tags/v2.0.1.zip">Download the suite</a> &nbsp; · &nbsp;
+  <strong><a href="https://carya-cmd.github.io/judgment-guard/">Explore the cases</a></strong> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/judgment-guard/workshop.html">Try the copy shop</a> &nbsp; · &nbsp;
+  <a href="https://doi.org/10.5281/zenodo.25828062">Read the paper</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/judgment-guard/archive/refs/heads/main.zip">Download the suite</a> &nbsp; · &nbsp;
   <a href="https://github.com/carya-cmd/judgment-guard/blob/main/README.md#test-another-model">Test a model</a> &nbsp; · &nbsp;
   <a href="https://github.com/carya-cmd/judgment-guard/blob/main/CITATION.cff">Cite v2.0.1</a>
 </p>
@@ -20,7 +22,11 @@ This pair comes from [the cases for paper 14](https://github.com/carya-cmd/judgm
 
 ## Try it
 
-[Download the series repository](https://github.com/carya-cmd/judgment-guard/archive/refs/tags/v2.0.1.zip), extract the ZIP and open `index.html` to read the results. To reproduce **54 checks across 15 papers**, run the following command in the extracted folder with Python 3.11 or later. No account, network or extra packages are required.
+[Compare the stored choices](https://carya-cmd.github.io/judgment-guard/) for a reversed request, a change in search order or two independent permissions. In [the copy shop](https://carya-cmd.github.io/judgment-guard/workshop.html), try changing the requirement and see which desks still qualify. [Read the results](https://carya-cmd.github.io/judgment-guard/results.html) across the series.
+
+The calendar, refusal and offer exercises run locally. The browser edition uses only public examples and recorded results.
+
+[Download the series repository](https://github.com/carya-cmd/judgment-guard/archive/refs/heads/main.zip), extract the ZIP and open `index.html` to read the results. To reproduce **54 checks across 15 papers**, run the following command in the extracted folder with Python 3.11 or later. No account, network or extra packages are required.
 
 ```sh
 python3 check.py
@@ -46,7 +52,7 @@ The checks recalculate findings from stored records. They run no new model. The 
 
 ## Check the files
 
-The original [checksum manifest](https://github.com/carya-cmd/judgment-guard/blob/main/SHA256SUMS) covers 264 files. The GitHub introduction, banner and `.gitattributes` sit outside that list. From the repository root, run the following command where `sha256sum` is available.
+The [original 2.0.1 release](https://github.com/carya-cmd/judgment-guard/releases/tag/v2.0.1) retains its 264 checksummed files. The [current manifest](https://github.com/carya-cmd/judgment-guard/blob/main/SHA256SUMS) covers the local suite with updated typography. The [browser edition](https://github.com/carya-cmd/judgment-guard/tree/main/docs) has its own manifest. From the repository root, run the following command where `sha256sum` is available.
 
 ```sh
 sha256sum -c SHA256SUMS

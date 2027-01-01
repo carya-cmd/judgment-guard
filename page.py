@@ -61,9 +61,10 @@ def main():
     page=f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="author" content="Alexandra Cary">
 <title>Judgment Guard Series Repository · Alexandra Cary</title><meta name="description" content="Fifteen papers checked from their raw records, and one question asked of every model in them.">
-<style>{font}{CSS}</style></head><body>
-<header><strong>On Human Modeling &nbsp;/&nbsp; Judgment Guard Series Repository</strong><span>Alexandra Cary</span></header>
+<style>{font}{CSS}{(KIT/'evaluation/reading.css').read_text(encoding='utf-8')}</style></head><body>
+<header class="journal"><b>On Human Modeling</b><div>Alexandra Cary</div><i>Judgment Guard</i><small>Series results</small></header>
 <main><h1>Did the answer follow?</h1>
 <p class="lead">Change the fact that should decide, and a system that is paying attention will change its answer. A system with a habit won’t, and it can still be right about half the time.</p>
 <div class="nums"><div><b>{sum(x["holds"] for x in C)} of {len(C)}</b><span>findings hold when counted again from the records of {len(claims.PAPERS)} papers</span></div><div><b>{noticed} of {used}</b><span>checks that use records noticed at least one deliberate change to them</span></div><div><b>{tot("followed")} of {tot("decided")}</b><span>comparisons in which two small models followed the deciding fact, over eight tests</span></div></div>
