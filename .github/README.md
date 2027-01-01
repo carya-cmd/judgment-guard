@@ -6,10 +6,12 @@
   <a href="https://doi.org/10.5281/zenodo.25828062">Read the paper</a> &nbsp; · &nbsp;
   <a href="https://github.com/carya-cmd/judgment-guard/archive/refs/heads/main.zip">Download the suite</a> &nbsp; · &nbsp;
   <a href="https://github.com/carya-cmd/judgment-guard/blob/main/README.md#test-another-model">Test a model</a> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/judgment-guard/blob/main/CITATION.cff">Cite v2.0.2</a>
+  <a href="https://github.com/carya-cmd/judgment-guard/blob/main/CITATION.cff">Cite v2.0.2</a> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html">Interactive profile</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Profile PDF</a>
 </p>
 
-[![Verify judgment-guard](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods and authorship](https://github.com/carya-cmd/carya-cmd/blob/main/METHODOLOGY.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+[![Verify judgment-guard](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/judgment-guard/blob/main/README.md#why-the-checks-are-checked) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
 **Whose decision should an AI agent follow?**
 
@@ -56,7 +58,7 @@ The checks recalculate findings from stored records. They run no new model. The 
 
 ## Check the files
 
-The [original 2.0.1 release](https://github.com/carya-cmd/judgment-guard/releases/tag/v2.0.1) retains its 264 checksummed files. The [2.0.2 archive](https://github.com/carya-cmd/judgment-guard/archive/refs/tags/v2.0.2.zip) adds the case explorer, results by paper and workshop. The [current manifest](https://github.com/carya-cmd/judgment-guard/blob/main/SHA256SUMS) covers the local suite with updated typography. The [browser edition](https://github.com/carya-cmd/judgment-guard/tree/main/docs) has its own manifest. From the repository root, run the following command where `sha256sum` is available.
+The [original 2.0.1 release](https://github.com/carya-cmd/judgment-guard/releases/tag/v2.0.1) retains its 264 checksummed files. The [current source archive](https://github.com/carya-cmd/judgment-guard/archive/refs/heads/main.zip) adds the case explorer, results by paper and workshop. The [current manifest](https://github.com/carya-cmd/judgment-guard/blob/main/SHA256SUMS) covers the local suite with updated typography. The [browser edition](https://github.com/carya-cmd/judgment-guard/tree/main/docs) has its own manifest. From the repository root, run the following command where `sha256sum` is available.
 
 ```sh
 sha256sum -c SHA256SUMS
@@ -64,7 +66,7 @@ sha256sum -c SHA256SUMS
 
 ## Cite and reuse
 
-Cary, Alexandra (2027). *[Judgment Guard Series Repository](https://github.com/carya-cmd/judgment-guard/releases/tag/v2.0.2)*, version 2.0.2. For the argument, cite [Judgment Guard: The Evaluation of Human Authority in AI Agents](https://doi.org/10.5281/zenodo.25828062).
+Cary, Alexandra (2027). *[Judgment Guard Series Repository](https://github.com/carya-cmd/judgment-guard/blob/main/CITATION.cff)*, version 2.0.2. For the argument, cite [Judgment Guard: The Evaluation of Human Authority in AI Agents](https://doi.org/10.5281/zenodo.25828062).
 
 The code uses the [MIT License](https://github.com/carya-cmd/judgment-guard/blob/main/LICENSE). The paper, documents, prompts, data and figures use [CC BY-NC 4.0](https://github.com/carya-cmd/judgment-guard/blob/main/LICENSE-DATA.md). Third-party materials keep their own terms.
 

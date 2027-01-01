@@ -1,6 +1,8 @@
 # Judgment Guard Series Repository
 
-[![Verify judgment-guard](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods and authorship](https://github.com/carya-cmd/carya-cmd/blob/main/METHODOLOGY.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+[![On Human Modeling · Judgment Guard by Alexandra Cary](.github/on-human-modeling.png)](https://carya-cmd.github.io/on-human-modeling/github-research-profile.html)
+
+[![Verify judgment-guard](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/judgment-guard/blob/main/README.md#why-the-checks-are-checked) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
 Alexandra Cary | On Human Modeling | Version 2.0.2 | January 1, 2027
 
