@@ -4,7 +4,7 @@
 
 [![Verify judgment-guard](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/judgment-guard/blob/main/README.md#why-the-checks-are-checked) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
-Alexandra Cary | On Human Modeling | Version 2.0.2 | January 1, 2027
+Alexandra Cary | On Human Modeling | [ORCID](https://orcid.org/0009-0008-2399-5510) | [OpenAlex](https://openalex.org/authors/A5159573497) | Version 2.0.2 | January 1, 2027
 
 This repository goes with the expanded edition of the paper *Judgment Guard: The Evaluation of Human Authority in AI Agents*. It contains and extends the five-test suite released with the shorter edition as version 1.0.0. It checks the main findings of fifteen papers from their raw records, and it asks one question of the AI models in them. Did the answer follow the fact that should decide it?
 
