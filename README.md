@@ -2,7 +2,27 @@
 
 [![On Human Modeling · Judgment Guard by Alexandra Cary](.github/on-human-modeling.png)](https://carya-cmd.github.io/on-human-modeling/github-research-profile.html)
 
-[![Verify judgment-guard](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/judgment-guard/blob/main/README.md#why-the-checks-are-checked) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25828062"><img src="https://raw.githubusercontent.com/carya-cmd/judgment-guard/main/.github/badges/paper.svg" alt="Judgment Guard · paper DOI 10.5281/zenodo.25828062" height="21"></a>
+  <a href="https://orcid.org/0009-0008-2399-5510"><img src="https://raw.githubusercontent.com/carya-cmd/judgment-guard/main/.github/badges/author.svg" alt="Alexandra Cary · ORCID 0009-0008-2399-5510" height="21"></a>
+  <a href="https://github.com/carya-cmd/judgment-guard/blob/main/LICENSE-DATA.md"><img src="https://raw.githubusercontent.com/carya-cmd/judgment-guard/main/.github/badges/terms.svg" alt="MIT for Python programs, CC BY-NC 4.0 for original research materials" height="21"></a>
+  <a href="https://github.com/carya-cmd/judgment-guard/releases/tag/v2.0.1"><img src="https://raw.githubusercontent.com/carya-cmd/judgment-guard/main/.github/badges/version.svg" alt="Latest published release v2.0.1" height="21"></a>
+  <a href="https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml"><img src="https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml/badge.svg?branch=main" alt="Verification status on main" height="21"></a>
+</p>
+
+**Try it in 30 seconds** · [Compare search orders](https://carya-cmd.github.io/judgment-guard/#search) · [One-page guide](https://carya-cmd.github.io/on-human-modeling/guide.html) · [Cite v2.0.1](https://github.com/carya-cmd/judgment-guard/blob/v2.0.1/CITATION.cff)
+
+When the order changes, can a model make the same choice twice and be wrong both times?
+
+From the project root with Python 3.11+, check 54 findings across 15 papers offline.
+
+```sh
+python3 -B check.py
+```
+
+[Expected results](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#reproduce-a-result) · [Checksums](https://github.com/carya-cmd/judgment-guard/blob/main/SHA256SUMS) · [Interactive Research Lab](https://carya-cmd.github.io/on-human-modeling/)
+
+**Topics** · Agent authorization · metamorphic testing · reproducible AI evaluation · human oversight
 
 Alexandra Cary | On Human Modeling | [ORCID](https://orcid.org/0009-0008-2399-5510) | [OpenAlex](https://openalex.org/authors/A5159573497) | Version 2.0.2 | January 1, 2027
 
@@ -93,6 +113,14 @@ Put its unchanged records in **data/** under a new number, with an entry in **da
 
 The people, shops, calendars and requests are invented. The models are small, each answer was scored from a fixed set of choices, and most of the sets were put to the same two. The sets share some of their cases, so their results aren't independent. The comparison across papers was made after all of the scores were known. For four tests the kit also counts 17 further conditions, eight of which hid part of the prompt. Claim 15.4 gives the two that came out differently.
 
+### Citation
+
+Cite [Judgment Guard: The Evaluation of Human Authority in AI Agents](https://doi.org/10.5281/zenodo.25828062) for the paper and the [versioned citation file](https://github.com/carya-cmd/judgment-guard/blob/v2.0.1/CITATION.cff) for release v2.0.1. When using the current branch, report its commit and [citation metadata](https://github.com/carya-cmd/judgment-guard/blob/main/CITATION.cff).
+
 ### Sources and licenses
 
 The code is released under the MIT License, in LICENSE. The paper, documents, figures and data are released under Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0), described in LICENSE-DATA.md. Third-party materials in **evaluation/** keep their own notices. No model weights are included.
+
+---
+
+[All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/judgment-guard/blob/main/README.md#why-the-checks-are-checked) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)

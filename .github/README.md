@@ -1,17 +1,26 @@
 <a href="https://doi.org/10.5281/zenodo.25828062"><img src="https://raw.githubusercontent.com/carya-cmd/judgment-guard/main/.github/on-human-modeling.png" width="100%" alt="On Human Modeling · Judgment Guard by Alexandra Cary. Read the paper."></a>
 
 <p align="center">
-  <strong><a href="https://carya-cmd.github.io/judgment-guard/">Explore the cases</a></strong> &nbsp; · &nbsp;
-  <a href="https://carya-cmd.github.io/judgment-guard/workshop.html">Try the copy shop</a> &nbsp; · &nbsp;
-  <a href="https://doi.org/10.5281/zenodo.25828062">Read the paper</a> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/judgment-guard/archive/refs/heads/main.zip">Download the suite</a> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/judgment-guard/blob/main/README.md#test-another-model">Test a model</a> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/judgment-guard/blob/main/CITATION.cff">Cite v2.0.2</a> &nbsp; · &nbsp;
-  <a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html">Interactive profile</a> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Profile PDF</a>
+  <a href="https://doi.org/10.5281/zenodo.25828062"><img src="https://raw.githubusercontent.com/carya-cmd/judgment-guard/main/.github/badges/paper.svg" alt="Judgment Guard · paper DOI 10.5281/zenodo.25828062" height="21"></a>
+  <a href="https://orcid.org/0009-0008-2399-5510"><img src="https://raw.githubusercontent.com/carya-cmd/judgment-guard/main/.github/badges/author.svg" alt="Alexandra Cary · ORCID 0009-0008-2399-5510" height="21"></a>
+  <a href="https://github.com/carya-cmd/judgment-guard/blob/main/LICENSE-DATA.md"><img src="https://raw.githubusercontent.com/carya-cmd/judgment-guard/main/.github/badges/terms.svg" alt="MIT for Python programs, CC BY-NC 4.0 for original research materials" height="21"></a>
+  <a href="https://github.com/carya-cmd/judgment-guard/releases/tag/v2.0.1"><img src="https://raw.githubusercontent.com/carya-cmd/judgment-guard/main/.github/badges/version.svg" alt="Latest published release v2.0.1" height="21"></a>
+  <a href="https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml"><img src="https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml/badge.svg?branch=main" alt="Verification status on main" height="21"></a>
 </p>
 
-[![Verify judgment-guard](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/judgment-guard/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/judgment-guard/blob/main/README.md#why-the-checks-are-checked) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+**Try it in 30 seconds** · [Compare search orders](https://carya-cmd.github.io/judgment-guard/#search) · [One-page guide](https://carya-cmd.github.io/on-human-modeling/guide.html) · [Cite v2.0.1](https://github.com/carya-cmd/judgment-guard/blob/v2.0.1/CITATION.cff)
+
+When the order changes, can a model make the same choice twice and be wrong both times?
+
+From the project root with Python 3.11+, check 54 findings across 15 papers offline.
+
+```sh
+python3 -B check.py
+```
+
+[Expected results](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#reproduce-a-result) · [Checksums](https://github.com/carya-cmd/judgment-guard/blob/main/SHA256SUMS) · [Interactive Research Lab](https://carya-cmd.github.io/on-human-modeling/)
+
+**Topics** · Agent authorization · metamorphic testing · reproducible AI evaluation · human oversight
 
 **Whose decision should an AI agent follow?**
 
@@ -69,6 +78,19 @@ sha256sum -c SHA256SUMS
 Cary, Alexandra (2027). *[Judgment Guard Series Repository](https://github.com/carya-cmd/judgment-guard/blob/main/CITATION.cff)*, version 2.0.2. For the argument, cite [Judgment Guard: The Evaluation of Human Authority in AI Agents](https://doi.org/10.5281/zenodo.25828062).
 
 The code uses the [MIT License](https://github.com/carya-cmd/judgment-guard/blob/main/LICENSE). The paper, documents, prompts, data and figures use [CC BY-NC 4.0](https://github.com/carya-cmd/judgment-guard/blob/main/LICENSE-DATA.md). Third-party materials keep their own terms.
+
+<p align="center">
+  <strong><a href="https://carya-cmd.github.io/judgment-guard/">Explore the cases</a></strong> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/judgment-guard/workshop.html">Try the copy shop</a> &nbsp; · &nbsp;
+  <a href="https://doi.org/10.5281/zenodo.25828062">Read the paper</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/judgment-guard/archive/refs/heads/main.zip">Download the suite</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/judgment-guard/blob/main/README.md#test-another-model">Test a model</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/judgment-guard/blob/main/CITATION.cff">Cite main (v2.0.2)</a> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html">Interactive profile</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Profile PDF</a>
+</p>
+
+[All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/judgment-guard/blob/main/README.md#why-the-checks-are-checked) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
 ---
 
